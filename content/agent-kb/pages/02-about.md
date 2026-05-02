@@ -39,7 +39,7 @@ PluggedIn Advisory is an embedded advisory firm built around a simple idea: seni
 **Eyebrow:** OUR PHILOSOPHY
 
 **Heading:**
-Human-led. AI-amplified. Always in that order.
+Advise. Build. Run. In that order.
 
 **Body (three paragraphs):**
 

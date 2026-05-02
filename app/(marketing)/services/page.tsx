@@ -45,13 +45,13 @@ export default function ServicesPage() {
           <div className="grid items-center gap-12 lg:grid-cols-[1fr_0.82fr]">
             <div>
               <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-                Senior leadership across the work that crosses functions.
+                Three practices. Three engagement shapes.
               </Heading>
               <Lede color="light" className="max-w-2xl">
-                Most consequential work doesn&apos;t stay neatly inside finance, technology, or
-                strategy. PluggedIn delivers across the boundary, with the same senior team holding
-                the integration. When an engagement crosses functions, the handoff happens inside
-                the firm — not between vendors.
+                PluggedIn operates discrete practices — Office of the CFO, Office of the CIO, and
+                Office of Strategy &amp; Transformation — across project engagements, fractional
+                leadership, and full operational ownership. The right team for the work, at every
+                level the work demands.
               </Lede>
             </div>
             <HeroMotion variant="services" />

@@ -31,13 +31,13 @@ export default function OfficeCIOPage() {
             <div>
               <Eyebrow color="light">OFFICE OF THE CIO</Eyebrow>
               <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-                Technology that runs the business and AI that grows it.
+                Modern technology. Delivered, not just advised.
               </Heading>
               <Lede color="light" className="max-w-2xl">
                 We build the stack you&apos;ll scale on, secure the business so customers and
                 regulators trust you, run the operation day to day, ship the product faster, and
-                bring AI agents into the work where they earn their place. Embedded delivery, not
-                just advisory.
+                bring AI into the work where it earns its place. The team at every level the work
+                demands.
               </Lede>
               <div className="flex flex-wrap gap-4 mt-8">
                 <Link

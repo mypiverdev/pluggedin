@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://plugedin.ai'
 const siteName = 'PluggedIn Advisory'
 const defaultDescription =
-  'Human-led. AI-amplified. Embedded advisory across finance, technology, and strategy.'
+  'Advise. Build. Run. Three practices across finance, technology, and strategy in three engagement shapes — project, fractional, full operational ownership.'
 
 interface PageSeoProps {
   title: string

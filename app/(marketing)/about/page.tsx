@@ -26,8 +26,8 @@ export const metadata: Metadata = {
 const standards = [
   {
     number: 1,
-    title: 'Senior practitioners do the work.',
-    body: 'The people you meet in the first conversation are the people who deliver. No bait and switch. No layered teams. Direct access to senior judgment is structural.',
+    title: 'The right team does the work. At every level.',
+    body: 'From senior leadership through operational delivery, the people in your engagement are the people who own it. No bait and switch. No layered teams shielded from the work. The team you meet at scoping is the team that closes the engagement.',
   },
   {
     number: 2,
@@ -49,12 +49,12 @@ export default function AboutPage() {
         <HeroVideo src="/video/hero-blue-particles.mp4" overlayOpacity={0.74} />
         <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
           <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-            Built for the way the world works now.
+            We advise. We build. We run.
           </Heading>
           <Lede color="light" className="max-w-2xl">
-            PluggedIn Advisory is an embedded advisory firm built around a simple idea: senior human
-            expertise, amplified by intelligent technology, delivered without the overhead of legacy
-            firms.
+            PluggedIn Advisory operates three practices — finance, technology, strategy — in three
+            engagement shapes from project to fractional to full operational ownership. The right
+            team at every level. Modern delivery infrastructure built in.
           </Lede>
         </div>
       </section>
@@ -64,7 +64,7 @@ export default function AboutPage() {
         <div className="max-w-prose mx-auto">
           <Eyebrow>OUR PHILOSOPHY</Eyebrow>
           <Heading variant="h2" className="mb-8">
-            Human-led. AI-amplified. Always in that order.
+            Advise. Build. Run. In that order.
           </Heading>
           <div className="space-y-5 text-body text-muted">
             <p>

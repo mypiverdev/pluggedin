@@ -9,11 +9,11 @@
 
 ```ts
 export const metadata = {
-  title: 'PluggedIn Advisory — Human-led. AI-amplified.',
-  description: 'Embedded advisory across finance, technology, and strategy. Senior practitioners doing the work. AI in our toolkit, judgment in our chair.',
+  title: 'PluggedIn Advisory — Advise. Build. Run.',
+  description: 'Three practices across finance, technology, and strategy in three engagement shapes — project, fractional, full operational ownership. The right team at every level. Modern delivery infrastructure built in.',
   openGraph: {
-    title: 'PluggedIn Advisory — Human-led. AI-amplified.',
-    description: 'Embedded advisory across finance, technology, and strategy.',
+    title: 'PluggedIn Advisory — Advise. Build. Run.',
+    description: 'Three practices across finance, technology, and strategy in three engagement shapes.',
     images: ['/og/home.png'],
     type: 'website',
   },
@@ -27,13 +27,13 @@ export const metadata = {
 **Component:** `<HomeHero />`
 
 **Headline (display, off-white on navy):**
-Human-led. AI-amplified.
+Advise. Build. Run.
 
 **Sub-headline (lede style):**
-PluggedIn Advisory partners with business leaders — CFOs, CIOs, founders, funders (lenders, private equity, grant providers), and the executives across every function — to do the work that drives the next chapter. Senior leadership across finance, technology, and strategy, with cross-functional work held by the same team.
+Three practices — finance, technology, strategy. Three engagement shapes — project, fractional leadership, full operational ownership. The team depth to take any of them from scoping to operating.
 
 **Trust line (smaller, accents):**
-Embedded advisory. Senior practitioners doing the work. Your data and decisions, never out of your control.
+Embedded advisory and delivery. Modern delivery infrastructure built in. Your data and decisions, never out of your control.
 
 **Primary CTA:** Start a Conversation → `/contact`
 **Secondary CTA:** See how we work → `/about`
@@ -258,10 +258,10 @@ Whether you're scaling a business, leading a transformation, deploying capital, 
 ## Section 9 — Footer (verify already-built footer matches)
 
 **Tagline above columns:**
-Human-led. AI-amplified.
+Advise. Build. Run.
 
 **Sub-tagline (60% opacity navy text, smaller):**
-Embedded advisory across finance, technology, and strategy.
+Three practices across finance, technology, and strategy.
 
 **Three columns:**
 - **Services** — Office of the CFO / Office of the CIO / Strategy & Transformation

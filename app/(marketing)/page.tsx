@@ -12,13 +12,13 @@ import { HomeClosing } from '@/components/home/HomeClosing'
 import { SectionDivider } from '@/components/ui/SectionDivider'
 
 export const metadata: Metadata = {
-  title: 'PluggedIn Advisory — Embedded fractional leadership across finance, technology, and strategy',
+  title: 'PluggedIn Advisory — Advise. Build. Run.',
   description:
-    'Senior practitioner advisory for enterprises, growing businesses, funded portfolios, and AI-empowered builders. Office of the CFO, Office of the CIO, Office of Strategy & Transformation. Embedded delivery, transparent scope.',
+    'Office of the CFO, Office of the CIO, Office of Strategy & Transformation. Three engagement shapes — project, fractional leadership, full operational ownership. The right team at every level, modern delivery infrastructure built in.',
   openGraph: {
-    title: 'PluggedIn Advisory — Senior judgment, modern speed',
+    title: 'PluggedIn Advisory — Advise. Build. Run.',
     description:
-      'Embedded fractional leadership and scoped engagements across finance, technology, and strategy.',
+      'Three practices across finance, technology, and strategy in three engagement shapes — project, fractional, full operational ownership.',
     images: [{ url: '/brand/pluggedin-og-card.png', width: 1200, height: 630 }],
     type: 'website',
   },
@@ -40,7 +40,7 @@ export default function HomePage() {
             name: 'PluggedIn Advisory',
             url: 'https://plugedin.ai',
             description:
-              'Embedded fractional leadership and scoped engagements across finance, technology, and strategy. Senior practitioners do the work.',
+              'Three practices — finance, technology, strategy — across project, fractional, and full engagements. The right team at every level. Modern delivery infrastructure built in.',
             contactPoint: {
               '@type': 'ContactPoint',
               contactType: 'Business',

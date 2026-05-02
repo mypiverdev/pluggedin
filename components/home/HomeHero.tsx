@@ -16,14 +16,14 @@ export function HomeHero() {
 
       <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8 py-24 md:py-32">
         <h1 className="text-hero font-bold text-off max-w-4xl mb-6 text-balance leading-[1.05]">
-          Slow consulting is over.{' '}
-          <span className="text-teal">Senior judgment isn&apos;t.</span>
+          Advise. Build.{' '}
+          <span className="text-teal">Run.</span>
         </h1>
 
         <p className="text-lede text-off/75 max-w-2xl mb-10">
-          Embedded fractional leadership and scoped engagements across finance, technology,
-          and strategy — delivered at the speed your business actually moves. Senior
-          practitioners do the work. Same names from scoping through delivery.
+          Three practices — finance, technology, strategy. Three engagement shapes — project,
+          fractional leadership, full operational ownership. The team depth to take any of them
+          from scoping to operating.
         </p>
 
         <div className="flex flex-wrap gap-4">

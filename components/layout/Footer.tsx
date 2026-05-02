@@ -38,12 +38,12 @@ export function Footer() {
       <div className="mx-auto max-w-container px-4 sm:px-6 lg:px-8 pt-12 pb-8">
         {/* Master tagline */}
         <p className="text-center text-sm font-semibold text-off tracking-widest uppercase mb-2">
-          Human-led. AI-amplified.
+          Advise. Build. Run.
         </p>
 
         {/* Sub-tagline — 60% opacity, smaller */}
         <p className="text-center text-xs text-off/60 mb-10">
-          Embedded advisory across finance, technology, and strategy.
+          Three practices across finance, technology, and strategy.
         </p>
 
         {/* Microsoft Partner badge slot — placeholder until badge SVG/PNG is approved */}
