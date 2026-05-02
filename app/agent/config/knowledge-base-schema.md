@@ -49,7 +49,7 @@ Content is concatenated in this order (the agent reads top-to-bottom and weights
 
 1. **Foundation** (from `02-about.md` and `01-home.md`) — what the firm is, the master phrase, philosophy, model
 2. **AI Principles** (from `03-ai-principles.md`) — this is structural to the firm's positioning and worth surfacing early
-3. **Services overview** (from `04-services-hub.md`) — three offices framing
+3. **Services overview** (from `04-services-hub.md`) — cross-functional integration framing
 4. **Each Service pillar in detail** (from `services/*.md`) — Office of the CFO, then CIO, then Strategy & Transformation
 5. **Audiences overview** (from `05-who-we-serve-hub.md`) — four audiences framing
 6. **Each Audience in detail** (from `audiences/*.md`) — Enterprises, Growing Businesses, Funded Businesses, AI-Empowered Builders

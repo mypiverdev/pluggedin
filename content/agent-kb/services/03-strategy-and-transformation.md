@@ -157,7 +157,7 @@ Why this Office sits between the others.
 
 Strategy & Transformation is structurally connected to Office of the CFO and Office of the CIO. Most consequential business changes touch all three. A finance transformation isn't just an Office of the CFO project — it's a transformation program that requires strategic framing, change management, and operating model redesign. An AI adoption initiative isn't just an Office of the CIO project — it's a strategic question about where the business should compete and how it should operate.
 
-We organize the firm so that engagements can flow naturally across all three offices. A Strategy & Transformation engagement might bring in Office of the CFO practitioners for the financial impact modeling and Office of the CIO practitioners for the technology architecture. The engagement letter names the lead Office and the supporting offices, but the team operates as one.
+We organize the firm so that engagements can flow naturally across functional boundaries. A Strategy & Transformation engagement might bring in Office of the CFO practitioners for the financial impact modeling and Office of the CIO practitioners for the technology architecture. The engagement letter names the lead Office and the supporting Offices, but the team operates as one.
 
 This is what "embedded advisory" looks like at the cross-functional level. Strategy that becomes execution because the strategy team and the execution team are the same team.
 

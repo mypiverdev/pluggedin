@@ -51,8 +51,8 @@ const triggers = [
 
 const differentiators = [
   {
-    title: 'Finance and technology under one roof',
-    body: 'We pair finance and technology leadership in the same engagement when the work requires both: ERP selections that reshape the finance function, AI adoptions that change the operating model, and security investments that gate enterprise contracts. Holding both disciplines under one engagement reduces coordination overhead and clarifies accountability.',
+    title: 'Cross-functional work, single accountable team',
+    body: 'When an engagement requires both finance and technology leadership — ERP selections that reshape the finance function, AI adoptions that change the operating model, security investments that gate enterprise contracts — the same senior team holds the integration. No second vendor to onboard mid-engagement, no coordination overhead between disciplines, one accountable lead.',
   },
   {
     title: 'Senior practitioners, not junior teams with senior sales',

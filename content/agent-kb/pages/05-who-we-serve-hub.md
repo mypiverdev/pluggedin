@@ -97,8 +97,8 @@ Different audiences. Different shapes of engagement. The same standard of work.
 ### Senior practitioners do the work
 Across every audience, the people you meet are the people who deliver. No bait and switch. No layered teams. The senior judgment you need most is the senior judgment you actually get.
 
-### Three offices, integrated
-Every audience can pull from all three offices — finance, technology, strategy — within a single engagement. Most engagements move across at least two. The integration happens inside the firm, not at your project-management overhead.
+### Cross-functional work, single accountable team
+Every audience can pull finance, technology, and strategy expertise into a single engagement. Most engagements cross at least two disciplines. The integration happens inside the firm — not at your project-management overhead.
 
 ### AI in our toolkit, judgment in our chair
 Every engagement uses our AI-amplified delivery model by default — or our AI-free delivery on request. The choice is yours. The same data protection, the same senior practitioners, applies in either mode. See our [AI Principles](/ai-principles) for how that works.

@@ -102,8 +102,8 @@ export default function WhoWeServePage() {
               body: 'Across every audience, the delivery lead is named before kickoff and remains accountable for the work. The senior judgment you need most is the senior judgment you actually get.',
             },
             {
-              title: 'Three offices, integrated',
-              body: 'Every audience can pull from all three offices — finance, technology, strategy — within a single engagement. Most engagements move across at least two. The integration happens inside the firm, not at your project-management overhead.',
+              title: 'Cross-functional work, single accountable team',
+              body: 'Every audience can pull finance, technology, and strategy expertise into a single engagement. Most engagements cross at least two disciplines. The integration happens inside the firm — not at your project-management overhead.',
             },
             {
               title: 'AI in our toolkit, judgment in our chair',

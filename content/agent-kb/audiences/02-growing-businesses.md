@@ -155,7 +155,7 @@ What we hear most often.
 
 **Four differentiation blocks:**
 
-### Finance and technology under one roof
+### Cross-functional work, single accountable team
 Most fractional firms specialize in one or the other. We do both, because the most consequential growing-business decisions sit at the intersection — ERP selections that reshape the finance function, AI adoptions that change the operating model, security investments that gate enterprise contracts. Having the same firm hold both sides of the conversation is faster, cleaner, and produces better decisions.
 
 ### Senior practitioners, not junior teams with senior sales

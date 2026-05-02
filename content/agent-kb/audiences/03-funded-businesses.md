@@ -162,7 +162,7 @@ Some engagements work best when the borrower has skin in the game. We support co
 The work, when it matters.
 
 **Body intro:**
-Our TA capability spans the same three offices that serve our other clients — finance, technology, and strategy. For borrowers and grantees, that breadth matters. Most small businesses don't have a single neat problem; they have several connected ones. We can move fluidly across them.
+Our TA capability spans the same disciplines that serve our other clients — finance, technology, and strategy. For borrowers and grantees, that integration matters. Most small businesses don't have a single neat problem; they have several connected ones. We can move across them in a single engagement, with the same senior team holding the work.
 
 **Three column blocks:**
 

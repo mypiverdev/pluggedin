@@ -45,13 +45,13 @@ export default function ServicesPage() {
           <div className="grid items-center gap-12 lg:grid-cols-[1fr_0.82fr]">
             <div>
               <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-                Three offices. One firm.
+                Senior leadership across the work that crosses functions.
               </Heading>
               <Lede color="light" className="max-w-2xl">
-                PluggedIn brings finance leadership, technology leadership, and transformation
-                strategy under one roof. Whatever the question — a finance system that&apos;s hit
-                its ceiling, a technology stack that needs to scale, a transition that has to land —
-                we move across all three offices when the work demands it.
+                Most consequential work doesn&apos;t stay neatly inside finance, technology, or
+                strategy. PluggedIn delivers across the boundary, with the same senior team holding
+                the integration. When an engagement crosses functions, the handoff happens inside
+                the firm — not between vendors.
               </Lede>
             </div>
             <HeroMotion variant="services" />
@@ -64,7 +64,7 @@ export default function ServicesPage() {
         <div className="max-w-prose mx-auto">
           <Eyebrow>HOW THIS WORKS</Eyebrow>
           <Heading variant="h2" className="mb-8">
-            Why one firm, three offices.
+            Why the work crosses functions, and why the firm is built that way.
           </Heading>
           <div className="space-y-5 text-body text-muted">
             <p>

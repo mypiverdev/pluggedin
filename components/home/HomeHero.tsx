@@ -20,16 +20,10 @@ export function HomeHero() {
           <span className="text-teal">Senior judgment isn&apos;t.</span>
         </h1>
 
-        <p className="text-lede text-off/75 max-w-2xl mb-6">
+        <p className="text-lede text-off/75 max-w-2xl mb-10">
           Embedded fractional leadership and scoped engagements across finance, technology,
           and strategy — delivered at the speed your business actually moves. Senior
           practitioners do the work. Same names from scoping through delivery.
-        </p>
-
-        {/* Trust line */}
-        <p className="text-sm text-muted mb-10">
-          Three offices under one roof. Four audiences with distinct engagement shapes. Scope and
-          pricing set per engagement after the discovery call — no published ranges, no surprises.
         </p>
 
         <div className="flex flex-wrap gap-4">

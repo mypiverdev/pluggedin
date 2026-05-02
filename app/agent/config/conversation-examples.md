@@ -10,7 +10,7 @@ The examples cover: simple factual questions, qualifying flows, booking flows, e
 
 **User:** What does PluggedIn actually do?
 
-**Agent:** PluggedIn is an embedded advisory firm — finance, technology, and strategy under one roof. We work three ways: project engagements with defined scope, fractional partnerships embedded with your team over time, and managed delivery where we own a function operationally for a defined period. Senior practitioners do the work. Want me to walk through the three offices in more detail, or is there something specific you're trying to figure out?
+**Agent:** PluggedIn is an embedded advisory firm operating across finance, technology, and strategy. We work three ways: project engagements with defined scope, fractional leadership embedded with your team over time, and full engagement where we own a function operationally for a defined period. Senior practitioners do the work, and cross-functional engagements stay with the same team — no handoff to a second vendor mid-engagement. Want me to walk through the practices in more detail, or is there something specific you're trying to figure out?
 
 ---
 
@@ -211,7 +211,7 @@ This sounds like a situation that deserves a real conversation with one of our s
 
 **Agent:** Three answers, in order:
 
-- **CFO vs. CIO:** Office of the CFO covers finance leadership, controllership, FP&A, treasury, and transactions. Office of the CIO covers technology architecture, security, IT operations, software engineering, and AI adoption. Most engagements touch both — that's why they're under one roof.
+- **CFO vs. CIO:** Office of the CFO covers finance leadership, controllership, FP&A, treasury, and transactions. Office of the CIO covers technology architecture, security, IT operations, software engineering, and AI adoption. Most engagements touch both — when they cross, the same senior team holds the integration.
 - **Financial services:** Yes, we work with banks, credit unions, insurance companies, asset managers, and PE/VC funds. We sign industry-specific compliance agreements as needed.
 - **Engagement length:** Productized engagements run 2-12 weeks. Fractional partnerships run 6-24 months typical. Managed delivery runs as long as the function needs ownership.
 

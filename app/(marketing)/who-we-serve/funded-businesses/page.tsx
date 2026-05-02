@@ -279,10 +279,11 @@ export default function FundedBusinessesPage() {
           The work, when it matters.
         </Heading>
         <p className="text-body text-muted mb-10 max-w-2xl">
-          Our TA capability spans the same three offices that serve our other clients — finance,
-          technology, and strategy. For borrowers and grantees, that breadth matters. Most small
-          businesses don&apos;t have a single neat problem; they have several connected ones. We
-          can move fluidly across them.
+          Our TA capability spans the same disciplines that serve our other clients — finance,
+          technology, and strategy. For borrowers and grantees, that integration matters. Most
+          small businesses don&apos;t have a single neat problem; they have several connected ones.
+          We can move across them in a single engagement, with the same senior team holding the
+          work.
         </p>
         <div className="grid gap-6 sm:grid-cols-3">
           {[

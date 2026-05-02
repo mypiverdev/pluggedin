@@ -30,7 +30,7 @@ export const metadata = {
 Human-led. AI-amplified.
 
 **Sub-headline (lede style):**
-PluggedIn Advisory partners with business leaders — CFOs, CIOs, founders, funders (lenders, private equity, grant providers), and the executives across every function — to do the work that drives the next chapter. Finance, technology, and strategy under one roof.
+PluggedIn Advisory partners with business leaders — CFOs, CIOs, founders, funders (lenders, private equity, grant providers), and the executives across every function — to do the work that drives the next chapter. Senior leadership across finance, technology, and strategy, with cross-functional work held by the same team.
 
 **Trust line (smaller, accents):**
 Embedded advisory. Senior practitioners doing the work. Your data and decisions, never out of your control.
@@ -78,10 +78,10 @@ const signals = [
 **Eyebrow:** WHAT WE DO
 
 **Heading:**
-Three offices. One firm. The full picture.
+The work that crosses functions, delivered without coordination overhead.
 
 **Section intro:**
-Most firms make you choose between strategic advisors and the people who execute. We don't. PluggedIn brings finance leadership, technology leadership, and transformation strategy under one roof — and into one engagement when that's what the work requires.
+Most firms make you choose between strategic advisors and the people who execute. We don't. PluggedIn delivers finance leadership, technology leadership, and transformation strategy in the same engagement when that's what the work requires — same senior team, no handoff to a second vendor.
 
 **Three cards (pull from `content/services.ts`):**
 

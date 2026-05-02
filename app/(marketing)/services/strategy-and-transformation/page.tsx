@@ -176,9 +176,10 @@ export default function StrategyTransformationPage() {
               strategy and the implementation.
             </p>
             <p>
-              This is the structural advantage of organizing around three offices under one roof.
-              Strategy &amp; Transformation engagements that cross into finance or technology do
-              so with fewer handoffs, a named accountable lead, and explicit scope boundaries.
+              The structural difference: cross-functional engagements stay inside the firm. Strategy
+              &amp; Transformation work that pulls in finance or technology does so with the same
+              senior team, fewer handoffs, a named accountable lead, and explicit scope boundaries
+              — not by adding a second vendor mid-engagement.
             </p>
           </div>
         </div>

@@ -55,8 +55,8 @@ const differentiators = [
     body: 'The senior practitioner you meet in the first conversation is the senior practitioner who delivers. Engagements aren\'t staffed with a senior partner up front and junior consultants for the duration. Direct access to senior judgment is structural, not negotiable.',
   },
   {
-    title: 'Three offices, one engagement',
-    body: 'Most enterprise initiatives cross finance, technology, and strategy. A transformation needs financial impact modeling, system implementation, and operating model redesign — usually all three. We deliver across all three offices in a single engagement, with the same senior team holding the integration. No three-vendor coordination overhead.',
+    title: 'Cross-functional work, single accountable team',
+    body: 'Most enterprise initiatives cross finance, technology, and strategy. A transformation needs financial impact modeling, system implementation, and operating model redesign together. We deliver the cross-functional work in a single engagement, with the same senior team holding the integration. No multi-vendor coordination overhead, no scope-of-work gaps where the disciplines meet.',
   },
   {
     title: 'AI-amplified delivery, transparent governance',

@@ -138,7 +138,7 @@ One firm. Three offices. Four audiences.
 
 PluggedIn is structured around three connected service offices — Office of the CFO, Office of the CIO, and Strategy & Transformation — and four distinct audiences who buy our work in different ways.
 
-The structure isn't accidental. Most professional services questions sit at the intersection of finance and technology, with strategy as the connective tissue. Treating these as one firm rather than three separate practices means a single engagement can move fluidly across all three offices when the work demands it. A finance transformation rarely stays purely a finance project. A technology rollout almost always has financial implications. We built the firm to handle that reality without forcing the client to coordinate three different vendors.
+The structure isn't accidental. Most professional services questions sit at the intersection of finance and technology, with strategy as the connective tissue. A finance transformation rarely stays purely a finance project. A technology rollout almost always has financial implications. The firm is built so that when an engagement crosses functions, the same senior team holds the integration — not a second vendor you have to onboard mid-engagement.
 
 The four audiences — enterprises, growing businesses, funded businesses, and AI-empowered builders — share talent, methodology, and IP, but each gets a delivery model tailored to its buyer, scale, and pace. Same standard of work, different shape of engagement.
 

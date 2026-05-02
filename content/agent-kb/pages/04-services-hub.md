@@ -25,10 +25,10 @@ export const metadata = {
 ## Section 1 — Hero
 
 **Headline:**
-Three offices. One firm.
+Senior leadership across the work that crosses functions.
 
 **Sub-headline:**
-PluggedIn brings finance leadership, technology leadership, and transformation strategy under one roof. Whatever the question — a finance system that's hit its ceiling, a technology stack that needs to scale, a transition that has to land — we move across all three offices when the work demands it.
+Most consequential work doesn't stay neatly inside finance, technology, or strategy. PluggedIn delivers across the boundary, with the same senior team holding the integration. When an engagement crosses functions, the handoff happens inside the firm — not between vendors.
 
 **Background:** Deep navy with `<HeroPattern />` at 15% opacity.
 
@@ -39,7 +39,7 @@ PluggedIn brings finance leadership, technology leadership, and transformation s
 **Eyebrow:** HOW THIS WORKS
 
 **Heading:**
-Why one firm, three offices.
+Why the work crosses functions, and why the firm is built that way.
 
 **Body (three paragraphs):**
 

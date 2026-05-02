@@ -82,7 +82,7 @@ What enterprise leaders tell us made the difference.
 The senior practitioner you meet in the first conversation is the senior practitioner who delivers. Engagements aren't staffed with a senior partner up front and junior consultants for the duration. Direct access to senior judgment is structural, not negotiable.
 
 ### Three offices, one engagement
-Most enterprise initiatives cross finance, technology, and strategy. A transformation needs financial impact modeling, system implementation, and operating model redesign — usually all three. We deliver across all three offices in a single engagement, with the same senior team holding the integration. No three-vendor coordination overhead.
+Most enterprise initiatives cross finance, technology, and strategy. A transformation needs financial impact modeling, system implementation, and operating model redesign together. We deliver the cross-functional work in a single engagement, with the same senior team holding the integration. No multi-vendor coordination overhead, no scope-of-work gaps where the disciplines meet.
 
 ### AI-amplified delivery, transparent governance
 We use AI in our own delivery — and we're explicit about how. Our practitioners use enterprise-grade AI tools, configured for zero data retention and no model training on your information. We can deliver in AI-Free mode for engagements where regulatory caution or internal policy calls for it. The choice is yours, named in the engagement letter. See our [AI Principles](/ai-principles) for the full posture.

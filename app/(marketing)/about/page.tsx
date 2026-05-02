@@ -259,20 +259,19 @@ export default function AboutPage() {
           </Heading>
           <div className="space-y-5 text-body text-muted">
             <p>
-              PluggedIn is structured around three connected service offices — Office of the CFO,
-              Office of the CIO, and Strategy &amp; Transformation — and four distinct audiences who
-              buy our work in different ways. Many advisory firms specialize in one of these
-              functions. We staff across all three offices so a single engagement can move fluidly
-              between them.
+              PluggedIn is structured around connected service practices — Office of the CFO,
+              Office of the CIO, and Office of Strategy &amp; Transformation — and four distinct
+              audiences who buy our work in different ways. Many advisory firms specialize in one
+              function. We staff across the boundary so a single engagement can move where the work
+              actually goes.
             </p>
             <p>
               The structure isn&apos;t accidental. Most professional services questions sit at the
-              intersection of finance and technology, with strategy as the connective tissue.
-              Treating these as one firm rather than three separate practices means a single
-              engagement can move fluidly across all three offices when the work demands it. A
+              intersection of finance and technology, with strategy as the connective tissue. A
               finance transformation rarely stays purely a finance project. A technology rollout
-              almost always has financial implications. We built the firm to handle that reality
-              without forcing the client to coordinate three different vendors.
+              almost always has financial implications. The firm is built so that when an engagement
+              crosses functions, the same senior team holds the integration — not a second vendor
+              you have to onboard mid-engagement.
             </p>
             <p>
               The four audiences — enterprises, growing businesses, funded businesses, and
