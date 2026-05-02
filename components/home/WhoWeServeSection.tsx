@@ -13,7 +13,7 @@ export function WhoWeServeSection() {
     <Section variant="light" id="who-we-serve">
       <Eyebrow>WHO WE SERVE</Eyebrow>
       <Heading variant="h2" className="mb-4 max-w-lg">
-        Built for leaders with consequential work on the table.
+        Built for leaders running real work — across distinct audiences.
       </Heading>
       <p className="text-body text-muted max-w-2xl mb-12">
         A mid-market manufacturer, an AI-built SaaS founder, a CDFI delivering capital to small

@@ -12,10 +12,10 @@ import { audiences } from '@/content/audiences'
 export const metadata: Metadata = {
   title: 'Who We Serve — PluggedIn Advisory',
   description:
-    'Built for leaders with consequential work on the table. PluggedIn serves enterprises, growing businesses, funded businesses, and AI-empowered builders.',
+    'Built for leaders running real work — across distinct audiences. PluggedIn serves enterprises, growing businesses, funded businesses, and AI-empowered builders.',
   openGraph: {
     title: 'Who We Serve — PluggedIn Advisory',
-    description: 'Built for leaders with consequential work on the table.',
+    description: 'Built for leaders running real work — across distinct audiences.',
     images: [{ url: '/brand/pluggedin-og-card.png', width: 1200, height: 630 }],
     type: 'website',
   },
@@ -30,7 +30,7 @@ export default function WhoWeServePage() {
           <div className="grid items-center gap-12 lg:grid-cols-[1fr_0.82fr]">
             <div>
               <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-                Built for leaders with consequential work on the table.
+                Built for leaders running real work — across distinct audiences.
               </Heading>
               <Lede color="light" className="max-w-2xl">
                 PluggedIn is built to serve four distinct audiences, each with its own buying
