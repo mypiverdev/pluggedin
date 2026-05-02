@@ -2,26 +2,135 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Brand CSS variables — single source of truth for raw color values.
+   Tailwind config mirrors these; both must stay in sync.
+   Source: PluggedIn Advisory brand sheet. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-navy: #0c1a2b;
+  --color-teal: #00b2a9;
+  --color-blue: #1d4edb;
+  --color-slate: #1e3a5f;
+  --color-off: #f2f4f7;
+  --color-text: #0d1117;
+  --color-muted: #475467;
+
+  /* Font is injected by next/font as a CSS variable */
+  --font-poppins: 'Poppins', ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Base resets and sensible defaults */
+@layer base {
+  html {
+    scroll-behavior: smooth;
   }
-}
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  /* Respect reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    @apply bg-off text-ink antialiased;
+    font-family: var(--font-poppins);
+  }
+
+  /* Focus ring: teal at 50% opacity for all interactive elements */
+  :focus-visible {
+    outline: 2px solid #00b2a980;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply text-ink;
+    font-family: var(--font-poppins);
+  }
+
+  /* Prose link styling for MDX content */
+  .prose a {
+    @apply text-teal underline decoration-teal/40 underline-offset-2;
+  }
+
+  .prose a:hover {
+    @apply decoration-teal;
+  }
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
   }
+}
+
+/* Animated brand mark — stroke-dashoffset "drawing" loop.
+   Each of the three strokes draws over 2.4s, staggered by 0.4s, then pauses
+   for ~2s before looping. prefers-reduced-motion freezes at fully drawn state. */
+.animated-mark__stroke {
+  stroke-dasharray: 240;
+  stroke-dashoffset: 240;
+  animation: draw-mark 7s ease-in-out infinite;
+}
+.animated-mark__stroke--1 {
+  animation-delay: 0s;
+}
+.animated-mark__stroke--2 {
+  animation-delay: 0.4s;
+}
+.animated-mark__stroke--3 {
+  animation-delay: 0.8s;
+}
+
+@keyframes draw-mark {
+  0% {
+    stroke-dashoffset: 240;
+  }
+  35% {
+    stroke-dashoffset: 0;
+  }
+  75% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: 240;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated-mark__stroke {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Skip link — renders off-screen, surfaces on focus for keyboard users */
+.skip-link {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 50;
+  padding: 0.5rem 1rem;
+  background: #00b2a9;
+  color: #0c1a2b;
+  font-weight: 600;
+  font-size: 0.875rem;
+  transform: translateY(-100%);
+  transition: transform 0.15s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
 }

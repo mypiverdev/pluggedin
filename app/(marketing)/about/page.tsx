@@ -1,0 +1,342 @@
+import type { Metadata } from 'next'
+import Link from 'next/link'
+import { HeroVideo } from '@/components/brand/HeroVideo'
+import { HeroPattern } from '@/components/brand/HeroPattern'
+import { Section } from '@/components/ui/Section'
+import { Eyebrow } from '@/components/ui/Eyebrow'
+import { Heading } from '@/components/ui/Heading'
+import { Lede } from '@/components/ui/Lede'
+import { PrincipleBlock } from '@/components/shared/PrincipleBlock'
+import { CTABlock } from '@/components/shared/CTABlock'
+import { Button } from '@/components/ui/Button'
+
+export const metadata: Metadata = {
+  title: 'About — PluggedIn Advisory',
+  description:
+    'PluggedIn Advisory is an embedded advisory firm. Senior human expertise, amplified by intelligent technology, delivered without the overhead of legacy firms.',
+  openGraph: {
+    title: 'About — PluggedIn Advisory',
+    description: 'Embedded advisory across finance, technology, and strategy.',
+    images: [{ url: '/brand/pluggedin-og-card.png', width: 1200, height: 630 }],
+    type: 'website',
+  },
+}
+
+const standards = [
+  {
+    number: 1,
+    title: 'Senior practitioners do the work.',
+    body: 'The people you meet in the first conversation are the people who deliver. No bait and switch. No layered teams. Direct access to senior judgment is structural.',
+  },
+  {
+    number: 2,
+    title: 'AI in our toolkit, judgment in our chair.',
+    body: "AI accelerates the work. Humans decide. Your data stays in enterprise environments configured for zero retention. We're explicit about where AI is used and where it isn't.",
+  },
+  {
+    number: 3,
+    title: 'Outcome over hours.',
+    body: "We price productized engagements on outcome and scope, not on timesheets. You know what you're getting before the engagement begins.",
+  },
+]
+
+export default function AboutPage() {
+  return (
+    <>
+      {/* Section 1 — Hero */}
+      <section className="relative bg-navy overflow-hidden py-24 md:py-32">
+        <HeroVideo src="/video/hero-blue-particles.mp4" overlayOpacity={0.74} />
+        <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
+          <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
+            Built for the way the world works now.
+          </Heading>
+          <Lede color="light" className="max-w-2xl">
+            PluggedIn Advisory is an embedded advisory firm built around a simple idea: senior human
+            expertise, amplified by intelligent technology, delivered without the overhead of legacy
+            firms.
+          </Lede>
+        </div>
+      </section>
+
+      {/* Section 2 — Our Philosophy */}
+      <Section variant="light">
+        <div className="max-w-prose mx-auto">
+          <Eyebrow>OUR PHILOSOPHY</Eyebrow>
+          <Heading variant="h2" className="mb-8">
+            Human-led. AI-amplified. Always in that order.
+          </Heading>
+          <div className="space-y-5 text-body text-muted">
+            <p>
+              We believe the best professional services work happens at the intersection of two
+              things that most firms still keep separate — deep human judgment and modern intelligent
+              tooling. The firms above us in size are too institutional to move quickly with AI. The
+              firms beside us in scale are mostly choosing one side or the other. We chose to do
+              both, deliberately and from day one.
+            </p>
+            <p>
+              What that looks like in practice: senior practitioners hold every decision. AI handles
+              the parts of the work where speed, pattern-matching, and scale matter more than
+              judgment — document review, scenario modeling, first-draft analysis, code analysis,
+              research synthesis. The line between the two is drawn intentionally, communicated
+              clearly, and never crossed without you knowing.
+            </p>
+            <p>
+              We don&apos;t think this is a temporary configuration. We think it&apos;s how good
+              professional services work will be done from now on. We built the firm around it.
+              That&apos;s what we mean when we say we plug into the system and make it work.
+            </p>
+          </div>
+        </div>
+      </Section>
+
+      {/* Section 3 — Our Approach */}
+      <Section variant="light">
+        <div className="max-w-prose mx-auto">
+          <Eyebrow>OUR APPROACH</Eyebrow>
+          <Heading variant="h2" className="mb-6">
+            Customized engagements, never cookie-cutter.
+          </Heading>
+          <p className="text-body text-muted mb-8">
+            Every business has its own gravity. A mid-market manufacturer with a finance-systems gap
+            doesn&apos;t need the same engagement as a CDFI delivering technical assistance to its
+            borrowers, or a founder with an AI-built product trying to scale into enterprise
+            contracts. The fundamentals of good work are constant — clarity of scope, senior people,
+            real accountability — but the shape of the engagement should fit the situation.
+          </p>
+          <p className="text-sm font-semibold text-ink mb-6">We work three ways:</p>
+          <div className="space-y-6">
+            <div>
+              <div className="w-8 h-px bg-teal mb-3" aria-hidden="true" />
+              <h3 className="text-heading-md font-semibold text-ink mb-2">Project engagements</h3>
+              <p className="text-body text-muted">
+                Defined scope, defined timeline, defined outcome. Productized where the work is
+                repeatable, custom where it isn&apos;t.
+              </p>
+            </div>
+            <div>
+              <div className="w-8 h-px bg-teal mb-3" aria-hidden="true" />
+              <h3 className="text-heading-md font-semibold text-ink mb-2">
+                Fractional partnerships
+              </h3>
+              <p className="text-body text-muted">
+                Embedded alongside your team for the long arc, scaling our involvement up and down
+                as the business needs.
+              </p>
+            </div>
+            <div>
+              <div className="w-8 h-px bg-teal mb-3" aria-hidden="true" />
+              <h3 className="text-heading-md font-semibold text-ink mb-2">Managed delivery</h3>
+              <p className="text-body text-muted">
+                Operational ownership of a function, with a service-level commitment and a clear
+                handback plan when you&apos;re ready.
+              </p>
+            </div>
+          </div>
+          <p className="text-body text-muted mt-8 italic">
+            Integration without chaos. Structure without rigidity. Movement with control.
+          </p>
+          <p className="text-body text-muted mt-4">
+            Every engagement starts with a conversation about which of these fits, and a written
+            scope before any work begins. No surprise pricing. No expanding teams. No bait and
+            switch.
+          </p>
+        </div>
+      </Section>
+
+      {/* Section 4 — R&D and Innovation */}
+      <Section variant="light">
+        <div className="max-w-prose mx-auto">
+          <Eyebrow>R&amp;D AND INNOVATION</Eyebrow>
+          <Heading variant="h2" className="mb-6">
+            The firm we are tomorrow depends on the work we do today.
+          </Heading>
+          <p className="text-body text-muted mb-4">
+            A meaningful share of our time goes into research and development — testing new AI tools
+            and workflows, building internal methodologies, evaluating emerging platforms, and
+            understanding what&apos;s coming before our clients have to.
+          </p>
+          <p className="text-sm font-semibold text-ink mb-6">
+            This isn&apos;t research for its own sake. It&apos;s how we stay ahead of three things
+            that matter to the people we work with:
+          </p>
+          <div className="space-y-6">
+            <div>
+              <div className="w-8 h-px bg-teal mb-3" aria-hidden="true" />
+              <h3 className="text-heading-md font-semibold text-ink mb-2">
+                What&apos;s actually working in AI delivery.
+              </h3>
+              <p className="text-body text-muted">
+                The space is moving fast. The tooling that produces real practitioner uplift in a
+                given quarter isn&apos;t always the tooling that was best the quarter before. We
+                test continuously, measure honestly, and adopt only what earns its place.
+              </p>
+            </div>
+            <div>
+              <div className="w-8 h-px bg-teal mb-3" aria-hidden="true" />
+              <h3 className="text-heading-md font-semibold text-ink mb-2">
+                What&apos;s about to become a problem.
+              </h3>
+              <p className="text-body text-muted">
+                Regulatory shifts, security threats, technical debt patterns in AI-generated code,
+                compliance posture for enterprise AI deployments — these all surface faster in deep
+                practitioner work than in industry analysis. When we see it first, we tell you
+                first.
+              </p>
+            </div>
+            <div>
+              <div className="w-8 h-px bg-teal mb-3" aria-hidden="true" />
+              <h3 className="text-heading-md font-semibold text-ink mb-2">
+                What our four audiences need next.
+              </h3>
+              <p className="text-body text-muted">
+                Enterprises, growing businesses, funded businesses, and AI-empowered builders all
+                face different versions of the same underlying questions. R&amp;D is how we keep all
+                four practices sharp simultaneously.
+              </p>
+            </div>
+          </div>
+          <p className="text-body text-muted mt-6">
+            When something we learn is worth sharing, we publish it. Our{' '}
+            <Link href="/insights" className="text-teal hover:underline">
+              Insights
+            </Link>{' '}
+            are where that thinking lives.
+          </p>
+        </div>
+      </Section>
+
+      {/* Section 5 — Our Network */}
+      <Section variant="light">
+        <div className="max-w-prose mx-auto">
+          <Eyebrow>OUR NETWORK</Eyebrow>
+          <Heading variant="h2" className="mb-8">
+            A global network, mobilized when it matters.
+          </Heading>
+          <div className="space-y-5 text-body text-muted">
+            <p>
+              Behind every PluggedIn engagement is a network of senior practitioners, industry
+              specialists, and technology experts we mobilize when the work calls for them. The
+              network spans finance, technology, security, regulatory, and industry-specific depth
+              across multiple geographies.
+            </p>
+            <p>
+              What this means for clients: when an engagement needs depth that goes beyond the
+              practitioners in the room, we don&apos;t slow down to hire it or hand it off. We bring
+              it in. The network is structural, not aspirational — built over years of working
+              alongside trusted specialists who deliver to our standard. Embedded delivery, without
+              the bureaucracy.
+            </p>
+            <p>
+              What this also means: PluggedIn stays lean by design. We don&apos;t carry overhead we
+              don&apos;t need. The network gives us reach without bureaucracy.
+            </p>
+          </div>
+        </div>
+      </Section>
+
+      {/* Section 6 — Our Model */}
+      <Section variant="light">
+        <div className="max-w-prose mx-auto">
+          <Eyebrow>OUR MODEL</Eyebrow>
+          <Heading variant="h2" className="mb-8">
+            One firm. Three offices. Four audiences.
+          </Heading>
+          <div className="space-y-5 text-body text-muted">
+            <p>
+              PluggedIn is structured around three connected service offices — Office of the CFO,
+              Office of the CIO, and Strategy &amp; Transformation — and four distinct audiences who
+              buy our work in different ways.
+            </p>
+            <p>
+              The structure isn&apos;t accidental. Most professional services questions sit at the
+              intersection of finance and technology, with strategy as the connective tissue.
+              Treating these as one firm rather than three separate practices means a single
+              engagement can move fluidly across all three offices when the work demands it. A
+              finance transformation rarely stays purely a finance project. A technology rollout
+              almost always has financial implications. We built the firm to handle that reality
+              without forcing the client to coordinate three different vendors.
+            </p>
+            <p>
+              The four audiences — enterprises, growing businesses, funded businesses, and
+              AI-empowered builders — share talent, methodology, and IP, but each gets a delivery
+              model tailored to its buyer, scale, and pace. Same standard of work, different shape
+              of engagement.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-4 mt-8">
+            <Button href="/services" variant="primary">
+              Explore our Services
+            </Button>
+            <Button href="/who-we-serve" variant="secondary">
+              Explore Who We Serve
+            </Button>
+          </div>
+        </div>
+      </Section>
+
+      {/* Section 7 — Our Standard */}
+      <Section variant="dark">
+        <div className="max-w-2xl mx-auto">
+          <Eyebrow color="light">OUR STANDARD</Eyebrow>
+          <Heading variant="h2" color="light" className="mb-4">
+            What we won&apos;t compromise on.
+          </Heading>
+          <p className="text-body text-off/70 mb-10">
+            Three things hold across every engagement, every audience, every office:
+          </p>
+          <div className="space-y-8">
+            {standards.map((s) => (
+              <PrincipleBlock key={s.number} {...s} />
+            ))}
+          </div>
+          <p className="mt-10 text-sm text-off/60">
+            Read our{' '}
+            <Link href="/ai-principles" className="text-teal hover:underline">
+              AI Principles
+            </Link>{' '}
+            →
+          </p>
+        </div>
+      </Section>
+
+      {/* Section 8 — Memberships and Recognition */}
+      <Section variant="light">
+        <div className="max-w-prose mx-auto">
+          <Eyebrow>MEMBERSHIPS AND RECOGNITION</Eyebrow>
+          {/* Implementation note: build this section to render badges as a horizontal
+              logo strip when added. For launch, render as muted-text paragraph. */}
+          <p className="text-body text-muted italic">
+            Microsoft Partner{' '}
+            <span className="not-italic text-xs text-muted/60">(badge once approved)</span>. SOC 2
+            readiness program{' '}
+            <span className="not-italic text-xs text-muted/60">(in progress)</span>. Active
+            membership in industry associations supporting our work in financial services, energy,
+            technical assistance, and AI delivery{' '}
+            <span className="not-italic text-xs text-muted/60">(populated as confirmed)</span>.
+          </p>
+        </div>
+      </Section>
+
+      {/* Section 9 — Closing CTA */}
+      <section className="relative bg-navy overflow-hidden py-section">
+        <HeroPattern opacity={0.1} />
+        <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
+          <CTABlock
+            headline="Want to see if we're the right partner?"
+            subheadline="The fastest way to find out is a conversation. We'll tell you within one call whether we're a fit — and if we're not, we'll often know who is. If we are, we'll plug in and make it work."
+            actions={[
+              { label: 'Start a Conversation', href: '/contact', variant: 'primary' },
+            ]}
+          />
+          <p className="text-center text-sm text-off/50 mt-4">
+            Or read our{' '}
+            <Link href="/ai-principles" className="text-teal hover:underline">
+              AI Principles
+            </Link>{' '}
+            to see exactly how we work.
+          </p>
+        </div>
+      </section>
+    </>
+  )
+}

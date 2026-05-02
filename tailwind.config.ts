@@ -8,22 +8,26 @@ const config: Config = {
   ],
   theme: {
     extend: {
-      // Brand palette — these mirror the CSS variables in globals.css.
+      // Brand palette — mirrors the CSS variables in globals.css.
+      // Source of truth: PluggedIn Advisory brand sheet.
       // Keep in sync if values change.
       colors: {
-        navy: '#0A1628',
-        teal: '#00D4B4',
+        navy: '#0C1A2B',
+        teal: '#00B2A9',
+        blue: {
+          brand: '#1D4EDB',
+        },
         slate: {
           brand: '#1E3A5F',
         },
-        off: '#F8FAFB',
+        off: '#F2F4F7',
         ink: '#0D1117',
         muted: '#475467',
       },
       fontFamily: {
-        // Inter is injected by next/font; this fallback stack is for Tailwind
+        // Poppins is injected by next/font; this fallback stack is for Tailwind
         // utility classes that reference font-sans before the CSS var is set.
-        sans: ['var(--font-inter)', 'Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        sans: ['var(--font-poppins)', 'Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
       fontSize: {
         // Hero headline sizing: 64-80px desktop / 40-48px mobile
@@ -46,7 +50,7 @@ const config: Config = {
       },
       // Teal focus ring at 50% opacity for accessibility
       ringColor: {
-        DEFAULT: '#00D4B480',
+        DEFAULT: '#00B2A980',
       },
     },
   },

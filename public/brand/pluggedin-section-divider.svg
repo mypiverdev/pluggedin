@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" role="img" aria-labelledby="title">
+  <title id="title">PluggedIn section divider</title>
+
+  <!-- Left line -->
+  <line x1="0" y1="12" x2="540" y2="12" stroke="#1E3A5F" stroke-width="1"/>
+
+  <!-- Center interweave -->
+  <g transform="translate(540, 0)">
+    <path d="M 0 12 Q 30 12, 60 4 Q 90 -4, 120 12" fill="none" stroke="#00B2A9" stroke-width="2"/>
+    <path d="M 0 12 Q 30 12, 60 20 Q 90 28, 120 12" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+    <circle cx="60" cy="12" r="3" fill="#00B2A9"/>
+  </g>
+
+  <!-- Right line -->
+  <line x1="660" y1="12" x2="1200" y2="12" stroke="#1E3A5F" stroke-width="1"/>
+</svg>

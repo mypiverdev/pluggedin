@@ -1,0 +1,27 @@
+<svg viewBox="0 0 500 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">PluggedIn Advisory</title>
+  <desc id="desc">PluggedIn Advisory horizontal logo: three interwoven strokes (navy, teal, blue) plus PluggedIn wordmark and ADVISORY tagline in Poppins.</desc>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap');
+      .text-plugged { font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 52px; fill: #0C1A2B; }
+      .text-in { font-family: 'Poppins', sans-serif; font-weight: 500; font-size: 52px; fill: #00B2A9; }
+      .text-advisory { font-family: 'Poppins', sans-serif; font-weight: 400; font-size: 16px; fill: #0C1A2B; letter-spacing: 0.58em; }
+      .accent-line { stroke: #00B2A9; stroke-width: 2.5; }
+      .icon-path { fill: none; stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <g transform="translate(20, 25)">
+    <path class="icon-path" stroke="#1D4EDB" d="M 15 75 L 40 75 C 50 75, 50 60, 60 60 C 70 60, 70 75, 80 75 L 105 75" />
+    <path class="icon-path" stroke="#00B2A9" d="M 15 50 L 40 50 C 60 50, 60 25, 80 25 L 105 25" />
+    <path class="icon-path" stroke="#0C1A2B" d="M 15 25 L 40 25 C 60 25, 60 50, 80 50 L 105 50" />
+  </g>
+
+  <text x="160" y="75">
+    <tspan class="text-plugged">Plugged</tspan><tspan class="text-in">In</tspan>
+  </text>
+  <line x1="160" y1="105" x2="200" y2="105" class="accent-line" />
+  <text x="215" y="110" class="text-advisory">ADVISORY</text>
+  <line x1="390" y1="105" x2="430" y2="105" class="accent-line" />
+</svg>

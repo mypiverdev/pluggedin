@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">PluggedIn Advisory Open Graph Card</title>
+  <desc id="desc">Open Graph share card: tagline, mark, and identity on dark navy.</desc>
+
+  <rect width="1200" height="630" fill="#0C1A2B"/>
+
+  <!-- Background pattern: parallel flowing lines -->
+  <g opacity="0.12">
+    <path d="M -50 100 Q 300 100, 600 300 Q 900 500, 1250 500" fill="none" stroke="#00B2A9" stroke-width="2"/>
+    <path d="M -50 200 Q 300 200, 600 320 Q 900 440, 1250 440" fill="none" stroke="#1E3A5F" stroke-width="2"/>
+    <path d="M -50 300 Q 300 300, 600 340 Q 900 380, 1250 380" fill="none" stroke="#F2F4F7" stroke-width="1"/>
+    <path d="M -50 400 Q 300 400, 600 360 Q 900 320, 1250 320" fill="none" stroke="#1D4EDB" stroke-width="2"/>
+    <path d="M -50 500 Q 300 500, 600 380 Q 900 260, 1250 260" fill="none" stroke="#00B2A9" stroke-width="2"/>
+  </g>
+
+  <!-- Mark + wordmark in upper-left. Mark scaled 1.4x: paths in 150 unit space. -->
+  <g transform="translate(80, 65)">
+    <g transform="scale(1.4)">
+      <g transform="translate(15, 25)">
+        <path fill="none" stroke="#1D4EDB" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M 15 75 L 40 75 C 50 75, 50 60, 60 60 C 70 60, 70 75, 80 75 L 105 75" />
+        <path fill="none" stroke="#00B2A9" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M 15 50 L 40 50 C 60 50, 60 25, 80 25 L 105 25" />
+        <path fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M 15 25 L 40 25 C 60 25, 60 50, 80 50 L 105 50" />
+      </g>
+    </g>
+    <text x="220" y="100" fill="#FFFFFF" font-family="'Poppins',system-ui,sans-serif" font-size="44" font-weight="600">Plugged<tspan font-weight="500" fill="#00B2A9">In</tspan></text>
+    <text x="220" y="138" fill="#FFFFFF" font-family="'Poppins',system-ui,sans-serif" font-size="18" font-weight="400" letter-spacing="6" opacity="0.85">ADVISORY</text>
+  </g>
+
+  <!-- Main message -->
+  <g transform="translate(80, 320)">
+    <text x="0" y="0" fill="#FFFFFF" font-family="'Poppins',system-ui,sans-serif" font-size="76" font-weight="600">Human-led.</text>
+    <text x="0" y="92" fill="#00B2A9" font-family="'Poppins',system-ui,sans-serif" font-size="76" font-weight="600">AI-amplified.</text>
+    <text x="0" y="156" fill="#FFFFFF" font-family="'Poppins',system-ui,sans-serif" font-size="22" font-weight="400" opacity="0.85">Embedded advisory across finance, technology, and strategy.</text>
+  </g>
+
+  <!-- Right-side accent bar -->
+  <rect x="1180" y="0" width="4" height="630" fill="#00B2A9"/>
+</svg>

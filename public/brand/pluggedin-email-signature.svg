@@ -1,0 +1,25 @@
+<svg viewBox="0 0 320 60" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">PluggedIn Advisory</title>
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap');
+      .es-plugged { font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 22px; fill: #0C1A2B; }
+      .es-in { font-family: 'Poppins', sans-serif; font-weight: 500; font-size: 22px; fill: #00B2A9; }
+      .es-advisory { font-family: 'Poppins', sans-serif; font-weight: 400; font-size: 9px; fill: #0C1A2B; letter-spacing: 0.3em; }
+    </style>
+  </defs>
+
+  <!-- Mark scaled to 60x60 area, native paths in 150 units → scale 0.4 -->
+  <g transform="translate(0, 6) scale(0.4)">
+    <g transform="translate(15, 25)">
+      <path fill="none" stroke="#1D4EDB" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M 15 75 L 40 75 C 50 75, 50 60, 60 60 C 70 60, 70 75, 80 75 L 105 75" />
+      <path fill="none" stroke="#00B2A9" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M 15 50 L 40 50 C 60 50, 60 25, 80 25 L 105 25" />
+      <path fill="none" stroke="#0C1A2B" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M 15 25 L 40 25 C 60 25, 60 50, 80 50 L 105 50" />
+    </g>
+  </g>
+
+  <text x="68" y="33"><tspan class="es-plugged">Plugged</tspan><tspan class="es-in">In</tspan></text>
+  <line x1="68" y1="46" x2="80" y2="46" stroke="#00B2A9" stroke-width="1.5"/>
+  <text x="86" y="49" class="es-advisory">ADVISORY</text>
+  <line x1="160" y1="46" x2="172" y2="46" stroke="#00B2A9" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg width="150" height="150" viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>.icon-path { fill: none; stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }</style>
+    <linearGradient id="upGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4EDB" />
+      <stop offset="100%" stop-color="#00B2A9" />
+    </linearGradient>
+    <linearGradient id="downGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00B2A9" />
+      <stop offset="100%" stop-color="#1D4EDB" />
+    </linearGradient>
+    <mask id="gapMask">
+      <rect x="0" y="0" width="120" height="100" fill="white" />
+      <circle cx="60" cy="50" r="7" fill="black" />
+    </mask>
+  </defs>
+  <rect width="150" height="150" rx="30" fill="#F2F4F7" />
+  <g transform="translate(15, 25)" opacity="0.85" mask="url(#gapMask)">
+    <path class="icon-path" stroke="url(#upGrad)" d="M 15 75 L 35 75 C 48 75, 52 50, 60 50 C 68 50, 72 25, 85 25 L 105 25" />
+    <path class="icon-path" stroke="url(#downGrad)" d="M 15 50 L 35 50 C 48 50, 52 50, 60 50 C 68 50, 72 75, 85 75 L 105 75" />
+    <path class="icon-path" stroke="#0C1A2B" d="M 15 25 L 35 25 C 48 25, 52 50, 60 50 C 68 50, 72 50, 85 50 L 105 50" />
+  </g>
+</svg>

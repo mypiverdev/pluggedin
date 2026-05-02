@@ -1,0 +1,15 @@
+<svg viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">PluggedIn Mark</title>
+  <desc id="desc">PluggedIn Advisory mark — three interwoven strokes (navy, teal, blue) on transparent background.</desc>
+  <defs>
+    <style>
+      .icon-path { fill: none; stroke-width: 16; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <g transform="translate(15, 25)">
+    <path class="icon-path" stroke="#1D4EDB" d="M 15 75 L 40 75 C 50 75, 50 60, 60 60 C 70 60, 70 75, 80 75 L 105 75" />
+    <path class="icon-path" stroke="#00B2A9" d="M 15 50 L 40 50 C 60 50, 60 25, 80 25 L 105 25" />
+    <path class="icon-path" stroke="#0C1A2B" d="M 15 25 L 40 25 C 60 25, 60 50, 80 50 L 105 50" />
+  </g>
+</svg>

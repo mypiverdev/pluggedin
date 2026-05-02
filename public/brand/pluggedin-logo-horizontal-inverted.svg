@@ -1,0 +1,35 @@
+<svg width="500" height="150" viewBox="0 0 500 150" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap');
+      .text-plugged { font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 52px; fill: #FFFFFF; }
+      .text-in { font-family: 'Poppins', sans-serif; font-weight: 500; font-size: 52px; fill: #00B2A9; }
+      .text-advisory { font-family: 'Poppins', sans-serif; font-weight: 400; font-size: 16px; fill: #FFFFFF; letter-spacing: 0.58em; }
+      .accent-line { stroke: #00B2A9; stroke-width: 2.5; }
+      .icon-path { fill: none; stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <linearGradient id="upGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4EDB" />
+      <stop offset="100%" stop-color="#00B2A9" />
+    </linearGradient>
+    <linearGradient id="downGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00B2A9" />
+      <stop offset="100%" stop-color="#1D4EDB" />
+    </linearGradient>
+    <mask id="gapMask">
+      <rect x="0" y="0" width="120" height="100" fill="white" />
+      <circle cx="60" cy="50" r="7" fill="black" />
+    </mask>
+  </defs>
+  <g transform="translate(20, 25)" opacity="0.85" mask="url(#gapMask)">
+    <path class="icon-path" stroke="url(#upGrad)" d="M 15 75 L 35 75 C 48 75, 52 50, 60 50 C 68 50, 72 25, 85 25 L 105 25" />
+    <path class="icon-path" stroke="url(#downGrad)" d="M 15 50 L 35 50 C 48 50, 52 50, 60 50 C 68 50, 72 75, 85 75 L 105 75" />
+    <path class="icon-path" stroke="#FFFFFF" d="M 15 25 L 35 25 C 48 25, 52 50, 60 50 C 68 50, 72 50, 85 50 L 105 50" />
+  </g>
+  <text x="160" y="75">
+    <tspan class="text-plugged">Plugged</tspan><tspan class="text-in">In</tspan>
+  </text>
+  <line x1="160" y1="105" x2="200" y2="105" class="accent-line" />
+  <text x="215" y="110" class="text-advisory">ADVISORY</text>
+  <line x1="390" y1="105" x2="430" y2="105" class="accent-line" />
+</svg>

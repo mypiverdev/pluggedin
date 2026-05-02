@@ -1,0 +1,15 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">PluggedIn Advisory Avatar</title>
+  <desc id="desc">PluggedIn Advisory profile avatar — three interwoven strokes on navy ground.</desc>
+
+  <rect width="400" height="400" rx="64" fill="#0C1A2B" />
+
+  <!-- Mark scaled 2.4x and centered. Native paths in 150-unit space. -->
+  <g transform="translate(60, 100) scale(2.4)">
+    <g transform="translate(15, 25)">
+      <path fill="none" stroke="#1D4EDB" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M 15 75 L 40 75 C 50 75, 50 60, 60 60 C 70 60, 70 75, 80 75 L 105 75" />
+      <path fill="none" stroke="#00B2A9" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M 15 50 L 40 50 C 60 50, 60 25, 80 25 L 105 25" />
+      <path fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M 15 25 L 40 25 C 60 25, 60 50, 80 50 L 105 50" />
+    </g>
+  </g>
+</svg>

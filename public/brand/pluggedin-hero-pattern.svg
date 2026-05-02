@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 800" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="title">
+  <title id="title">PluggedIn integration pattern background</title>
+
+  <rect width="1920" height="800" fill="#0C1A2B"/>
+
+  <g opacity="0.15">
+    <!-- Five flowing lines that converge and diverge - integration motif -->
+    <path d="M -50 100 Q 400 100, 700 300 Q 1000 500, 1970 500" fill="none" stroke="#00B2A9" stroke-width="1.5"/>
+    <path d="M -50 200 Q 400 200, 700 320 Q 1000 440, 1970 440" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+    <path d="M -50 300 Q 400 300, 700 340 Q 1000 380, 1970 380" fill="none" stroke="#F2F4F7" stroke-width="1"/>
+    <path d="M -50 400 Q 400 400, 700 360 Q 1000 320, 1970 320" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+    <path d="M -50 500 Q 400 500, 700 380 Q 1000 260, 1970 260" fill="none" stroke="#00B2A9" stroke-width="1.5"/>
+
+    <path d="M -50 600 Q 400 600, 700 580 Q 1000 560, 1970 560" fill="none" stroke="#1E3A5F" stroke-width="1.5"/>
+    <path d="M -50 700 Q 400 700, 700 620 Q 1000 540, 1970 540" fill="none" stroke="#00B2A9" stroke-width="1.5"/>
+  </g>
+
+  <!-- Convergence node points -->
+  <g opacity="0.5">
+    <circle cx="700" cy="350" r="4" fill="#00B2A9"/>
+    <circle cx="1000" cy="380" r="3" fill="#00B2A9" opacity="0.7"/>
+    <circle cx="1300" cy="400" r="3" fill="#00B2A9" opacity="0.5"/>
+  </g>
+</svg>
