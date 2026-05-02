@@ -71,12 +71,12 @@ export function LeadCaptureFlow({ conversationId }: LeadCaptureFlowProps) {
 
         if (!res.ok) {
           const data = (await res.json()) as { error?: string }
-          throw new Error(data.error ?? 'Something went wrong. Please try again.')
+          throw new Error(data.error ?? 'We could not submit that request. Try again, or email hello@plugedin.ai.')
         }
 
         setState('success')
       } catch (err) {
-        setErrorMsg(err instanceof Error ? err.message : 'Failed to submit. Please try again.')
+        setErrorMsg(err instanceof Error ? err.message : 'We could not submit that request. Try again, or email hello@plugedin.ai.')
         setState('error')
       }
     },

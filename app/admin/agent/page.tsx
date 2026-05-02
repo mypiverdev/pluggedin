@@ -203,7 +203,7 @@ export default async function AdminDashboardPage({ searchParams }: PageProps) {
                     <th className="pb-2 pr-3 font-medium">User</th>
                     <th className="pb-2 pr-3 font-medium">Audience</th>
                     <th className="pb-2 pr-3 font-medium">Status</th>
-                    <th className="pb-2 pr-3 font-medium">Msgs</th>
+                    <th className="pb-2 pr-3 font-medium">Messages</th>
                     <th className="pb-2 pr-3 font-medium">Last message</th>
                     <th className="pb-2 font-medium">Actions</th>
                   </tr>
@@ -313,7 +313,7 @@ export default async function AdminDashboardPage({ searchParams }: PageProps) {
                             href={`/admin/agent/conversations/${row.conversation_id}`}
                             className="text-xs text-teal hover:text-teal/80 font-medium"
                           >
-                            Convo →
+                            Conversation →
                           </Link>
                           {row.status === 'pending' && (
                             <>
@@ -397,7 +397,7 @@ export default async function AdminDashboardPage({ searchParams }: PageProps) {
                           href={`/admin/agent/conversations/${row.conversation_id}`}
                           className="text-xs text-teal hover:text-teal/80 font-medium"
                         >
-                          Convo →
+                          Conversation →
                         </Link>
                       </td>
                     </tr>

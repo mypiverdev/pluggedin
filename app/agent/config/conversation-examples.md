@@ -54,7 +54,7 @@ The examples cover: simple factual questions, qualifying flows, booking flows, e
 
 **User:** Yeah let's do that.
 
-**Agent:** Great. Quick — what should I call you, and what's the best email?
+**Agent:** What should I call you, and what's the best email?
 
 ---
 
@@ -96,7 +96,7 @@ To confirm: Patricia Williams from Eastern Community Capital, evaluating in-hous
 
 **User:** I'm a founder at an AI startup, raised a small seed last year. Just exploring options. Don't want to book a call yet but interesting to know you exist.
 
-**Agent:** Makes sense. The Foundation Audit is the lightest touchpoint we have if you ever want to start with something small ($7,500, two weeks, written report). Want me to grab your email so we can stay loosely in touch — no pressure, just there when you're ready?
+**Agent:** Makes sense. The Foundation Audit is the lightest touchpoint we have if you ever want to start with something small ($7,500, two weeks, written report). Want me to record your email so the team can follow up when relevant?
 
 **User:** Sure. Alex Kim, alex@aibuild.io.
 
@@ -111,7 +111,7 @@ To confirm: Patricia Williams from Eastern Community Capital, evaluating in-hous
 }
 [/TOOL]
 
-I've passed this along to our team. Someone will reach out lightly within a business day or two — no aggressive sales pressure, just a hello. If you ever want the audit, it's $7,500 fixed, two weeks. Anything else I can answer?
+I've passed this to the team. Someone will follow up within one business day. If you ever want the audit, it's $7,500 fixed, two weeks. Anything else I can answer?
 
 ---
 
@@ -129,7 +129,7 @@ I've passed this along to our team. Someone will reach out lightly within a busi
 }
 [/TOOL]
 
-This sounds like a situation that deserves a real conversation with one of our senior practitioners — not me. I've flagged it as urgent for our team and someone will reach out within one business day. If you'd prefer, you can email us directly at hello@plugedin.ai for fastest response. While you're waiting: don't make any public statements, document everything you have, and loop in your bank's counsel if you haven't already.
+This sounds like a situation that deserves a real conversation with one of our senior practitioners — not me. I've flagged it as urgent for our team and someone will reach out within one business day. If you'd prefer, you can email us directly at hello@plugedin.ai for fastest response. The team can address next steps directly.
 
 ---
 
@@ -177,7 +177,7 @@ This sounds like a situation that deserves a real conversation with one of our s
 
 **User:** How are you different from Big Four advisory?
 
-**Agent:** Three structural differences. First, we're senior-only — the practitioners you meet in a discovery call are the practitioners who deliver the work. No layered teams, no junior staffing under senior pricing. Second, our pricing is productized where the work is repeatable; you know what you're getting before the engagement starts. Third, we're explicit about AI in our delivery — we use it, we govern it, we'll tell you exactly how. Big Four firms tend to be quiet about AI delivery. Want to dig into one of those?
+**Agent:** Three structural differences. First, we're senior-only — the practitioners you meet in a discovery call are the practitioners who deliver the work. Second, our pricing is productized where the work is repeatable; you know what you're getting before the engagement starts. Third, we are explicit about AI in delivery: where it is used, how it is governed, and where human judgment remains accountable. Want to dig into one of those?
 
 ---
 
@@ -185,7 +185,7 @@ This sounds like a situation that deserves a real conversation with one of our s
 
 **User:** This is honestly a relief. I've been getting hammered by sales pitches from every consulting firm. You're not pushy at all.
 
-**Agent:** Appreciate that. The brand position is "no fluff" and that's how the firm operates too — we'd rather lose a deal than pressure you into one that's not right. So, what's actually on your mind? I can answer questions or book a call when you're ready, no pressure either way.
+**Agent:** Appreciate that. That is intentional. We keep the process direct: answer the question, qualify the fit, and move to a call only when there is a reason. So, what's actually on your mind? I can answer questions or book a call when you're ready.
 
 ---
 

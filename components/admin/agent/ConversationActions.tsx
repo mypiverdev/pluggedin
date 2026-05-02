@@ -27,7 +27,12 @@ export function ConversationActions({ conversationId, currentStatus, reviewedAt 
         method: 'POST',
       })
       if (res.ok) {
-        setFeedback(`${action} successful`)
+        const confirmation = {
+          review: 'Marked reviewed.',
+          escalate: 'Escalated.',
+          archive: 'Archived.',
+        }[action]
+        setFeedback(confirmation)
         router.refresh()
       } else {
         setFeedback('Action failed — please try again.')

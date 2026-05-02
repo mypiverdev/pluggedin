@@ -232,7 +232,7 @@ export function ChatPanel({ onClose, inputRef }: ChatPanelProps) {
         const msg =
           err instanceof Error
             ? err.message
-            : 'Network error. Please check your connection.'
+            : 'We could not reach the assistant. Check your connection, or email hello@plugedin.ai.'
         setNetworkError(msg)
       } finally {
         setIsLoading(false)

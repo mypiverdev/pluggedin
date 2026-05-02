@@ -28,8 +28,9 @@ export function PrivacyBanner({ onDismiss }: PrivacyBannerProps) {
       <ul className="text-xs text-muted space-y-1 mb-3 list-none">
         <li className="flex items-start gap-1.5">
           <span className="text-teal mt-0.5 shrink-0" aria-hidden="true">·</span>
-          I run on PluggedIn&apos;s own infrastructure. Your conversation isn&apos;t sent to
-          OpenAI, Anthropic, or any third-party AI provider.
+          This chat runs under PluggedIn&apos;s approved enterprise data controls. Retention is
+          disabled where the tool allows, and client data is not used for model training where
+          contractually covered.
         </li>
         <li className="flex items-start gap-1.5">
           <span className="text-teal mt-0.5 shrink-0" aria-hidden="true">·</span>
@@ -37,7 +38,8 @@ export function PrivacyBanner({ onDismiss }: PrivacyBannerProps) {
         </li>
         <li className="flex items-start gap-1.5">
           <span className="text-teal mt-0.5 shrink-0" aria-hidden="true">·</span>
-          Don&apos;t share passwords, account numbers, or sensitive personal data with me.
+          Use this chat for business context. Keep passwords, account numbers, and sensitive
+          personal data out of the conversation.
         </li>
         <li className="flex items-start gap-1.5">
           <span className="text-teal mt-0.5 shrink-0" aria-hidden="true">·</span>

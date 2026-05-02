@@ -78,13 +78,13 @@ export function BookingFlow({ conversationId }: BookingFlowProps) {
 
         if (!res.ok) {
           const data = (await res.json()) as { error?: string }
-          throw new Error(data.error ?? 'Something went wrong. Please try again.')
+          throw new Error(data.error ?? 'We could not submit that request. Try again, or email hello@plugedin.ai.')
         }
 
         setSubmittedEmail(form.email)
         setState('success')
       } catch (err) {
-        setErrorMsg(err instanceof Error ? err.message : 'Failed to submit. Please try again.')
+        setErrorMsg(err instanceof Error ? err.message : 'We could not submit that request. Try again, or email hello@plugedin.ai.')
         setState('error')
       }
     },
@@ -112,7 +112,7 @@ export function BookingFlow({ conversationId }: BookingFlowProps) {
             />
           </svg>
           <p className="text-sm text-ink">
-            Got it. We&apos;ll send a calendar invite to{' '}
+            Request received. The team will confirm next steps by email at{' '}
             <strong className="text-navy">{submittedEmail}</strong> within one business day.
           </p>
         </div>
