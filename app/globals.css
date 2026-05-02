@@ -334,6 +334,105 @@
   }
 }
 
+/* ============================================================================
+   Chat Widget — Agent Phase 2
+   ============================================================================ */
+
+/* Typing indicator dots — three pulsing circles */
+.agent-typing-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 20px;
+}
+
+.agent-typing-dots span {
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-slate);
+  animation: agent-dot-pulse 1.4s ease-in-out infinite;
+}
+
+.agent-typing-dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.agent-typing-dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes agent-dot-pulse {
+  0%, 80%, 100% {
+    transform: scale(0.7);
+    opacity: 0.4;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Launcher pulse — subtle teal glow to draw attention */
+@keyframes agent-launcher-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(0, 178, 169, 0.5), 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(0, 178, 169, 0), 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(0, 178, 169, 0), 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+}
+
+.chat-launcher-pulse {
+  animation: agent-launcher-pulse 1.5s ease-out 1;
+}
+
+/* Chat panel slide-up animation */
+@keyframes chat-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-chat-slide-up {
+  animation: chat-slide-up 0.25s ease-out forwards;
+}
+
+/* Agent message content typography */
+.agent-message-content p:last-child {
+  margin-bottom: 0;
+}
+
+.agent-message-content ul {
+  margin-top: 0.375rem;
+  margin-bottom: 0.375rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .agent-typing-dots span {
+    animation: none;
+    opacity: 0.7;
+    transform: none;
+  }
+
+  .chat-launcher-pulse {
+    animation: none;
+  }
+
+  .animate-chat-slide-up {
+    animation: none;
+  }
+}
+
 /* Skip link — renders off-screen, surfaces on focus for keyboard users */
 .skip-link {
   position: fixed;

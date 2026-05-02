@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Poppins } from 'next/font/google'
 import './globals.css'
+import { ChatWidget } from '@/components/agent/ChatWidget'
 
 // Poppins loaded via next/font for optimized delivery + CLS-free rendering.
 // CSS variable --font-poppins is referenced in globals.css and tailwind.config.ts.
@@ -41,7 +42,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={poppins.variable}>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        {children}
+        <ChatWidget />
+      </body>
     </html>
   )
 }
