@@ -103,7 +103,7 @@ const faqs: FAQItem[] = [
   {
     question: 'What\'s your AI delivery posture?',
     answer:
-      'We use AI in our own delivery — and we\'re explicit about how. AI accelerates document review, analysis drafting, and code review; senior practitioners hold every meaningful judgment. Your data stays in enterprise environments configured for zero retention. If you\'d rather we work AI-free on your engagement, that option exists too. See AI Principles.',
+      'We use AI in our own delivery — and we\'re explicit about how. AI accelerates document review, analysis drafting, and code review; senior practitioners hold every meaningful judgment. AI work uses approved enterprise data controls, retention disabled where the tool allows, and no client data used for model training where contractually covered. If you\'d rather we work AI-free on your engagement, that option exists too. See AI Principles.',
   },
 ]
 
@@ -213,7 +213,7 @@ export default function AIEmpoweredBuildersPage() {
             {
               title: 'Foundation Audit',
               price: '$7,500 fixed',
-              timeline: '2 weeks · Scope: codebase review up to 50k LOC, financial records within 12 months, cap tables with ≤3 investor classes. Larger scope reviewed on the discovery call and priced as Scale Sprint or custom.',
+              timeline: '2 weeks · Scope: review of core application services and infrastructure, financial records within 12 months, cap tables with ≤3 investor classes. Larger scope or multi-product surfaces are reviewed on the discovery call and priced as Scale Sprint or custom.',
               forText: 'Founders at 100–1,000 users who need a baseline assessment before scaling.',
               bullets: [
                 'Architecture review of your AI-built codebase',

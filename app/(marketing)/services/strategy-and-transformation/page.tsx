@@ -125,7 +125,7 @@ export default function StrategyTransformationPage() {
             </p>
             <p className="text-sm text-muted italic">
               Transformation program leadership typically $15K–$50K/month depending on scope and
-              team depth. Post-merger integration $80K–$400K depending on complexity.
+              team depth. Post-merger integration $150K–$400K depending on complexity.
             </p>
           </div>
 
@@ -158,7 +158,7 @@ export default function StrategyTransformationPage() {
               becomes reality.
             </p>
             <p className="text-sm text-muted italic">
-              Operating model assessments $40K–$120K. Design and implementation programs $80K–$400K.
+              Operating model assessments $40K–$120K. Design and implementation programs $150K–$400K.
               Ongoing advisory during implementation $10K–$30K/month.
             </p>
           </div>

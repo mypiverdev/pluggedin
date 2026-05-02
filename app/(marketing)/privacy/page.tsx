@@ -172,9 +172,10 @@ export default function PrivacyPage() {
                   for model training where contractually covered.
                 </li>
                 <li>
-                  We do not send your chat content to OpenAI, Anthropic, or any other third-party
-                  AI provider for inference unless you have explicitly contracted with us under terms
-                  that name a specific provider.
+                  Inference runs through approved enterprise AI infrastructure with retention and
+                  model-training disabled at the contract level — not through consumer AI endpoints.
+                  Engagement-specific provider configurations are documented in writing during
+                  scoping.
                 </li>
                 <li>
                   We retain conversation transcripts to follow up on bookings and leads, refine the
@@ -361,11 +362,11 @@ export default function PrivacyPage() {
                 .
               </p>
               <p className="mt-2">
-                Mail: PluggedIn Advisory, [Address pending — see{' '}
-                <Link href="/contact" className="text-teal hover:underline">
-                  contact page
-                </Link>{' '}
-                for current addresses].
+                Mailing address available on request during contracting or via{' '}
+                <a href="mailto:hello@plugedin.ai" className="text-teal hover:underline">
+                  hello@plugedin.ai
+                </a>
+                .
               </p>
             </section>
           </div>
