@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
-import { HeroPattern } from '@/components/brand/HeroPattern'
+import { HeroMotion } from '@/components/brand/HeroMotion'
 import { Section } from '@/components/ui/Section'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Heading } from '@/components/ui/Heading'
@@ -23,32 +24,36 @@ export default function OfficeCFOPage() {
   return (
     <>
       {/* Section 1 — Hero */}
-      <section className="relative bg-navy overflow-hidden py-24 md:py-32">
-        <HeroPattern opacity={0.15} />
-        <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
-          <Eyebrow color="light">OFFICE OF THE CFO</Eyebrow>
-          <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-            The full agenda of the modern finance function.
-          </Heading>
-          <Lede color="light" className="max-w-2xl">
-            We lead through transitions, run the close clean, plan the future with rigor, move the
-            cash where it&apos;s needed, and navigate the deals that change the trajectory of the
-            business. Whether you need interim leadership through a pivotal moment or an embedded
-            partner for the long arc, we work at every level the work demands.
-          </Lede>
-          <div className="flex flex-wrap gap-4 mt-8">
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-teal text-navy text-sm font-semibold hover:bg-teal/90 transition-colors"
-            >
-              Start a Conversation
-            </Link>
-            <Link
-              href="/about"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded border border-off/30 text-off text-sm font-medium hover:bg-off/10 transition-colors"
-            >
-              See how we work
-            </Link>
+      <section className="relative overflow-hidden bg-navy py-24 md:py-32 text-white">
+        <div className="relative mx-auto max-w-container px-4 sm:px-6 lg:px-8">
+          <div className="grid items-center gap-12 lg:grid-cols-[1fr_0.82fr]">
+            <div>
+              <Eyebrow color="light">OFFICE OF THE CFO</Eyebrow>
+              <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
+                The full agenda of the modern finance function.
+              </Heading>
+              <Lede color="light" className="max-w-2xl">
+                We lead through transitions, run the close clean, plan the future with rigor, move
+                the cash where it&apos;s needed, and navigate the deals that change the trajectory
+                of the business. Whether you need interim leadership through a pivotal moment or an
+                embedded partner for the long arc, we work at every level the work demands.
+              </Lede>
+              <div className="flex flex-wrap gap-4 mt-8">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-teal text-navy text-sm font-semibold hover:bg-teal/90 transition-colors"
+                >
+                  Start a Conversation
+                </Link>
+                <Link
+                  href="/about"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded border border-off/30 text-off text-sm font-medium hover:bg-off/10 transition-colors"
+                >
+                  See how we work
+                </Link>
+              </div>
+            </div>
+            <HeroMotion variant="finance" />
           </div>
         </div>
       </section>
@@ -102,8 +107,8 @@ export default function OfficeCFOPage() {
               next.
             </p>
             <p className="text-sm text-muted italic">
-              Fractional CFO presence typically $5K–$25K/month for growing businesses, scaling
-              higher for enterprise scale.
+              $5K–$10K/month for $5M–$50M businesses; $15K–$25K/month for $50M–$500M; enterprise
+              scale priced custom.
             </p>
           </div>
 
@@ -117,8 +122,9 @@ export default function OfficeCFOPage() {
               operational mechanics that produce reliable financial information.
             </p>
             <p className="text-sm text-muted italic">
-              Close optimization projects typically $25K–$75K fixed-fee. Fractional controller
-              presence $4K–$12K/month. Audit support custom-priced.
+              Close optimization $25K–$50K for &lt;500-account GL; $50K–$75K for &gt;1,000
+              accounts. Fractional controller $4K–$8K/month for businesses &lt;$10M revenue;
+              $8K–$12K for $10M–$100M. Audit support custom-priced.
             </p>
           </div>
 
@@ -132,8 +138,11 @@ export default function OfficeCFOPage() {
               the KPIs into management decisions.
             </p>
             <p className="text-sm text-muted italic">
-              FP&amp;A function build-out typically $50K–$150K fixed-scope. Annual planning support
-              $15K–$40K. Embedded FP&amp;A presence $6K–$18K/month.
+              $50K–$100K for foundation build-out (13-week cash forecast, 3-statement model,
+              monthly KPI dashboard); $100K–$150K for full annual planning cycle + board package
+              design. Annual planning $15K–$25K for businesses &lt;$50M revenue; $25K–$40K for
+              $50M–$300M. Embedded FP&amp;A $6K–$12K/month for growing businesses;
+              $12K–$18K/month for mid-market.
             </p>
           </div>
 
@@ -147,8 +156,12 @@ export default function OfficeCFOPage() {
               finance functions and the most under-managed at scale below enterprise.
             </p>
             <p className="text-sm text-muted italic">
-              Cash forecasting build-outs typically $20K–$50K fixed. Working capital optimization
-              $40K–$120K project-based. Embedded treasury presence $4K–$10K/month.
+              Cash forecasting $20K–$35K for 13-week rolling forecast with one redesign;
+              $35K–$50K with ERP/accounting-system integration. Working capital $40K–$70K
+              assessment; $70K–$120K implementation. Treasury setup $30K–$50K for new banking +
+              cash management policy; $50K–$80K including hedging or debt facility structuring.
+              Embedded treasury $4K–$7K/month for liquidity + working capital;
+              $7K–$10K/month for full operations.
             </p>
           </div>
 
@@ -162,8 +175,11 @@ export default function OfficeCFOPage() {
               The work that decides whether the deal hits its targets.
             </p>
             <p className="text-sm text-muted italic">
-              Pre-transaction readiness typically $40K–$150K. Active deal support $25K–$100K+ per
-              transaction. Post-merger integration $50K–$300K.
+              Pre-transaction $40K–$80K for financial cleanup + diligence readiness; $80K–$150K
+              for full data room build + minority financing. Active deal support $25K–$75K for
+              negotiation + diligence response; $75K–$150K for full transaction execution.
+              Post-merger integration $50K–$150K for finance function integration; $150K–$300K for
+              full business integration.
             </p>
           </div>
         </div>
@@ -199,6 +215,18 @@ export default function OfficeCFOPage() {
         </div>
       </Section>
 
+      {/* Photo divider before Engagement Models */}
+      <div className="relative w-full aspect-[16/7] overflow-hidden">
+        <Image
+          src="/photos/team-03-cfo-uk-black-tech-laptops.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover"
+          aria-hidden="true"
+        />
+      </div>
+
       {/* Section 5 — Engagement Models */}
       <Section variant="light">
         <Eyebrow>HOW WE STRUCTURE WORK</Eyebrow>
@@ -231,7 +259,6 @@ export default function OfficeCFOPage() {
 
       {/* Section 6 — Closing CTA */}
       <section className="relative bg-navy overflow-hidden py-section">
-        <HeroPattern opacity={0.1} />
         <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
           <CTABlock
             headline="Tell us where the finance function is, and where it needs to be."

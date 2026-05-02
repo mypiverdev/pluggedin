@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img" aria-labelledby="title desc">
+  <title id="title">Finance operating room</title>
+  <desc id="desc">Abstract finance workspace with dashboards, planning lines, and an advisory table.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#F8FAFB"/>
+      <stop offset="1" stop-color="#DCE4EA"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" x2="1">
+      <stop offset="0" stop-color="#0A1628"/>
+      <stop offset="1" stop-color="#1E3A5F"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="460" fill="url(#bg)"/>
+  <rect x="44" y="44" width="632" height="372" rx="18" fill="#fff" stroke="#C8D4DE"/>
+  <rect x="76" y="76" width="260" height="130" rx="10" fill="url(#panel)"/>
+  <path d="M104 164h44l32-42 42 22 48-58 38 26" fill="none" stroke="#00D4B4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#F8FAFB" opacity=".8">
+    <rect x="104" y="106" width="42" height="8" rx="4"/>
+    <rect x="104" y="126" width="74" height="8" rx="4"/>
+  </g>
+  <rect x="376" y="76" width="268" height="130" rx="10" fill="#F8FAFB" stroke="#DCE4EA"/>
+  <g fill="#1E3A5F">
+    <rect x="410" y="150" width="22" height="24" rx="4"/>
+    <rect x="448" y="124" width="22" height="50" rx="4"/>
+    <rect x="486" y="136" width="22" height="38" rx="4"/>
+    <rect x="524" y="104" width="22" height="70" rx="4"/>
+    <rect x="562" y="118" width="22" height="56" rx="4"/>
+  </g>
+  <circle cx="610" cy="116" r="18" fill="#00D4B4"/>
+  <rect x="104" y="256" width="512" height="54" rx="27" fill="#0A1628"/>
+  <circle cx="164" cy="283" r="24" fill="#00D4B4"/>
+  <circle cx="272" cy="283" r="24" fill="#F8FAFB" stroke="#AAB8C5"/>
+  <circle cx="382" cy="283" r="24" fill="#F8FAFB" stroke="#AAB8C5"/>
+  <circle cx="492" cy="283" r="24" fill="#F8FAFB" stroke="#AAB8C5"/>
+  <path d="M188 283h60M296 283h62M406 283h62" stroke="#00D4B4" stroke-width="5" stroke-linecap="round"/>
+  <rect x="140" y="348" width="118" height="18" rx="9" fill="#C8D4DE"/>
+  <rect x="300" y="348" width="118" height="18" rx="9" fill="#C8D4DE"/>
+  <rect x="460" y="348" width="118" height="18" rx="9" fill="#C8D4DE"/>
+</svg>

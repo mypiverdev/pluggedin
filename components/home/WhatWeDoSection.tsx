@@ -16,14 +16,14 @@ export function WhatWeDoSection() {
         Three offices. One firm. The full picture.
       </Heading>
       <p className="text-body text-muted max-w-2xl mb-12">
-        Most firms make you choose between strategic advisors and the people who execute. We
-        don&apos;t. PluggedIn brings finance leadership, technology leadership, and transformation
-        strategy under one roof — and into one engagement when that&apos;s what the work requires.
+        Most professional services questions sit at the intersection of finance and technology, with
+        strategy as the connective tissue. We&apos;re built so a single engagement can move across
+        all three offices when the work demands it.
       </p>
 
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {offices.map((office) => (
-          <ServiceCard key={office.slug} office={office} />
+          <ServiceCard key={office.slug} office={office} imageSrc={office.imageSrc} />
         ))}
       </div>
     </Section>

@@ -21,7 +21,7 @@ export const audiences: Audience[] = [
     label: 'For Enterprises',
     headline: 'Senior depth without the layered hierarchy.',
     blurb:
-      "You're running a complex organization through a meaningful change. Our practitioners sit at the table with your executives and stay through delivery — without the bureaucracy of a global firm or the staffing-agency feel of a generalist consultancy.",
+      "You're running a complex organization through a meaningful change — a transformation, a transaction, a technology overhaul, an AI adoption push. You need senior practitioners who can sit at the table with your executives and stay through delivery.",
     ctaHref: '/who-we-serve/enterprises',
     ctaLabel: 'For Enterprises',
   },

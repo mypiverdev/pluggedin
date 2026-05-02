@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img" aria-labelledby="title desc">
+  <title id="title">Technology teamwork</title>
+  <desc id="desc">Abstract technology team workspace with secure systems, AI nodes, and product delivery paths.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0A1628"/>
+      <stop offset="1" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" x2="1">
+      <stop offset="0" stop-color="#F8FAFB"/>
+      <stop offset="1" stop-color="#DCE4EA"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="460" fill="url(#bg)"/>
+  <rect x="54" y="56" width="612" height="348" rx="18" fill="rgba(248,250,251,.06)" stroke="rgba(248,250,251,.18)"/>
+  <rect x="104" y="94" width="250" height="172" rx="12" fill="url(#screen)"/>
+  <rect x="134" y="124" width="96" height="12" rx="6" fill="#1E3A5F"/>
+  <rect x="134" y="154" width="166" height="10" rx="5" fill="#AAB8C5"/>
+  <rect x="134" y="182" width="126" height="10" rx="5" fill="#AAB8C5"/>
+  <path d="M136 224h58v-32h58v-32h58" fill="none" stroke="#00D4B4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="310" cy="160" r="13" fill="#00D4B4"/>
+  <rect x="396" y="94" width="220" height="86" rx="12" fill="rgba(248,250,251,.1)" stroke="rgba(248,250,251,.2)"/>
+  <rect x="396" y="204" width="220" height="62" rx="12" fill="rgba(248,250,251,.1)" stroke="rgba(248,250,251,.2)"/>
+  <g stroke="#00D4B4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M430 138h42v-24h64v24h42"/>
+    <path d="M430 235h78v-20h70"/>
+  </g>
+  <g fill="#F8FAFB">
+    <circle cx="188" cy="330" r="28"/>
+    <circle cx="286" cy="330" r="28"/>
+    <circle cx="384" cy="330" r="28"/>
+    <circle cx="482" cy="330" r="28"/>
+  </g>
+  <path d="M216 330h42M314 330h42M412 330h42" stroke="#00D4B4" stroke-width="5" stroke-linecap="round"/>
+</svg>

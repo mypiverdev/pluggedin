@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { HeroPattern } from '@/components/brand/HeroPattern'
+import { HeroMotion } from '@/components/brand/HeroMotion'
 import { Section } from '@/components/ui/Section'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Heading } from '@/components/ui/Heading'
@@ -12,10 +12,10 @@ import { audiences } from '@/content/audiences'
 export const metadata: Metadata = {
   title: 'Who We Serve — PluggedIn Advisory',
   description:
-    'Four audiences. Different work. Same standard. PluggedIn serves enterprises, growing businesses, funded businesses, and AI-empowered builders.',
+    'Built for leaders with consequential work on the table. PluggedIn serves enterprises, growing businesses, funded businesses, and AI-empowered builders.',
   openGraph: {
     title: 'Who We Serve — PluggedIn Advisory',
-    description: 'Four audiences. Different work. Same standard.',
+    description: 'Built for leaders with consequential work on the table.',
     images: [{ url: '/brand/pluggedin-og-card.png', width: 1200, height: 630 }],
     type: 'website',
   },
@@ -25,17 +25,21 @@ export default function WhoWeServePage() {
   return (
     <>
       {/* Section 1 — Hero */}
-      <section className="relative bg-navy overflow-hidden py-24 md:py-32">
-        <HeroPattern opacity={0.15} />
-        <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
-          <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-            Four audiences. Different work. Same standard.
-          </Heading>
-          <Lede color="light" className="max-w-2xl">
-            PluggedIn is built to serve four distinct audiences, each with its own buying motion,
-            scale, and urgency. The voice stays consistent. The standard of work stays consistent.
-            The shape of the engagement adapts to fit.
-          </Lede>
+      <section className="relative overflow-hidden bg-navy py-24 md:py-32 text-white">
+        <div className="relative mx-auto max-w-container px-4 sm:px-6 lg:px-8">
+          <div className="grid items-center gap-12 lg:grid-cols-[1fr_0.82fr]">
+            <div>
+              <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
+                Built for leaders with consequential work on the table.
+              </Heading>
+              <Lede color="light" className="max-w-2xl">
+                PluggedIn is built to serve four distinct audiences, each with its own buying
+                motion, scale, and urgency. The voice stays consistent. The standard of work stays
+                consistent. The shape of the engagement adapts to fit.
+              </Lede>
+            </div>
+            <HeroMotion variant="audience" />
+          </div>
         </div>
       </section>
 
@@ -125,7 +129,6 @@ export default function WhoWeServePage() {
 
       {/* Section 5 — Closing CTA */}
       <section className="relative bg-navy overflow-hidden py-section">
-        <HeroPattern opacity={0.1} />
         <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
           <CTABlock
             headline="Not sure which audience track fits?"

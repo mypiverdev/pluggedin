@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
-import { HeroPattern } from '@/components/brand/HeroPattern'
+import { HeroMotion } from '@/components/brand/HeroMotion'
 import { Section } from '@/components/ui/Section'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Heading } from '@/components/ui/Heading'
@@ -23,32 +24,36 @@ export default function StrategyTransformationPage() {
   return (
     <>
       {/* Section 1 — Hero */}
-      <section className="relative bg-navy overflow-hidden py-24 md:py-32">
-        <HeroPattern opacity={0.15} />
-        <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
-          <Eyebrow color="light">STRATEGY &amp; TRANSFORMATION</Eyebrow>
-          <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-            The work that changes the shape of the business.
-          </Heading>
-          <Lede color="light" className="max-w-2xl">
-            Direction-setting. Transitions through pivotal moments. Risk management across the
-            enterprise. Operating model redesign. The work that doesn&apos;t fit neatly into finance
-            or technology — and that requires fluency in both to execute well. We do this work with
-            delivery accountability, not just advisory distance.
-          </Lede>
-          <div className="flex flex-wrap gap-4 mt-8">
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-teal text-navy text-sm font-semibold hover:bg-teal/90 transition-colors"
-            >
-              Start a Conversation
-            </Link>
-            <Link
-              href="/about"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded border border-off/30 text-off text-sm font-medium hover:bg-off/10 transition-colors"
-            >
-              See how we work
-            </Link>
+      <section className="relative overflow-hidden bg-navy py-24 md:py-32 text-white">
+        <div className="relative mx-auto max-w-container px-4 sm:px-6 lg:px-8">
+          <div className="grid items-center gap-12 lg:grid-cols-[1fr_0.82fr]">
+            <div>
+              <Eyebrow color="light">STRATEGY &amp; TRANSFORMATION</Eyebrow>
+              <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
+                The work that changes the shape of the business.
+              </Heading>
+              <Lede color="light" className="max-w-2xl">
+                Direction-setting. Transitions through pivotal moments. Risk management across the
+                enterprise. Operating model redesign. The work that doesn&apos;t fit neatly into
+                finance or technology — and that requires fluency in both to execute well. We do
+                this work with delivery accountability, not just advisory distance.
+              </Lede>
+              <div className="flex flex-wrap gap-4 mt-8">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-teal text-navy text-sm font-semibold hover:bg-teal/90 transition-colors"
+                >
+                  Start a Conversation
+                </Link>
+                <Link
+                  href="/about"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded border border-off/30 text-off text-sm font-medium hover:bg-off/10 transition-colors"
+                >
+                  See how we work
+                </Link>
+              </div>
+            </div>
+            <HeroMotion variant="strategy" />
           </div>
         </div>
       </section>
@@ -189,6 +194,18 @@ export default function StrategyTransformationPage() {
         </div>
       </Section>
 
+      {/* Photo divider before Engagement Models */}
+      <div className="relative w-full aspect-[16/7] overflow-hidden">
+        <Image
+          src="/photos/team-04-strategy-multiracial-data.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover"
+          aria-hidden="true"
+        />
+      </div>
+
       {/* Section 5 — Engagement Models */}
       <Section variant="light">
         <Eyebrow>HOW WE STRUCTURE WORK</Eyebrow>
@@ -221,7 +238,6 @@ export default function StrategyTransformationPage() {
 
       {/* Section 6 — Closing CTA */}
       <section className="relative bg-navy overflow-hidden py-section">
-        <HeroPattern opacity={0.1} />
         <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
           <CTABlock
             headline="Tell us what needs to change and what you&apos;ve already tried."

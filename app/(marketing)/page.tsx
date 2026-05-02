@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import { HomeHero } from '@/components/home/HomeHero'
-import { DifferentiationStrip } from '@/components/home/DifferentiationStrip'
+import { SignalRail } from '@/components/home/SignalRail'
 import { WhatWeDoSection } from '@/components/home/WhatWeDoSection'
 import { WhoWeServeSection } from '@/components/home/WhoWeServeSection'
 import { HowWeWorkSection } from '@/components/home/HowWeWorkSection'
@@ -50,8 +51,8 @@ export default function HomePage() {
       {/* 1. Hero */}
       <HomeHero />
 
-      {/* 2. Differentiation strip */}
-      <DifferentiationStrip />
+      {/* 2. Signal rail */}
+      <SignalRail />
 
       {/* 3. What We Do — three Office cards */}
       <WhatWeDoSection />
@@ -60,6 +61,18 @@ export default function HomePage() {
 
       {/* 4. Who We Serve — four audience cards */}
       <WhoWeServeSection />
+
+      {/* Photo break between Who We Serve and How We Work */}
+      <div className="relative w-full aspect-[16/7] overflow-hidden">
+        <Image
+          src="/photos/team-05-home-multiracial-charts.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover"
+          aria-hidden="true"
+        />
+      </div>
 
       {/* 5. How We Work */}
       <HowWeWorkSection />

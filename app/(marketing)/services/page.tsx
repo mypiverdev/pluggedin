@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { HeroPattern } from '@/components/brand/HeroPattern'
+import { HeroMotion } from '@/components/brand/HeroMotion'
 import { Section } from '@/components/ui/Section'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Heading } from '@/components/ui/Heading'
@@ -40,18 +40,22 @@ export default function ServicesPage() {
   return (
     <>
       {/* Section 1 — Hero */}
-      <section className="relative bg-navy overflow-hidden py-24 md:py-32">
-        <HeroPattern opacity={0.15} />
-        <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
-          <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-            Three offices. One firm.
-          </Heading>
-          <Lede color="light" className="max-w-2xl">
-            PluggedIn brings finance leadership, technology leadership, and transformation strategy
-            under one roof. Whatever the question — a finance system that&apos;s hit its ceiling, a
-            technology stack that needs to scale, a transition that has to land — we move across all
-            three offices when the work demands it.
-          </Lede>
+      <section className="relative overflow-hidden bg-navy py-24 md:py-32 text-white">
+        <div className="relative mx-auto max-w-container px-4 sm:px-6 lg:px-8">
+          <div className="grid items-center gap-12 lg:grid-cols-[1fr_0.82fr]">
+            <div>
+              <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
+                Three offices. One firm.
+              </Heading>
+              <Lede color="light" className="max-w-2xl">
+                PluggedIn brings finance leadership, technology leadership, and transformation
+                strategy under one roof. Whatever the question — a finance system that&apos;s hit
+                its ceiling, a technology stack that needs to scale, a transition that has to land —
+                we move across all three offices when the work demands it.
+              </Lede>
+            </div>
+            <HeroMotion variant="services" />
+          </div>
         </div>
       </section>
 
@@ -125,7 +129,6 @@ export default function ServicesPage() {
 
       {/* Section 5 — Closing CTA */}
       <section className="relative bg-navy overflow-hidden py-section">
-        <HeroPattern opacity={0.1} />
         <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
           <CTABlock
             headline="Not sure which office fits your situation?"

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
-import { HeroPattern } from '@/components/brand/HeroPattern'
+import { HeroMotion } from '@/components/brand/HeroMotion'
 import { Section } from '@/components/ui/Section'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Heading } from '@/components/ui/Heading'
@@ -141,32 +142,37 @@ export default function GrowingBusinessesPage() {
   return (
     <>
       {/* Section 1 — Hero */}
-      <section className="relative bg-navy overflow-hidden py-24 md:py-32">
-        <HeroPattern opacity={0.15} />
-        <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
-          <Eyebrow color="light">FOR GROWING BUSINESSES</Eyebrow>
-          <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-            Past startup. Into scale. Where most businesses get stuck.
-          </Heading>
-          <Lede color="light" className="max-w-2xl">
-            PluggedIn partners with growing businesses — typically $5M to $100M in revenue — that
-            have outgrown their first systems, their first team, and their first set of answers. We
-            bring senior finance, technology, and strategy expertise embedded alongside your team.
-            Fractional, project-based, or full engagement. Sized to what you actually need.
-          </Lede>
-          <div className="flex flex-wrap gap-4 mt-8">
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-teal text-navy text-sm font-semibold hover:bg-teal/90 transition-colors"
-            >
-              Start a Conversation
-            </Link>
-            <Link
-              href="/about"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded border border-off/30 text-off text-sm font-medium hover:bg-off/10 transition-colors"
-            >
-              See how we work
-            </Link>
+      <section className="relative overflow-hidden bg-navy py-24 md:py-32 text-white">
+        <div className="relative mx-auto max-w-container px-4 sm:px-6 lg:px-8">
+          <div className="grid items-center gap-12 lg:grid-cols-[1fr_0.82fr]">
+            <div>
+              <Eyebrow color="light">FOR GROWING BUSINESSES</Eyebrow>
+              <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
+                Past startup. Into scale. Where most businesses get stuck.
+              </Heading>
+              <Lede color="light" className="max-w-2xl">
+                PluggedIn partners with growing businesses — typically $5M to $100M in revenue —
+                that have outgrown their first systems, their first team, and their first set of
+                answers. We bring senior finance, technology, and strategy expertise embedded
+                alongside your team. Fractional, project-based, or full engagement. Sized to what
+                you actually need.
+              </Lede>
+              <div className="flex flex-wrap gap-4 mt-8">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-teal text-navy text-sm font-semibold hover:bg-teal/90 transition-colors"
+                >
+                  Start a Conversation
+                </Link>
+                <Link
+                  href="/about"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded border border-off/30 text-off text-sm font-medium hover:bg-off/10 transition-colors"
+                >
+                  See how we work
+                </Link>
+              </div>
+            </div>
+            <HeroMotion variant="growth" />
           </div>
         </div>
       </section>
@@ -305,6 +311,18 @@ export default function GrowingBusinessesPage() {
         </div>
       </Section>
 
+      {/* Photo divider before FAQ */}
+      <div className="relative w-full aspect-[16/7] overflow-hidden">
+        <Image
+          src="/photos/team-07-growing-women-collab.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover"
+          aria-hidden="true"
+        />
+      </div>
+
       {/* Section 7 — FAQ */}
       <Section variant="light">
         <div className="max-w-2xl mx-auto">
@@ -318,7 +336,6 @@ export default function GrowingBusinessesPage() {
 
       {/* Section 8 — Closing CTA */}
       <section className="relative bg-navy overflow-hidden py-section">
-        <HeroPattern opacity={0.1} />
         <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
           <CTABlock
             headline="Let's talk about where the business actually is."

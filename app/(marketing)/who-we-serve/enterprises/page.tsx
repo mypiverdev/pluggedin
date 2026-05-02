@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
-import { HeroPattern } from '@/components/brand/HeroPattern'
+import { HeroMotion } from '@/components/brand/HeroMotion'
 import { Section } from '@/components/ui/Section'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Heading } from '@/components/ui/Heading'
@@ -162,31 +163,35 @@ export default function EnterprisesPage() {
   return (
     <>
       {/* Section 1 — Hero */}
-      <section className="relative bg-navy overflow-hidden py-24 md:py-32">
-        <HeroPattern opacity={0.15} />
-        <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
-          <Eyebrow color="light">FOR ENTERPRISES</Eyebrow>
-          <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-            Senior depth without the layered hierarchy.
-          </Heading>
-          <Lede color="light" className="max-w-2xl">
-            PluggedIn partners with enterprise leaders running complex organizations through
-            transformations, transactions, technology overhauls, and AI adoption. Senior
-            practitioners sit at the table with your executives — and stay through delivery.
-          </Lede>
-          <div className="flex flex-wrap gap-4 mt-8">
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-teal text-navy text-sm font-semibold hover:bg-teal/90 transition-colors"
-            >
-              Start a Conversation
-            </Link>
-            <Link
-              href="/about"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded border border-off/30 text-off text-sm font-medium hover:bg-off/10 transition-colors"
-            >
-              See how we work
-            </Link>
+      <section className="relative overflow-hidden bg-navy py-24 md:py-32 text-white">
+        <div className="relative mx-auto max-w-container px-4 sm:px-6 lg:px-8">
+          <div className="grid items-center gap-12 lg:grid-cols-[1fr_0.82fr]">
+            <div>
+              <Eyebrow color="light">FOR ENTERPRISES</Eyebrow>
+              <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
+                Senior depth without the layered hierarchy.
+              </Heading>
+              <Lede color="light" className="max-w-2xl">
+                PluggedIn partners with enterprise leaders running complex organizations through
+                transformations, transactions, technology overhauls, and AI adoption. Senior
+                practitioners sit at the table with your executives — and stay through delivery.
+              </Lede>
+              <div className="flex flex-wrap gap-4 mt-8">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-teal text-navy text-sm font-semibold hover:bg-teal/90 transition-colors"
+                >
+                  Start a Conversation
+                </Link>
+                <Link
+                  href="/about"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded border border-off/30 text-off text-sm font-medium hover:bg-off/10 transition-colors"
+                >
+                  See how we work
+                </Link>
+              </div>
+            </div>
+            <HeroMotion variant="enterprise" />
           </div>
         </div>
       </section>
@@ -264,6 +269,18 @@ export default function EnterprisesPage() {
         </div>
       </Section>
 
+      {/* Photo divider before Working Alongside Others */}
+      <div className="relative w-full aspect-[16/7] overflow-hidden">
+        <Image
+          src="/photos/team-08-enterprises-mixed-asia.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover"
+          aria-hidden="true"
+        />
+      </div>
+
       {/* Section 5 — Working Alongside Others */}
       <Section variant="light">
         <div className="max-w-prose mx-auto">
@@ -332,7 +349,6 @@ export default function EnterprisesPage() {
 
       {/* Section 8 — Closing CTA */}
       <section className="relative bg-navy overflow-hidden py-section">
-        <HeroPattern opacity={0.1} />
         <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
           <CTABlock
             headline="Let's talk about the engagement on your mind."

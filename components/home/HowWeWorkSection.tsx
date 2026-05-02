@@ -6,7 +6,7 @@ import { SectionDivider } from '@/components/ui/SectionDivider'
 const pillars = [
   {
     title: 'Senior Practitioners, Accessible',
-    body: 'The senior people you meet in the first conversation are the senior people who deliver the work. No bait and switch. No layered teams pushing decisions up a chain you can\'t see. Direct access by structural design — because that\'s how good work happens.',
+    body: 'The senior people you meet in the first conversation are the senior people who deliver the work. Direct access to senior judgment by structural design — because that\'s how good work happens.',
   },
   {
     title: 'Productized Engagements',

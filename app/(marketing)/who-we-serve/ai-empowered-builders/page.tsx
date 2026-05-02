@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
-import { HeroPattern } from '@/components/brand/HeroPattern'
+import { HeroMotion } from '@/components/brand/HeroMotion'
 import { Section } from '@/components/ui/Section'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Heading } from '@/components/ui/Heading'
@@ -92,7 +93,7 @@ const faqs: FAQItem[] = [
   {
     question: 'What about IP ownership of AI-generated code?',
     answer:
-      'This is a real and active question. The short version: ownership is generally clean if you have proper terms with your AI tooling vendors and proper assignment language with your contractors. Our Investor-Ready 60 engagement includes a review of this specifically. We don\'t provide legal counsel — we coordinate with your attorney on the documentation.',
+      'This is a real and active question. The short version: ownership is generally clean if you have proper terms with your AI tooling vendors and proper assignment language with your contractors. Our Investor-Ready 60 engagement includes a review of this specifically. We don\'t provide legal counsel — we coordinate with your attorney on the documentation. This is not legal counsel. We audit your contracts and surface gaps; your attorney handles the legal strategy.',
   },
   {
     question: 'Can I switch engagements mid-stream?',
@@ -110,32 +111,36 @@ export default function AIEmpoweredBuildersPage() {
   return (
     <>
       {/* Section 1 — Hero */}
-      <section className="relative bg-navy overflow-hidden py-24 md:py-32">
-        <HeroPattern opacity={0.15} />
-        <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
-          <Eyebrow color="light">FOR AI-EMPOWERED BUILDERS</Eyebrow>
-          <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-            You built it with AI. Now scale it without breaking it.
-          </Heading>
-          <Lede color="light" className="max-w-2xl">
-            PluggedIn partners with founders who built fast using Cursor, Bolt, Lovable, Claude
-            Code, or Replit Agent. We don&apos;t replace your AI tooling. We add the senior
-            judgment that lets what you&apos;ve built stand up to enterprise reviews, security
-            audits, capital conversations, and the operational reality of growth.
-          </Lede>
-          <div className="flex flex-wrap gap-4 mt-8">
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-teal text-navy text-sm font-semibold hover:bg-teal/90 transition-colors"
-            >
-              Start a Conversation
-            </Link>
-            <Link
-              href="#engagements"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded border border-off/30 text-off text-sm font-medium hover:bg-off/10 transition-colors"
-            >
-              See productized engagements
-            </Link>
+      <section className="relative overflow-hidden bg-navy py-24 md:py-32 text-white">
+        <div className="relative mx-auto max-w-container px-4 sm:px-6 lg:px-8">
+          <div className="grid items-center gap-12 lg:grid-cols-[1fr_0.82fr]">
+            <div>
+              <Eyebrow color="light">FOR AI-EMPOWERED BUILDERS</Eyebrow>
+              <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
+                You built it with AI. Now scale it without breaking it.
+              </Heading>
+              <Lede color="light" className="max-w-2xl">
+                PluggedIn partners with founders who built fast using Cursor, Bolt, Lovable, Claude
+                Code, or Replit Agent. We don&apos;t replace your AI tooling. We add the senior
+                judgment that lets what you&apos;ve built stand up to enterprise reviews, security
+                audits, capital conversations, and the operational reality of growth.
+              </Lede>
+              <div className="flex flex-wrap gap-4 mt-8">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-teal text-navy text-sm font-semibold hover:bg-teal/90 transition-colors"
+                >
+                  Start a Conversation
+                </Link>
+                <Link
+                  href="#engagements"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded border border-off/30 text-off text-sm font-medium hover:bg-off/10 transition-colors"
+                >
+                  See productized engagements
+                </Link>
+              </div>
+            </div>
+            <HeroMotion variant="builders" />
           </div>
         </div>
       </section>
@@ -208,7 +213,7 @@ export default function AIEmpoweredBuildersPage() {
             {
               title: 'Foundation Audit',
               price: '$7,500 fixed',
-              timeline: '2 weeks',
+              timeline: '2 weeks · Scope: codebase review up to 50k LOC, financial records within 12 months, cap tables with ≤3 investor classes. Larger scope reviewed on the discovery call and priced as Scale Sprint or custom.',
               forText: 'Founders at 100–1,000 users who need a baseline assessment before scaling.',
               bullets: [
                 'Architecture review of your AI-built codebase',
@@ -249,7 +254,7 @@ export default function AIEmpoweredBuildersPage() {
                 'Pitch-narrative consistency review against your underlying numbers',
                 'Q&A prep — the diligence questions investors will actually ask',
               ],
-              best: 'Founders raising Seed, Series A, or strategic capital. Founders responding to a sudden inbound term sheet.',
+              best: 'Founders raising Seed, Series A, or strategic capital. Founders responding to a sudden inbound term sheet. Pricing assumes a target raise within 90 days of engagement start — if the raise timeline shifts more than 30 days, scope and pricing are revisited.',
             },
             {
               title: 'Plugged-In Partner',
@@ -323,6 +328,18 @@ export default function AIEmpoweredBuildersPage() {
         </div>
       </Section>
 
+      {/* Photo divider before FAQ */}
+      <div className="relative w-full aspect-[16/7] overflow-hidden">
+        <Image
+          src="/photos/team-10-builders-east-asian.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover"
+          aria-hidden="true"
+        />
+      </div>
+
       {/* Section 6 — FAQ */}
       <Section variant="light">
         <div className="max-w-2xl mx-auto">
@@ -336,7 +353,6 @@ export default function AIEmpoweredBuildersPage() {
 
       {/* Section 7 — Closing CTA */}
       <section className="relative bg-navy overflow-hidden py-section">
-        <HeroPattern opacity={0.1} />
         <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
           <CTABlock
             headline="Tell us where you are. We'll tell you which wall."

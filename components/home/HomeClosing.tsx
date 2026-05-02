@@ -17,8 +17,8 @@ export function HomeClosing() {
         </Heading>
         <p className="text-lede text-off/70 max-w-xl mx-auto mb-8">
           Whether you&apos;re scaling a business, leading a transformation, deploying capital, or
-          building the next thing — start a conversation. We&apos;ll tell you within one call
-          whether we&apos;re the right fit. And if we are, we&apos;ll plug in and make it work.
+          building the next thing — start a conversation. We&apos;ll talk through the work and what
+          it requires. If it&apos;s the right fit, we&apos;ll move to scoping.
         </p>
         <div className="flex flex-wrap items-center justify-center gap-4">
           <Button href="/contact" variant="primary" size="lg">

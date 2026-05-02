@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { HeroPattern } from '@/components/brand/HeroPattern'
+import { HeroMotion } from '@/components/brand/HeroMotion'
 import { Section } from '@/components/ui/Section'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Heading } from '@/components/ui/Heading'
@@ -22,17 +22,21 @@ export default function ContactPage() {
   return (
     <>
       {/* Section 1 — Hero */}
-      <section className="relative bg-navy overflow-hidden py-24 md:py-32">
-        <HeroPattern opacity={0.15} />
-        <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
-          <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-            Let&apos;s start with a conversation.
-          </Heading>
-          <Lede color="light" className="max-w-xl">
-            Tell us where you are and what&apos;s stuck. We&apos;ll respond within one business
-            day. We&apos;ll tell you within one call whether we&apos;re the right fit — and if
-            we&apos;re not, we&apos;ll often know who is.
-          </Lede>
+      <section className="relative overflow-hidden bg-navy py-24 md:py-32 text-white">
+        <div className="relative mx-auto max-w-container px-4 sm:px-6 lg:px-8">
+          <div className="grid items-center gap-12 lg:grid-cols-[1fr_0.82fr]">
+            <div>
+              <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
+                Let&apos;s start with a conversation.
+              </Heading>
+              <Lede color="light" className="max-w-xl">
+                Tell us where you are and what&apos;s stuck. We&apos;ll respond within one business
+                day. We&apos;ll tell you within one call whether we&apos;re the right fit — and if
+                we&apos;re not, we&apos;ll often know who is.
+              </Lede>
+            </div>
+            <HeroMotion variant="contact" />
+          </div>
         </div>
       </section>
 

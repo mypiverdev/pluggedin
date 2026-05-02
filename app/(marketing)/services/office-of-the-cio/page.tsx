@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
-import { HeroPattern } from '@/components/brand/HeroPattern'
+import { HeroMotion } from '@/components/brand/HeroMotion'
 import { Section } from '@/components/ui/Section'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Heading } from '@/components/ui/Heading'
@@ -23,32 +24,36 @@ export default function OfficeCIOPage() {
   return (
     <>
       {/* Section 1 — Hero */}
-      <section className="relative bg-navy overflow-hidden py-24 md:py-32">
-        <HeroPattern opacity={0.15} />
-        <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
-          <Eyebrow color="light">OFFICE OF THE CIO</Eyebrow>
-          <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-            Technology that runs the business and AI that grows it.
-          </Heading>
-          <Lede color="light" className="max-w-2xl">
-            We build the stack you&apos;ll scale on, secure the business so customers and regulators
-            trust you, run the operation day to day, ship the product faster than you thought
-            possible, and bring AI agents into the work where they earn their place. Embedded
-            delivery, not just advisory.
-          </Lede>
-          <div className="flex flex-wrap gap-4 mt-8">
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-teal text-navy text-sm font-semibold hover:bg-teal/90 transition-colors"
-            >
-              Start a Conversation
-            </Link>
-            <Link
-              href="/about"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded border border-off/30 text-off text-sm font-medium hover:bg-off/10 transition-colors"
-            >
-              See how we work
-            </Link>
+      <section className="relative overflow-hidden bg-navy py-24 md:py-32 text-white">
+        <div className="relative mx-auto max-w-container px-4 sm:px-6 lg:px-8">
+          <div className="grid items-center gap-12 lg:grid-cols-[1fr_0.82fr]">
+            <div>
+              <Eyebrow color="light">OFFICE OF THE CIO</Eyebrow>
+              <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
+                Technology that runs the business and AI that grows it.
+              </Heading>
+              <Lede color="light" className="max-w-2xl">
+                We build the stack you&apos;ll scale on, secure the business so customers and
+                regulators trust you, run the operation day to day, ship the product faster, and
+                bring AI agents into the work where they earn their place. Embedded delivery, not
+                just advisory.
+              </Lede>
+              <div className="flex flex-wrap gap-4 mt-8">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-teal text-navy text-sm font-semibold hover:bg-teal/90 transition-colors"
+                >
+                  Start a Conversation
+                </Link>
+                <Link
+                  href="/about"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded border border-off/30 text-off text-sm font-medium hover:bg-off/10 transition-colors"
+                >
+                  See how we work
+                </Link>
+              </div>
+            </div>
+            <HeroMotion variant="technology" />
           </div>
         </div>
       </section>
@@ -226,6 +231,18 @@ export default function OfficeCIOPage() {
         </div>
       </Section>
 
+      {/* Photo divider before Engagement Models */}
+      <div className="relative w-full aspect-[16/7] overflow-hidden">
+        <Image
+          src="/photos/team-01-cio-wocintech.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover"
+          aria-hidden="true"
+        />
+      </div>
+
       {/* Section 6 — Engagement Models */}
       <Section variant="light">
         <Eyebrow>HOW WE STRUCTURE WORK</Eyebrow>
@@ -258,7 +275,6 @@ export default function OfficeCIOPage() {
 
       {/* Section 7 — Closing CTA */}
       <section className="relative bg-navy overflow-hidden py-section">
-        <HeroPattern opacity={0.1} />
         <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
           <CTABlock
             headline="Tell us what the technology needs to do, and what's getting in the way."

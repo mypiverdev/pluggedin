@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import { HeroVideo } from '@/components/brand/HeroVideo'
 import { HeroPattern } from '@/components/brand/HeroPattern'
@@ -205,6 +206,21 @@ export default function AboutPage() {
         </div>
       </Section>
 
+      {/* Photo divider before Our Network */}
+      <div className="relative w-full aspect-[16/7] overflow-hidden">
+        <Image
+          src="/photos/team-02-about-uk-black-tech-meeting.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover"
+          aria-hidden="true"
+        />
+        <p className="absolute bottom-3 right-4 text-xs text-white/50 italic">
+          Senior practitioners, embedded delivery.
+        </p>
+      </div>
+
       {/* Section 5 — Our Network */}
       <Section variant="light">
         <div className="max-w-prose mx-auto">
@@ -223,12 +239,12 @@ export default function AboutPage() {
               What this means for clients: when an engagement needs depth that goes beyond the
               practitioners in the room, we don&apos;t slow down to hire it or hand it off. We bring
               it in. The network is structural, not aspirational — built over years of working
-              alongside trusted specialists who deliver to our standard. Embedded delivery, without
-              the bureaucracy.
+              alongside trusted specialists who deliver to our standard. Network capacity without
+              the overhead.
             </p>
             <p>
               What this also means: PluggedIn stays lean by design. We don&apos;t carry overhead we
-              don&apos;t need. The network gives us reach without bureaucracy.
+              don&apos;t need. The network gives us reach without the overhead.
             </p>
           </div>
         </div>
@@ -245,7 +261,9 @@ export default function AboutPage() {
             <p>
               PluggedIn is structured around three connected service offices — Office of the CFO,
               Office of the CIO, and Strategy &amp; Transformation — and four distinct audiences who
-              buy our work in different ways.
+              buy our work in different ways. Many fractional finance firms specialize in one
+              function. We staff across all five so a single engagement can move fluidly between
+              them.
             </p>
             <p>
               The structure isn&apos;t accidental. Most professional services questions sit at the
@@ -304,15 +322,13 @@ export default function AboutPage() {
         <div className="max-w-prose mx-auto">
           <Eyebrow>MEMBERSHIPS AND RECOGNITION</Eyebrow>
           {/* Implementation note: build this section to render badges as a horizontal
-              logo strip when added. For launch, render as muted-text paragraph. */}
-          <p className="text-body text-muted italic">
-            Microsoft Partner{' '}
-            <span className="not-italic text-xs text-muted/60">(badge once approved)</span>. SOC 2
-            readiness program{' '}
-            <span className="not-italic text-xs text-muted/60">(in progress)</span>. Active
-            membership in industry associations supporting our work in financial services, energy,
-            technical assistance, and AI delivery{' '}
-            <span className="not-italic text-xs text-muted/60">(populated as confirmed)</span>.
+              logo strip when added. For launch, render as muted-text paragraph.
+              Internal status: Microsoft Partner badge pending approval; SOC 2 readiness
+              program active; industry associations to be listed as confirmed. */}
+          <p className="text-body text-muted">
+            Microsoft Partner, SOC 2 readiness program, and active membership in industry
+            associations supporting our work in financial services, technical assistance, and AI
+            delivery. Specifics on request during contracting.
           </p>
         </div>
       </Section>

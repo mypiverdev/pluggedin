@@ -116,6 +116,224 @@
   }
 }
 
+/* HeroMotion — animated SVG hero visualizations.
+   Variants in components/brand/HeroMotion.tsx; CSS primitives below.
+   Brand colors: teal #00B2A9, off-white #F2F4F7. */
+
+.hero-motion {
+  position: relative;
+  min-height: 20rem;
+  overflow: hidden;
+  border: 1px solid rgba(242, 244, 247, 0.14);
+  background:
+    radial-gradient(circle at 72% 32%, rgba(0, 178, 169, 0.18), transparent 30%),
+    linear-gradient(145deg, rgba(242, 244, 247, 0.08), rgba(242, 244, 247, 0.02));
+  box-shadow: 0 24px 90px rgba(0, 0, 0, 0.24);
+}
+
+.motion-grid path {
+  stroke: rgba(242, 244, 247, 0.09);
+  stroke-width: 1;
+}
+
+.motion-inputs rect,
+.motion-output rect,
+.motion-panel {
+  fill: rgba(242, 244, 247, 0.08);
+  stroke: rgba(242, 244, 247, 0.2);
+  stroke-width: 1;
+}
+
+.motion-inputs text {
+  fill: #f2f4f7;
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.motion-flow {
+  stroke: #00b2a9;
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 26 18;
+  animation: hero-flow 4.6s linear infinite;
+}
+
+.motion-node {
+  fill: #00b2a9;
+  filter: drop-shadow(0 0 18px rgba(0, 178, 169, 0.55));
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: hero-pulse 2.8s ease-in-out infinite;
+}
+
+.motion-dot {
+  fill: #f2f4f7;
+  opacity: 0.75;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: hero-dot 3.2s ease-in-out infinite;
+}
+
+.motion-bar {
+  fill: rgba(0, 178, 169, 0.62);
+  transform-box: fill-box;
+  transform-origin: bottom;
+  animation: hero-bar 3.4s ease-in-out infinite;
+}
+
+.motion-orbit {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: hero-orbit 8s linear infinite;
+}
+
+.motion-float {
+  animation: hero-float 5s ease-in-out infinite;
+}
+
+.motion-sweep {
+  stroke: #00b2a9;
+  stroke-width: 6;
+  stroke-linecap: round;
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: hero-sweep 4s linear infinite;
+}
+
+.motion-delay-1 {
+  animation-delay: -1.1s;
+}
+
+.motion-delay-2 {
+  animation-delay: -2.2s;
+}
+
+@keyframes hero-flow {
+  to {
+    stroke-dashoffset: -88;
+  }
+}
+
+@keyframes hero-pulse {
+  50% {
+    transform: scale(1.18);
+    opacity: 0.82;
+  }
+}
+
+@keyframes hero-dot {
+  50% {
+    transform: scale(1.6);
+    opacity: 1;
+  }
+}
+
+@keyframes hero-bar {
+  50% {
+    transform: scaleY(0.56);
+  }
+}
+
+@keyframes hero-orbit {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hero-float {
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes hero-sweep {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Three-signal current-flow strip — replaces DifferentiationStrip on home.
+   Three nodes pulsing along a teal-gradient wire. */
+
+.signal-rail {
+  position: relative;
+  height: 88px;
+  background:
+    linear-gradient(90deg, rgba(12, 26, 43, 0.06) 1px, transparent 1px),
+    linear-gradient(rgba(12, 26, 43, 0.06) 1px, transparent 1px);
+  background-size: 56px 38px;
+}
+
+.signal-rail::before {
+  content: "";
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  top: 42px;
+  height: 4px;
+  background: linear-gradient(90deg, #0c1a2b, #00b2a9, #1d4edb);
+  transform-origin: left;
+  animation: signal-draw 4.4s ease-in-out infinite;
+}
+
+.signal-rail .signal-node {
+  position: absolute;
+  top: 30px;
+  width: 28px;
+  height: 28px;
+  border: 6px solid #f2f4f7;
+  background: #00b2a9;
+  box-shadow: 0 0 0 1px rgba(12, 26, 43, 0.16);
+  animation: signal-pulse 3.2s ease-in-out infinite;
+}
+
+.signal-rail .signal-node:nth-child(1) {
+  left: 12%;
+}
+
+.signal-rail .signal-node:nth-child(2) {
+  left: 48%;
+  animation-delay: -1s;
+}
+
+.signal-rail .signal-node:nth-child(3) {
+  right: 12%;
+  animation-delay: -2s;
+}
+
+@keyframes signal-draw {
+  0%,
+  100% {
+    transform: scaleX(0.36);
+  }
+  50% {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes signal-pulse {
+  50% {
+    transform: scale(1.16);
+    box-shadow: 0 0 0 18px rgba(0, 178, 169, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-flow,
+  .motion-node,
+  .motion-dot,
+  .motion-bar,
+  .motion-orbit,
+  .motion-float,
+  .motion-sweep,
+  .signal-rail::before,
+  .signal-rail .signal-node {
+    animation: none;
+  }
+}
+
 /* Skip link — renders off-screen, surfaces on focus for keyboard users */
 .skip-link {
   position: fixed;

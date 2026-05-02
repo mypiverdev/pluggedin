@@ -12,6 +12,7 @@ export interface Office {
   subAreaDetails?: SubArea[]
   ctaHref: string
   ctaLabel: string
+  imageSrc?: string
 }
 
 /**
@@ -26,7 +27,7 @@ export const offices: Office[] = [
   {
     slug: 'office-of-the-cfo',
     label: 'Office of the CFO',
-    headline: 'The full agenda of the modern finance function.',
+    headline: 'Finance leadership across the disciplines that define the function — from controllership to transactions.',
     blurb:
       'We lead through transitions, run the close clean, plan the future with rigor, move the cash where it\'s needed, and navigate the deals that change the trajectory of the business. Whether you need interim leadership through a pivotal moment or an embedded partner for the long arc, we work at every level the work demands.',
     subAreas: [
@@ -45,13 +46,14 @@ export const offices: Office[] = [
     ],
     ctaHref: '/services/office-of-the-cfo',
     ctaLabel: 'Explore Office of the CFO',
+    imageSrc: '/home/finance-operators.svg',
   },
   {
     slug: 'office-of-the-cio',
     label: 'Office of the CIO',
     headline: 'Technology that runs the business and AI that grows it.',
     blurb:
-      "We build the stack you'll scale on, secure the business so customers, regulators, and enterprise buyers trust you, run the operation day to day, ship the product faster than you thought possible, and bring AI agents into the work where they earn their place.",
+      "We build the stack you'll scale on, secure the business so customers, regulators, and enterprise buyers trust you, run the operation day to day, ship the product faster, and bring AI agents into the work where they earn their place.",
     subAreas: [
       'Build the Stack',
       'Secure the Business',
@@ -68,13 +70,14 @@ export const offices: Office[] = [
     ],
     ctaHref: '/services/office-of-the-cio',
     ctaLabel: 'Explore Office of the CIO',
+    imageSrc: '/home/technology-teamwork.svg',
   },
   {
     slug: 'strategy-and-transformation',
     label: 'Strategy & Transformation',
     headline: 'The work that changes the shape of the business.',
     blurb:
-      "We set the direction, steer the transitions, manage the risks that come with growth, and transform the operating model when incremental change isn't enough. Strategy that turns into execution — and execution that holds.",
+      "We set the direction, steer the transitions, manage the risks that come with growth, and transform the operating model when incremental change isn't enough. Strategy and the execution roadmap to get there.",
     subAreas: [
       'Set the Direction',
       'Steer the Transition',
@@ -89,5 +92,6 @@ export const offices: Office[] = [
     ],
     ctaHref: '/services/strategy-and-transformation',
     ctaLabel: 'Explore Strategy & Transformation',
+    imageSrc: '/home/strategy-process.svg',
   },
 ]

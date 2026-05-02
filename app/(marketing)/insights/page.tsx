@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
-import { HeroPattern } from '@/components/brand/HeroPattern'
+import Image from 'next/image'
+import { HeroMotion } from '@/components/brand/HeroMotion'
 import { Section } from '@/components/ui/Section'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Heading } from '@/components/ui/Heading'
@@ -27,21 +28,37 @@ export default function InsightsPage() {
   return (
     <>
       {/* Section 1 — Hero */}
-      <section className="relative bg-navy overflow-hidden py-24 md:py-32">
-        <HeroPattern opacity={0.15} />
-        <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
-          <Eyebrow color="light">INSIGHTS</Eyebrow>
-          <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-            What we&apos;re thinking about.
-          </Heading>
-          <Lede color="light" className="max-w-2xl">
-            PluggedIn Advisory publishes practitioner thinking from our work across finance,
-            technology, and strategy. No content marketing. No SEO bait. Just what we&apos;re
-            learning, what we&apos;re testing, and what we think clients should know — written by
-            the people doing the work.
-          </Lede>
+      <section className="relative overflow-hidden bg-navy py-24 md:py-32 text-white">
+        <div className="relative mx-auto max-w-container px-4 sm:px-6 lg:px-8">
+          <div className="grid items-center gap-12 lg:grid-cols-[1fr_0.82fr]">
+            <div>
+              <Eyebrow color="light">INSIGHTS</Eyebrow>
+              <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
+                What we&apos;re thinking about.
+              </Heading>
+              <Lede color="light" className="max-w-2xl">
+                PluggedIn Advisory publishes practitioner thinking from our work across finance,
+                technology, and strategy. No content marketing. No SEO bait. Just what we&apos;re
+                learning, what we&apos;re testing, and what we think clients should know — written
+                by the people doing the work.
+              </Lede>
+            </div>
+            <HeroMotion variant="insights" />
+          </div>
         </div>
       </section>
+
+      {/* Photo divider above article list */}
+      <div className="relative w-full aspect-[16/7] overflow-hidden">
+        <Image
+          src="/photos/team-06-insights-overhead-multiracial.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover"
+          aria-hidden="true"
+        />
+      </div>
 
       {/* Section 2 — Article listing with tag filter */}
       <Section variant="light">
@@ -84,7 +101,6 @@ export default function InsightsPage() {
 
       {/* Section 4 — Closing CTA */}
       <section className="relative bg-navy overflow-hidden py-section">
-        <HeroPattern opacity={0.1} />
         <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
           <CTABlock
             headline="Want to talk about something we wrote?"

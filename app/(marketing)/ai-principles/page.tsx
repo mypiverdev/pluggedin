@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { HeroPattern } from '@/components/brand/HeroPattern'
+import { HeroMotion } from '@/components/brand/HeroMotion'
 import { Section } from '@/components/ui/Section'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Heading } from '@/components/ui/Heading'
@@ -103,7 +103,7 @@ const dataGovernance = [
   },
   {
     title: 'Data residency on request',
-    body: 'For clients with data residency requirements (EU, UK, specific US state regulations, regulated industries), we can deploy AI tooling in matching geographic environments. Discussed at engagement scoping.',
+    body: 'Data residency is supported on a per-tool basis (Azure OpenAI, Microsoft 365, Claude Enterprise where available). Residency is scoped at engagement start; constraints may affect tool selection and pricing.',
   },
   {
     title: 'NDAs, BAAs, DPAs as standard',
@@ -119,16 +119,20 @@ export default function AIPrinciplesPage() {
   return (
     <>
       {/* Section 1 — Hero */}
-      <section className="relative bg-navy overflow-hidden py-24 md:py-32">
-        <HeroPattern opacity={0.18} />
-        <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
-          <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-            AI in our toolkit. Judgment in our chair.
-          </Heading>
-          <Lede color="light" className="max-w-xl">
-            We&apos;re a firm that uses AI in delivery. That choice is deliberate, governed, and
-            transparent. This page tells you exactly how.
-          </Lede>
+      <section className="relative overflow-hidden bg-navy py-24 md:py-32 text-white">
+        <div className="relative mx-auto max-w-container px-4 sm:px-6 lg:px-8">
+          <div className="grid items-center gap-12 lg:grid-cols-[1fr_0.82fr]">
+            <div>
+              <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
+                AI in our toolkit. Judgment in our chair.
+              </Heading>
+              <Lede color="light" className="max-w-xl">
+                We&apos;re a firm that uses AI in delivery. That choice is deliberate, governed, and
+                transparent. This page tells you exactly how.
+              </Lede>
+            </div>
+            <HeroMotion variant="ai" />
+          </div>
         </div>
       </section>
 
@@ -221,7 +225,7 @@ export default function AIPrinciplesPage() {
                 </li>
                 <li className="flex gap-2">
                   <span className="text-teal flex-shrink-0 mt-0.5">·</span>
-                  Faster turnaround (typically 25–40% faster); deeper analysis
+                  Faster turnaround compared to fully human delivery — speed-up varies by engagement type
                 </li>
               </ul>
               <p className="text-sm text-muted">
@@ -261,8 +265,9 @@ export default function AIPrinciplesPage() {
                 </li>
               </ul>
               <p className="text-sm text-muted">
-                <strong className="text-ink">Pricing:</strong> Premium pricing, typically 25–40%
-                above Mode 1. The premium reflects real delivery cost — not a punitive surcharge.
+                <strong className="text-ink">Pricing:</strong> Premium pricing reflects the
+                operational cost of delivering without AI tooling. Specifics confirmed at
+                engagement scoping.
               </p>
             </div>
           </div>
@@ -451,9 +456,9 @@ export default function AIPrinciplesPage() {
           </ul>
           <p className="text-body text-muted">
             If your team has internal AI policies, regulatory constraints, or specific compliance
-            requirements, we&apos;ll work with your legal, security, or compliance teams to ensure
-            our delivery posture aligns. This is part of the engagement, not a separate
-            conversation.
+            requirements, we&apos;ll work with your legal, security, or compliance teams to align
+            our delivery posture. If full alignment isn&apos;t achievable, we&apos;ll flag the
+            conflict at scoping so you can decide whether to proceed.
           </p>
         </div>
       </Section>
@@ -497,7 +502,6 @@ export default function AIPrinciplesPage() {
 
       {/* Section 11 — Closing CTA */}
       <section className="relative bg-navy overflow-hidden py-section">
-        <HeroPattern opacity={0.1} />
         <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
           <CTABlock
             headline="Want to talk through how this fits your engagement?"
