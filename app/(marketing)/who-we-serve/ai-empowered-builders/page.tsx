@@ -68,7 +68,7 @@ const faqs: FAQItem[] = [
   {
     question: 'Will you tell my investors I had to hire help?',
     answer:
-      'No. Engagements are confidential. The work product is yours. The deliverables go to your data room as your work. Most investors respond positively when they learn a founder hired senior advisors at the right moment — but how you communicate the engagement is your choice.',
+      'No. Engagements are confidential. The work product is yours to share. We can support how it is described in diligence, but we do not help misrepresent who prepared it. Most investors respond positively when they learn a founder hired senior advisors at the right moment.',
   },
   {
     question: 'What if I just need one specific thing — not a whole sprint?',
@@ -93,7 +93,7 @@ const faqs: FAQItem[] = [
   {
     question: 'What about IP ownership of AI-generated code?',
     answer:
-      'This is a real and active question. The short version: ownership is generally clean if you have proper terms with your AI tooling vendors and proper assignment language with your contractors. Our Investor-Ready 60 engagement includes a review of this specifically. We don\'t provide legal counsel — we coordinate with your attorney on the documentation. This is not legal counsel. We audit your contracts and surface gaps; your attorney handles the legal strategy.',
+      'This is a real and active question. The short version: ownership turns on vendor terms and contractor assignment language. Our Investor-Ready 60 engagement includes a review of this specifically. This is not legal counsel — we review the business and diligence implications of contract terms and coordinate with your attorney on legal interpretation.',
   },
   {
     question: 'Can I switch engagements mid-stream?',
@@ -220,6 +220,7 @@ export default function AIEmpoweredBuildersPage() {
                 'Security posture assessment with prioritized findings',
                 'Financial systems and controls audit',
                 'Cap table and IP-ownership review (with reference to your legal counsel)',
+                'Technical Debt Score — a structured measurement of where the codebase stands',
                 'Written report and 90-minute walkthrough',
               ],
               best: 'First-time scaling decisions. Pre-Seed-to-Seed transitions. Pre-enterprise-pilot reviews.',

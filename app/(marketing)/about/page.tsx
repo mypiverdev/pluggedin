@@ -152,9 +152,9 @@ export default function AboutPage() {
             The firm we are tomorrow depends on the work we do today.
           </Heading>
           <p className="text-body text-muted mb-4">
-            A meaningful share of our time goes into research and development — testing new AI tools
-            and workflows, building internal methodologies, evaluating emerging platforms, and
-            understanding what&apos;s coming before our clients have to.
+            We maintain an internal R&amp;D cadence for AI tooling, delivery methods, platform
+            changes, and regulatory signals that affect client work — so we&apos;re not learning
+            on the engagement.
           </p>
           <p className="text-sm font-semibold text-ink mb-6">
             This isn&apos;t research for its own sake. It&apos;s how we stay ahead of three things
@@ -226,7 +226,7 @@ export default function AboutPage() {
         <div className="max-w-prose mx-auto">
           <Eyebrow>OUR NETWORK</Eyebrow>
           <Heading variant="h2" className="mb-8">
-            A global network, mobilized when it matters.
+            A vetted specialist network, brought in under our accountability.
           </Heading>
           <div className="space-y-5 text-body text-muted">
             <p>
@@ -261,9 +261,9 @@ export default function AboutPage() {
             <p>
               PluggedIn is structured around three connected service offices — Office of the CFO,
               Office of the CIO, and Strategy &amp; Transformation — and four distinct audiences who
-              buy our work in different ways. Many fractional finance firms specialize in one
-              function. We staff across all five so a single engagement can move fluidly between
-              them.
+              buy our work in different ways. Many advisory firms specialize in one of these
+              functions. We staff across all three offices so a single engagement can move fluidly
+              between them.
             </p>
             <p>
               The structure isn&apos;t accidental. Most professional services questions sit at the
@@ -326,9 +326,9 @@ export default function AboutPage() {
               Internal status: Microsoft Partner badge pending approval; SOC 2 readiness
               program active; industry associations to be listed as confirmed. */}
           <p className="text-body text-muted">
-            Microsoft Partner, SOC 2 readiness program, and active membership in industry
-            associations supporting our work in financial services, technical assistance, and AI
-            delivery. Specifics on request during contracting.
+            Microsoft Partner status pending approval. SOC 2 readiness program in progress.
+            Industry associations across financial services, technical assistance, and AI delivery
+            listed as confirmed during contracting.
           </p>
         </div>
       </Section>

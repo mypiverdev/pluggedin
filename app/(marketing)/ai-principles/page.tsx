@@ -257,11 +257,11 @@ export default function AIPrinciplesPage() {
                 </li>
                 <li className="flex gap-2">
                   <span className="text-teal flex-shrink-0 mt-0.5">·</span>
-                  All work performed without AI assistance
+                  Named AI tooling disabled for the engagement
                 </li>
                 <li className="flex gap-2">
                   <span className="text-teal flex-shrink-0 mt-0.5">·</span>
-                  Audit trail confirming AI-free delivery available on request
+                  Documentation of the systems used to produce the work, on request
                 </li>
               </ul>
               <p className="text-sm text-muted">
@@ -346,15 +346,15 @@ export default function AIPrinciplesPage() {
               <span className="text-teal flex-shrink-0 mt-1">·</span>
               <span>
                 <strong className="text-ink">Claude Enterprise</strong> (Anthropic) — configured
-                for zero data retention, no training on conversations
+                under our approved enterprise data controls; no client data used for model training
               </span>
             </li>
             <li className="flex gap-3">
               <span className="text-teal flex-shrink-0 mt-1">·</span>
               <span>
                 <strong className="text-ink">Azure OpenAI Service</strong> — for
-                engagement-specific AI workflows requiring deeper integration, deployed in private
-                endpoints with full data isolation
+                engagement-specific AI workflows, deployed with client-approved access, tenancy,
+                and network controls
               </span>
             </li>
             <li className="flex gap-3">
@@ -487,12 +487,13 @@ export default function AIPrinciplesPage() {
             <dl className="space-y-3 text-sm">
               <div className="flex gap-4">
                 <dt className="font-semibold text-ink w-32 flex-shrink-0">Last updated</dt>
-                <dd className="text-muted">2026-05-01</dd>
+                <dd className="text-muted">Launch version</dd>
               </div>
               <div className="flex gap-4">
                 <dt className="font-semibold text-ink w-32 flex-shrink-0">Change history</dt>
                 <dd className="text-muted italic">
-                  No changes recorded yet — this is the initial version.
+                  Maintained from launch. Substantive changes will be recorded with date and
+                  summary.
                 </dd>
               </div>
             </dl>
