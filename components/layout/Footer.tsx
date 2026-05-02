@@ -15,6 +15,7 @@ const footerNav = {
   ],
   company: [
     { label: 'About', href: '/about' },
+    { label: 'Methodology', href: '/methodology' },
     { label: 'Insights', href: '/insights' },
     { label: 'AI Principles', href: '/ai-principles' },
     { label: 'Contact', href: '/contact' },

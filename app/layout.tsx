@@ -16,11 +16,11 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: {
-    default: 'PluggedIn Advisory — Human-led. AI-amplified.',
+    default: 'PluggedIn Advisory — Senior judgment. Modern speed.',
     template: '%s — PluggedIn Advisory',
   },
   description:
-    'Human-led. AI-amplified. Embedded advisory across finance, technology, and strategy.',
+    'Embedded fractional leadership and scoped engagements across finance, technology, and strategy. Senior practitioners do the work.',
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'https://plugedin.ai'),
   openGraph: {
     siteName: 'PluggedIn Advisory',

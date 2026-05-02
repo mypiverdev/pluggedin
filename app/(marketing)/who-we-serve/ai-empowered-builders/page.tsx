@@ -204,10 +204,21 @@ export default function AIEmpoweredBuildersPage() {
         <Heading variant="h2" className="mb-6">
           Four ways to work with us.
         </Heading>
+        <p className="text-body text-muted mb-4 max-w-2xl">
+          Each model maps to one of the four walls. Most founders enter at one and progress through
+          the others as the business matures: <strong className="text-ink">Diagnose</strong> with a
+          Foundation Audit, <strong className="text-ink">Remediate</strong> with a Scale Sprint,{' '}
+          <strong className="text-ink">Prepare</strong> for a raise with Investor-Ready 60, and{' '}
+          <strong className="text-ink">Sustain</strong> with Fractional Leadership when senior
+          judgment needs to compound over time.
+        </p>
         <p className="text-body text-muted mb-10 max-w-2xl">
-          Each model maps to one of the four walls. Scope, timeline, and price are set per
-          engagement after the discovery call — every situation is different and the conversation
-          is the work.
+          Scope, timeline, and price are set per engagement after the discovery call — every
+          situation is different and the conversation is the work. See{' '}
+          <a href="/methodology" className="text-teal hover:underline">
+            The PluggedIn Method
+          </a>{' '}
+          for the broader delivery posture.
         </p>
         <div className="grid gap-6 sm:grid-cols-2">
           {[

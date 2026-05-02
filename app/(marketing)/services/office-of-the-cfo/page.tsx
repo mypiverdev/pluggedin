@@ -9,12 +9,13 @@ import { Lede } from '@/components/ui/Lede'
 import { CTABlock } from '@/components/shared/CTABlock'
 
 export const metadata: Metadata = {
-  title: 'Office of the CFO — PluggedIn Advisory',
+  title: 'Fractional CFO and Embedded Finance Leadership — PluggedIn Advisory',
   description:
-    'The full agenda of the modern finance function — leadership, controllership, FP&A, treasury, and transactions. Embedded senior practitioners across every level the work demands.',
+    'Fractional CFO, controllership, FP&A, treasury, and transaction support for growing businesses and enterprises. Embedded senior finance practitioners — not junior teams under senior brand names.',
   openGraph: {
     title: 'Office of the CFO — PluggedIn Advisory',
-    description: 'The full agenda of the modern finance function.',
+    description:
+      'Fractional CFO and embedded finance leadership across the full agenda of the modern finance function.',
     images: [{ url: '/brand/pluggedin-og-card.png', width: 1200, height: 630 }],
     type: 'website',
   },

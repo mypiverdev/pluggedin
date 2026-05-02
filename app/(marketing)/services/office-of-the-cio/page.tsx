@@ -9,12 +9,13 @@ import { Lede } from '@/components/ui/Lede'
 import { CTABlock } from '@/components/shared/CTABlock'
 
 export const metadata: Metadata = {
-  title: 'Office of the CIO — PluggedIn Advisory',
+  title: 'Fractional CIO, CISO, and Embedded Technology Leadership — PluggedIn Advisory',
   description:
-    'Technology that runs the business and AI that grows it. Architecture, security, IT operations, software engineering, and AI adoption — embedded delivery, not just advisory.',
+    'Fractional CIO, fractional CISO, ERP selection, security and SOC 2 readiness, IT operations, software engineering, and AI adoption — embedded senior technology leadership for growing businesses and enterprises.',
   openGraph: {
     title: 'Office of the CIO — PluggedIn Advisory',
-    description: 'Technology that runs the business and AI that grows it.',
+    description:
+      'Fractional CIO, fractional CISO, and embedded technology leadership across the full agenda of the modern technology function.',
     images: [{ url: '/brand/pluggedin-og-card.png', width: 1200, height: 630 }],
     type: 'website',
   },

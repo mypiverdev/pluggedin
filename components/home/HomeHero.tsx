@@ -15,23 +15,21 @@ export function HomeHero() {
       />
 
       <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8 py-24 md:py-32">
-        <h1 className="text-hero font-bold text-off max-w-3xl mb-6 text-balance leading-[1.05]">
-          Human-led.{' '}
-          <span className="text-teal">AI-amplified.</span>
+        <h1 className="text-hero font-bold text-off max-w-4xl mb-6 text-balance leading-[1.05]">
+          Slow consulting is over.{' '}
+          <span className="text-teal">Senior judgment isn&apos;t.</span>
         </h1>
 
         <p className="text-lede text-off/75 max-w-2xl mb-6">
-          PluggedIn Advisory partners with business leaders — CFOs, CIOs, founders, funders
-          (lenders, private equity, grant providers), and the teams that support these
-          functions — to stabilize finance, modernize systems, prepare for transactions,
-          and execute cross-functional work. Finance, technology, and strategy under one
-          roof.
+          Embedded fractional leadership and scoped engagements across finance, technology,
+          and strategy — delivered at the speed your business actually moves. Senior
+          practitioners do the work. Same names from scoping through delivery.
         </p>
 
         {/* Trust line */}
         <p className="text-sm text-muted mb-10">
-          Embedded advisory. Senior practitioners doing the work. Scope, pricing assumptions,
-          and data handling are documented before work begins.
+          Three offices under one roof. Four audiences with distinct engagement shapes. Scope and
+          pricing set per engagement after the discovery call — no published ranges, no surprises.
         </p>
 
         <div className="flex flex-wrap gap-4">

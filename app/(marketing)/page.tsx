@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import { HomeHero } from '@/components/home/HomeHero'
 import { SignalRail } from '@/components/home/SignalRail'
+import { TrustStrip } from '@/components/shared/TrustStrip'
 import { WhatWeDoSection } from '@/components/home/WhatWeDoSection'
 import { WhoWeServeSection } from '@/components/home/WhoWeServeSection'
 import { HowWeWorkSection } from '@/components/home/HowWeWorkSection'
@@ -11,12 +12,13 @@ import { HomeClosing } from '@/components/home/HomeClosing'
 import { SectionDivider } from '@/components/ui/SectionDivider'
 
 export const metadata: Metadata = {
-  title: 'PluggedIn Advisory — Human-led. AI-amplified.',
+  title: 'PluggedIn Advisory — Embedded fractional leadership across finance, technology, and strategy',
   description:
-    'Embedded advisory across finance, technology, and strategy. Senior practitioners doing the work. AI in our toolkit, judgment in our chair.',
+    'Senior practitioner advisory for enterprises, growing businesses, funded portfolios, and AI-empowered builders. Office of the CFO, Office of the CIO, Office of Strategy & Transformation. Embedded delivery, transparent scope.',
   openGraph: {
-    title: 'PluggedIn Advisory — Human-led. AI-amplified.',
-    description: 'Embedded advisory across finance, technology, and strategy.',
+    title: 'PluggedIn Advisory — Senior judgment, modern speed',
+    description:
+      'Embedded fractional leadership and scoped engagements across finance, technology, and strategy.',
     images: [{ url: '/brand/pluggedin-og-card.png', width: 1200, height: 630 }],
     type: 'website',
   },
@@ -38,7 +40,7 @@ export default function HomePage() {
             name: 'PluggedIn Advisory',
             url: 'https://plugedin.ai',
             description:
-              'Human-led. AI-amplified. Embedded advisory across finance, technology, and strategy.',
+              'Embedded fractional leadership and scoped engagements across finance, technology, and strategy. Senior practitioners do the work.',
             contactPoint: {
               '@type': 'ContactPoint',
               contactType: 'Business',
@@ -50,6 +52,9 @@ export default function HomePage() {
 
       {/* 1. Hero */}
       <HomeHero />
+
+      {/* 1b. Trust strip — renders nothing when no entries are present (intentional). */}
+      <TrustStrip />
 
       {/* 2. Signal rail */}
       <SignalRail />

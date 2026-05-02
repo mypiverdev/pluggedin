@@ -9,12 +9,13 @@ import { Lede } from '@/components/ui/Lede'
 import { CTABlock } from '@/components/shared/CTABlock'
 
 export const metadata: Metadata = {
-  title: 'Strategy & Transformation — PluggedIn Advisory',
+  title: 'Strategy, Transformation, and Risk Advisory — PluggedIn Advisory',
   description:
-    'The work that changes the shape of the business. Direction-setting, transitions, risk, and operating model transformation — with the delivery fluency to see it through.',
+    'Senior strategic advisory, transformation program leadership, enterprise risk management, and operating model redesign for mid-market businesses and enterprises. Embedded senior practitioners with delivery accountability.',
   openGraph: {
-    title: 'Strategy & Transformation — PluggedIn Advisory',
-    description: 'The work that changes the shape of the business.',
+    title: 'Office of Strategy & Transformation — PluggedIn Advisory',
+    description:
+      'Senior strategic advisory, transformation leadership, risk management, and operating model redesign — with delivery fluency.',
     images: [{ url: '/brand/pluggedin-og-card.png', width: 1200, height: 630 }],
     type: 'website',
   },
