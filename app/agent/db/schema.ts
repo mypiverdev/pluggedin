@@ -22,7 +22,9 @@ export const conversations = sqliteTable('conversations', {
   /** ISO8601 last-updated timestamp stored as text */
   updated_at: text('updated_at').notNull(),
   /** Lifecycle status of the conversation */
-  status: text('status', { enum: ['active', 'completed', 'abandoned', 'escalated'] })
+  status: text('status', {
+    enum: ['active', 'completed', 'abandoned', 'escalated', 'archived'],
+  })
     .notNull()
     .default('active'),
   /** Email captured during the conversation, if any */
@@ -37,6 +39,10 @@ export const conversations = sqliteTable('conversations', {
   visitor_ip_hash: text('visitor_ip_hash'),
   /** User-agent string from the request */
   user_agent: text('user_agent'),
+  /** Timestamp when an admin marked this conversation reviewed. Nullable. */
+  reviewed_at: text('reviewed_at'),
+  /** Metadata JSON blob (page_url, etc.) captured at conversation start */
+  metadata: text('metadata'),
 })
 
 // ---------------------------------------------------------------------------

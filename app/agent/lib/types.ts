@@ -13,7 +13,7 @@
 export type AudienceSegment = 'enterprise' | 'growing' | 'funded' | 'builder' | 'other'
 
 /** Conversation lifecycle statuses. */
-export type ConversationStatus = 'active' | 'completed' | 'abandoned' | 'escalated'
+export type ConversationStatus = 'active' | 'completed' | 'abandoned' | 'escalated' | 'archived'
 
 /** Message role types, compatible with Ollama's chat API. */
 export type MessageRole = 'user' | 'assistant' | 'system' | 'tool'
