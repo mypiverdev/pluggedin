@@ -77,7 +77,7 @@ Five sub-areas. One Office.
 **When to engage us in this sub-area:**
 You're between CFOs. Your existing CFO needs senior partnership on a major initiative. Your fractional bookkeeper has hit her ceiling and the business needs strategic finance. The board is asking questions that require CFO-level answers.
 
-**Pricing pattern:** Fractional CFO presence typically $5K–$25K/month for growing businesses, scaling higher for enterprise scale.
+**Pricing pattern:** Pricing is set per engagement after the discovery call. We don't publish ranges.
 
 ---
 
@@ -96,7 +96,7 @@ You're between CFOs. Your existing CFO needs senior partnership on a major initi
 **When to engage us in this sub-area:**
 The close is late. The numbers don't tie. The auditor has questions you don't have answers for. You're moving onto a new accounting standard and don't know what's required. The controller seat is open and the work is piling up.
 
-**Pricing pattern:** Close optimization projects typically $25K–$75K fixed-fee. Fractional controller presence $4K–$12K/month. Audit support custom-priced.
+**Pricing pattern:** Pricing is set per engagement after the discovery call. We don't publish ranges.
 
 ---
 
@@ -116,7 +116,7 @@ The close is late. The numbers don't tie. The auditor has questions you don't ha
 **When to engage us in this sub-area:**
 Planning is reactive instead of strategic. Your forecast is consistently wrong. Your board is asking for a level of FP&A you don't yet produce. You need unit economics analysis to defend a pricing change or a capital decision. You're entering a transaction and the diligence team is asking for forward-looking models you don't have.
 
-**Pricing pattern:** FP&A function build-out typically $50K–$150K fixed-scope. Annual planning support $15K–$40K depending on scale. Embedded FP&A presence $6K–$18K/month.
+**Pricing pattern:** Pricing is set per engagement after the discovery call. We don't publish ranges.
 
 ---
 
@@ -136,7 +136,7 @@ Planning is reactive instead of strategic. Your forecast is consistently wrong. 
 **When to engage us in this sub-area:**
 Cash is uncertain. The runway forecast keeps shifting. Working capital is consuming growth. A credit facility renewal is coming and the lender relationship needs senior attention. International expansion is creating FX exposure no one has scoped.
 
-**Pricing pattern:** Cash forecasting build-outs typically $20K–$50K fixed. Working capital optimization $40K–$120K project-based. Treasury operations setup $30K–$80K. Embedded treasury presence $4K–$10K/month.
+**Pricing pattern:** Pricing is set per engagement after the discovery call. We don't publish ranges.
 
 ---
 
@@ -156,7 +156,7 @@ Cash is uncertain. The runway forecast keeps shifting. Working capital is consum
 **When to engage us in this sub-area:**
 A deal is on the horizon and the books aren't ready. An LOI just landed and diligence starts in 60 days. A bank or investor is asking for financial information you can't produce in the format they want. An acquisition just closed and the integration is more complicated than the deal team modeled.
 
-**Pricing pattern:** Pre-transaction readiness typically $40K–$150K depending on scope. Active deal support $25K–$100K+ per transaction. Post-merger integration $50K–$300K depending on complexity.
+**Pricing pattern:** Pricing is set per engagement after the discovery call. We don't publish ranges.
 
 ---
 
@@ -187,12 +187,12 @@ Three engagement shapes for finance work.
 **Three model cards:**
 
 ### Project Engagement
-Defined scope, defined timeline, defined outcome. Productized where the work is repeatable (close optimization, FP&A build-out, transaction readiness). Custom where it isn't.
+Defined scope, defined timeline, defined outcome. Common shapes include close optimization, FP&A build-out, and transaction readiness. Custom where it isn't.
 
-### Fractional Partnership
+### Fractional Leadership
 Senior practitioner embedded into your finance leadership cadence on an ongoing basis. Scales with the business. Same practitioner over time.
 
-### Managed Delivery
+### Full Engagement
 Operational ownership of a finance function or initiative — outsourced controllership, full FP&A function, or interim CFO role with managed team — with a service-level commitment and a clear handback plan when you're ready.
 
 ---

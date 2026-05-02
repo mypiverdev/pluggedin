@@ -75,19 +75,19 @@ const differentiators = [
 const engagementShapes = [
   {
     title: 'Strategic Project Engagements',
-    meta: 'Defined scope. Defined timeline. Senior team. $250K–$2M typical range.',
+    meta: 'Defined scope. Defined timeline. Senior team.',
     body: 'Specific work bounded in scope and time. Common engagements include transformation execution recovery, transaction support (pre-deal, deal, integration), ERP or financial systems implementation oversight, AI adoption strategy and governance build, regulatory readiness programs, pre-IPO finance and operations build, cybersecurity posture and SOC 2 / ISO programs, and operating model redesign.',
     best: 'Discrete strategic initiatives where the deliverable and timeline are clear.',
   },
   {
-    title: 'Embedded Senior Partnerships',
-    meta: 'Multi-quarter to multi-year fractional engagement. $25K–$80K monthly typical range.',
-    body: 'A senior practitioner embedded into your leadership cadence in a defined capacity. Common configurations: embedded Office of the CFO partner, embedded Office of the CIO partner for strategic technology guidance and vendor oversight, embedded Strategy partner for planning cycles and M&A pipeline, combined finance + technology partnership, and interim leadership during a transition or search.',
+    title: 'Fractional Leadership',
+    meta: 'Multi-quarter to multi-year fractional engagement, scaled to the role.',
+    body: 'A senior practitioner embedded into your leadership cadence in a defined capacity. Common configurations: embedded Office of the CFO partner, embedded Office of the CIO partner for strategic technology guidance and vendor oversight, embedded Office of Strategy partner for planning cycles and M&A pipeline, combined finance + technology partnership, and interim leadership during a transition or search.',
     best: 'Enterprise functions that need ongoing senior depth without a permanent hire — or transitional periods requiring senior interim leadership.',
   },
   {
-    title: 'Managed Initiative Delivery',
-    meta: 'Operational ownership with service expectations, reporting cadence, and handback plan defined in the SOW. Custom-priced.',
+    title: 'Full Engagement',
+    meta: 'Operational ownership with service expectations, reporting cadence, and handback plan defined in the SOW.',
     body: 'Full operational ownership of a function or initiative. Common scenarios: outsourced Office of the CFO during high-growth or transition, managed AI governance program, full lifecycle transformation program from strategy through execution, and stand-up of a new function such as an internal audit team or compliance program.',
     best: 'Enterprise needs that exceed project-based work and require sustained operational presence, but don\'t yet justify permanent build-out.',
   },
@@ -140,7 +140,7 @@ const faqs: FAQItem[] = [
   {
     question: 'How do you price enterprise engagements?',
     answer:
-      'Most enterprise engagements are scoped on outcome and price-fixed. For multi-quarter partnerships, monthly retainers with defined scope. For managed delivery, contracts with service-level commitments. We don\'t bill on hours. The pricing logic is transparent in every proposal.',
+      'Pricing is set per engagement after the discovery call. We don\'t publish ranges, and we don\'t bill on hours. Most enterprise work is scoped on outcome and price-fixed; multi-quarter partnerships use monthly retainers with defined scope; full engagements use service-level commitments. The pricing logic is transparent in every proposal.',
   },
   {
     question: 'Do you have specific industry expertise?',
@@ -155,7 +155,7 @@ const faqs: FAQItem[] = [
   {
     question: 'What if the engagement is too sensitive to scope without preliminary work?',
     answer:
-      'For highly sensitive engagements, we can begin with a scoped diagnostic — typically 2–4 weeks, fixed-price — that produces a privileged read-out and a recommended scope of work. The diagnostic phase carries the same NDA protections as a full engagement.',
+      'For highly sensitive engagements, we can begin with a scoped diagnostic — typically 2–4 weeks, fixed-scope — that produces a privileged read-out and a recommended scope of work. The diagnostic phase carries the same NDA protections as a full engagement.',
   },
 ]
 

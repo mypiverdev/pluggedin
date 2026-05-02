@@ -61,8 +61,8 @@ A sale, a recap, a strategic acquisition, a private equity conversation. The num
 ### You took on outside capital and the expectations shifted.
 A growth equity investor came in. A PE sponsor took a stake. A strategic partner took a seat on the board. The reporting cadence changed. The KPI conversations got harder. The expectation of professional finance and operations is now real, and your team isn't quite there yet.
 
-### You can't afford a full C-suite, but you've outgrown not having one.
-A full-time CFO is $300K+ all-in. A full-time CIO is similar. A full-time CISO if you need one is more. You don't need any of them at full time — but you do need senior expertise in the room, on the cadence the business requires.
+### You can't justify a full C-suite, but you've outgrown not having one.
+A full-time CFO is a major commitment of capital and headcount. So is a full-time CIO. A full-time CISO if you need one is more. You don't need any of them at full time — but you do need senior expertise in the room, on the cadence the business requires.
 
 ### Compliance, security, or AI is becoming a real conversation.
 Customers asking for SOC 2. Insurance asking for a security baseline. Board asking about your AI strategy. Industry regulators asking questions that need real answers. The work that used to feel like overhead is now blocking growth — and it needs senior judgment to navigate.
@@ -204,8 +204,8 @@ What growing-business leaders ask us most.
 ### How is fractional different from interim?
 Fractional is ongoing — a senior practitioner embedded part-time as a permanent fixture of your leadership team. Interim is full-time but temporary — covering a specific role through a transition, search, or transformation. We do both. Some engagements start interim and shift to fractional as the business stabilizes.
 
-### What does fractional CFO actually cost?
-It depends on the size of your business, the scope of the role, and the cadence of involvement. Most growing-business fractional CFO engagements run between $5,000 and $25,000 per month. We scope individually and price for the actual work, not for an arbitrary time block.
+### What does a fractional CFO engagement actually cost?
+Pricing is set per engagement after the discovery call. Monthly retainers are driven by revenue band, close/reporting maturity, board or lender requirements, transaction support, team oversight, and weekly cadence — not by an arbitrary time block. We don't publish ranges; we price for the actual work, in writing, before the engagement begins.
 
 ### Can we start small and expand?
 Yes. Many of our growing-business engagements start with a single project — a close optimization, an ERP selection, a SOC 2 readiness assessment — and expand into ongoing fractional partnership when the value is clear. We don't push toward expansion; we let it follow from the work.

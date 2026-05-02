@@ -91,9 +91,13 @@ export default function OfficeCIOPage() {
       {/* Section 3 — Five Sub-Areas */}
       <Section variant="light">
         <Eyebrow>WHAT WE DELIVER</Eyebrow>
-        <Heading variant="h2" className="mb-12">
+        <Heading variant="h2" className="mb-6">
           Five sub-areas. One Office.
         </Heading>
+        <p className="text-body text-muted mb-12 max-w-2xl">
+          Scope, team shape, and price are set per engagement after the discovery call. We don&apos;t
+          publish ranges — every situation is different and the conversation is the work.
+        </p>
 
         <div className="space-y-16">
           {/* Build the Stack */}
@@ -104,11 +108,6 @@ export default function OfficeCIOPage() {
               Modern architecture and core technology infrastructure — the stack the business runs
               on. ERP selection and implementation. Cloud foundations. Financial systems. Data
               architecture. The systems-of-record that hold the business together.
-            </p>
-            <p className="text-sm text-muted italic">
-              ERP selection projects $40K–$120K fixed-scope. Implementation oversight
-              $20K–$80K/month. Cloud foundation build $50K–$300K. Financial systems implementation
-              $50K–$200K.
             </p>
           </div>
 
@@ -121,10 +120,6 @@ export default function OfficeCIOPage() {
               business defensible when customers, regulators, auditors, insurers, and adversaries
               all want different things.
             </p>
-            <p className="text-sm text-muted italic">
-              Security baselines $20K–$60K fixed. SOC 2 readiness $40K–$100K. ISO 27001
-              $80K–$200K. Fractional CISO $5K–$15K/month.
-            </p>
           </div>
 
           {/* Run the Operation */}
@@ -135,10 +130,6 @@ export default function OfficeCIOPage() {
               IT operations and managed services. Day-to-day technology operations — help desk,
               identity management, endpoint management, application support, network operations. The
               unglamorous work that keeps the business running.
-            </p>
-            <p className="text-sm text-muted italic">
-              Managed services typically $80–$250 per user per month for full-stack management.
-              Operations leadership $8K–$25K/month. Improvement programs $30K–$120K project-based.
             </p>
           </div>
 
@@ -151,10 +142,6 @@ export default function OfficeCIOPage() {
               platforms, scales applications, and integrates systems. For businesses where technology
               is the product, or where custom software is core to differentiation.
             </p>
-            <p className="text-sm text-muted italic">
-              Fractional engineering leadership $8K–$30K/month. Project work $25K–$200K. Architecture
-              and diligence reviews $15K–$50K fixed.
-            </p>
           </div>
 
           {/* Adopt the AI */}
@@ -165,10 +152,6 @@ export default function OfficeCIOPage() {
               AI strategy, agent design, governance, deployment, and adoption. The work of figuring
               out where AI fits in the business, what it costs to deploy responsibly, what risks come
               with it, and how to actually move from pilot to production.
-            </p>
-            <p className="text-sm text-muted italic">
-              AI strategy engagements $40K–$150K fixed-scope. AI governance build $50K–$200K.
-              Embedded AI advisory $8K–$25K/month.
             </p>
           </div>
         </div>
@@ -256,11 +239,11 @@ export default function OfficeCIOPage() {
               body: "Defined scope, defined timeline, defined outcome. Common for ERP selections, security build-outs, AI deployments, and other bounded technology initiatives.",
             },
             {
-              title: 'Fractional Partnership',
+              title: 'Fractional Leadership',
               body: 'Senior practitioner embedded into your technology leadership cadence. Common configurations include fractional CIO, fractional CTO, fractional CISO, or combined fractional CIO+CISO.',
             },
             {
-              title: 'Managed Delivery',
+              title: 'Full Engagement',
               body: 'Operational ownership of a technology function or initiative. Outsourced IT operations. Managed AI governance program. Full transformation program ownership.',
             },
           ].map((shape) => (

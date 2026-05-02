@@ -74,16 +74,17 @@ export default function StrategyTransformationPage() {
               but because the people who designed it weren&apos;t accountable for landing it.
             </p>
             <p>
-              PluggedIn organizes Strategy &amp; Transformation as one practice because the work
+              PluggedIn organizes Strategy &amp; Transformation as one office because the work
               demands it. Setting direction is only valuable if you can execute the transition.
               Managing a transformation is only meaningful if the direction is right. The
               practitioners who set the strategy are the same ones who steer the execution.
             </p>
             <p>
-              This practice draws on the Office of the CFO and the Office of the CIO when the work
-              demands it. A growth strategy has financial architecture implications. A digital
-              transformation has technology delivery implications. Strategy &amp; Transformation is
-              the practice that holds the whole picture when the work crosses all three.
+              The Office of Strategy &amp; Transformation draws on the Office of the CFO and the
+              Office of the CIO when the work demands it. A growth strategy has financial
+              architecture implications. A digital transformation has technology delivery
+              implications. Strategy &amp; Transformation is the office that holds the whole picture
+              when the work crosses all three.
             </p>
           </div>
         </div>
@@ -92,9 +93,13 @@ export default function StrategyTransformationPage() {
       {/* Section 3 — Four Sub-Areas */}
       <Section variant="light">
         <Eyebrow>WHAT WE DELIVER</Eyebrow>
-        <Heading variant="h2" className="mb-12">
-          Four sub-areas. One practice.
+        <Heading variant="h2" className="mb-6">
+          Four sub-areas. One office.
         </Heading>
+        <p className="text-body text-muted mb-12 max-w-2xl">
+          Scope, team shape, and price are set per engagement after the discovery call. We don&apos;t
+          publish ranges — every situation is different and the conversation is the work.
+        </p>
 
         <div className="space-y-16">
           {/* Set the Direction */}
@@ -106,10 +111,6 @@ export default function StrategyTransformationPage() {
               positioning, competitive analysis, scenario planning, and the work of figuring out
               where the business goes next and why. Not just the slide deck — the thinking that
               survives contact with reality.
-            </p>
-            <p className="text-sm text-muted italic">
-              Strategy engagements $40K–$150K fixed-scope. Ongoing strategic partnership $8K–$25K/month.
-              Board preparation and investor narrative support priced per engagement.
             </p>
           </div>
 
@@ -123,10 +124,6 @@ export default function StrategyTransformationPage() {
               migration, a restructuring. The work of navigating through without losing what
               matters.
             </p>
-            <p className="text-sm text-muted italic">
-              Transformation program leadership typically $15K–$50K/month depending on scope and
-              team depth. Post-merger integration $150K–$400K depending on complexity.
-            </p>
           </div>
 
           {/* Manage the Risk */}
@@ -136,12 +133,8 @@ export default function StrategyTransformationPage() {
             <p className="text-body text-muted mb-4 max-w-2xl">
               Enterprise risk management and governance. Risk frameworks, audit readiness,
               regulatory compliance, and the discipline of knowing what the business is exposed to
-              before exposure becomes an event. Not just a risk register — an operating practice
+              before exposure becomes an event. Not just a risk register — an operating discipline
               that keeps the business ahead of its risks.
-            </p>
-            <p className="text-sm text-muted italic">
-              Risk framework build-outs $30K–$100K fixed. Ongoing risk advisory $5K–$15K/month.
-              Regulatory readiness and audit support priced per engagement.
             </p>
           </div>
 
@@ -157,10 +150,6 @@ export default function StrategyTransformationPage() {
               operates — not just how it&apos;s drawn on an org chart. This is where strategy
               becomes reality.
             </p>
-            <p className="text-sm text-muted italic">
-              Operating model assessments $40K–$120K. Design and implementation programs $150K–$400K.
-              Ongoing advisory during implementation $10K–$30K/month.
-            </p>
           </div>
         </div>
       </Section>
@@ -168,7 +157,7 @@ export default function StrategyTransformationPage() {
       {/* Section 4 — Connective Tissue */}
       <Section variant="light">
         <div className="max-w-prose mx-auto">
-          <Eyebrow>HOW THIS PRACTICE CONNECTS</Eyebrow>
+          <Eyebrow>HOW THIS OFFICE CONNECTS</Eyebrow>
           <Heading variant="h2" className="mb-8">
             Strategy &amp; Transformation is where the offices connect.
           </Heading>
@@ -219,11 +208,11 @@ export default function StrategyTransformationPage() {
               body: 'Defined scope, defined timeline, defined outcome. Common for strategy sprints, risk framework builds, and bounded transformation programs with a clear deliverable.',
             },
             {
-              title: 'Fractional Partnership',
+              title: 'Fractional Leadership',
               body: 'Senior practitioner embedded into your leadership cadence on an ongoing basis. Common for strategic advisory, ongoing risk oversight, and long-arc transformation guidance.',
             },
             {
-              title: 'Managed Delivery',
+              title: 'Full Engagement',
               body: 'Operational ownership of a transformation program or initiative — full program management, team coordination, vendor management, and delivery accountability with a service-level commitment.',
             },
           ].map((shape) => (

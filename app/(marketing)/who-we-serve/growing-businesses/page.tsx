@@ -40,8 +40,8 @@ const triggers = [
     body: 'A growth equity investor came in. A PE sponsor took a stake. A strategic partner took a seat on the board. The reporting cadence changed. The KPI conversations got harder. The expectation of professional finance and operations is now real, and your team isn\'t quite there yet.',
   },
   {
-    title: 'You can\'t afford a full C-suite, but you\'ve outgrown not having one.',
-    body: 'A full-time CFO is $300K+ all-in. A full-time CIO is similar. A full-time CISO if you need one is more. You don\'t need any of them at full time — but you do need senior expertise in the room, on the cadence the business requires.',
+    title: 'You can\'t justify a full C-suite, but you\'ve outgrown not having one.',
+    body: 'A full-time CFO is a major commitment of capital and headcount. So is a full-time CIO. A full-time CISO if you need one is more. You don\'t need any of them at full time — but you do need senior expertise in the room, on the cadence the business requires.',
   },
   {
     title: 'Compliance, security, or AI is becoming a real conversation.',
@@ -59,8 +59,8 @@ const differentiators = [
     body: 'The senior practitioner involved in scoping remains accountable through delivery, with the delivery team named before kickoff. Direct access to senior judgment is structural, not optional.',
   },
   {
-    title: 'Productized engagements with clear pricing',
-    body: 'For the work that can be productized — close optimization, ERP selection, SOC 2 readiness, cap table cleanup — we publish scope and price ranges. You know what you\'re getting before the engagement begins. Custom work stays custom; the rest moves at the speed of decision.',
+    title: 'Defined scopes, transparent contracts',
+    body: 'For the work that can be productized — close optimization, ERP selection, SOC 2 readiness, cap table cleanup — we set scope and price together at the start of the engagement, in writing. You know what you\'re getting before the work begins. Custom work stays custom; the rest moves at the speed of decision.',
   },
   {
     title: 'AI-amplified, human-led',
@@ -102,9 +102,9 @@ const faqs: FAQItem[] = [
       'Fractional is ongoing — a senior practitioner embedded part-time as a permanent fixture of your leadership team. Interim is full-time but temporary — covering a specific role through a transition, search, or transformation. We do both. Some engagements start interim and shift to fractional as the business stabilizes.',
   },
   {
-    question: 'What does fractional CFO actually cost?',
+    question: 'What does a fractional CFO engagement actually cost?',
     answer:
-      'For $5M–$100M businesses, monthly CFO retainers are usually driven by revenue band, close/reporting maturity, board or lender requirements, transaction support, team oversight, and weekly cadence. Typical range is $5,000–$25,000 per month; scoped ranges are provided after discovery. We price for the actual work, not for an arbitrary time block.',
+      'Pricing is set per engagement after the discovery call. Monthly retainers are driven by revenue band, close/reporting maturity, board or lender requirements, transaction support, team oversight, and weekly cadence — not by an arbitrary time block. We don\'t publish ranges; we price for the actual work, in writing, before the engagement begins.',
   },
   {
     question: 'Can we start small and expand?',

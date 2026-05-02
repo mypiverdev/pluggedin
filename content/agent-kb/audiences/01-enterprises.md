@@ -105,7 +105,7 @@ Three shapes for enterprise work.
 **Three engagement model cards:**
 
 ### Strategic Project Engagements
-*Defined scope. Defined timeline. Senior team. $250K–$2M typical range.*
+*Defined scope. Defined timeline. Senior team. Pricing set per engagement after the discovery call.*
 
 Specific work bounded in scope and time. Common engagements include:
 
@@ -124,14 +124,14 @@ Specific work bounded in scope and time. Common engagements include:
 
 ---
 
-### Embedded Senior Partnerships
-*Multi-quarter to multi-year fractional engagement. Scaled to the role. $25K–$80K monthly typical range.*
+### Fractional Leadership
+*Multi-quarter to multi-year fractional engagement, scaled to the role. Pricing set per engagement after the discovery call.*
 
 A senior practitioner embedded into your leadership cadence in a defined capacity. Common configurations include:
 
 - Embedded Office of the CFO partner working alongside your CFO
 - Embedded Office of the CIO partner — strategic technology guidance, vendor oversight
-- Embedded Strategy partner — planning cycles, board prep, M&A pipeline
+- Embedded Office of Strategy partner — planning cycles, board prep, M&A pipeline
 - Combined finance + technology partnership for cross-functional initiatives
 - Interim leadership during a transition or search
 
@@ -141,8 +141,8 @@ A senior practitioner embedded into your leadership cadence in a defined capacit
 
 ---
 
-### Managed Initiative Delivery
-*Operational ownership. SLA-backed. Defined handback plan. Custom-priced by scope.*
+### Full Engagement
+*Operational ownership. SLA-backed. Defined handback plan. Pricing set per engagement after the discovery call.*
 
 Full operational ownership of a function or initiative for a defined period. Common scenarios:
 
@@ -222,7 +222,7 @@ No. Our practitioners are senior, and our network spans multiple geographies, bu
 We deliver under our AI-Amplified default model with strict data governance — but for engagements in regulated industries (banking, insurance, healthcare-adjacent, public sector), many clients elect AI-Free Delivery for all or part of the engagement. Either choice is honored contractually. See [AI Principles](/ai-principles) for the full mode comparison.
 
 ### How do you price enterprise engagements?
-Most enterprise engagements are scoped on outcome and price-fixed. For multi-quarter partnerships, monthly retainers with defined scope. For managed delivery, contracts with service-level commitments. We don't bill on hours. The pricing logic is transparent in every proposal.
+Pricing is set per engagement after the discovery call. We don't publish ranges, and we don't bill on hours. Most enterprise work is scoped on outcome and price-fixed; multi-quarter partnerships use monthly retainers with defined scope; full engagements use service-level commitments. The pricing logic is transparent in every proposal.
 
 ### Do you have specific industry expertise?
 Our practitioners and network span multiple industries. We don't lead with industry positioning publicly because most of our work is industry-agnostic at the senior level — but for engagements where industry depth is essential, we mobilize practitioners from our network with that specific fluency. Discussed in scoping.
@@ -231,7 +231,7 @@ Our practitioners and network span multiple industries. We don't lead with indus
 Yes. Most of our enterprise engagements run alongside existing Big Four relationships. We don't compete with audit, tax, or independence-restricted advisory work. We deliver the work the Big Four can't take on for independence reasons, or the work that needs more operational depth than their advisory practices typically provide.
 
 ### What if the engagement is too sensitive to scope without preliminary work?
-For highly sensitive engagements, we can begin with a scoped diagnostic — typically 2–4 weeks, fixed-price — that produces a privileged read-out and a recommended scope of work. The diagnostic phase carries the same NDA protections as a full engagement.
+For highly sensitive engagements, we can begin with a scoped diagnostic — typically 2–4 weeks, fixed-scope — that produces a privileged read-out and a recommended scope of work. The diagnostic phase carries the same NDA protections as a full engagement.
 
 ---
 

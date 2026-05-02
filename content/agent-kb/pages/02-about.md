@@ -167,7 +167,7 @@ The people you meet in the first conversation are the people who deliver. No bai
 AI accelerates the work. Humans decide. Your data stays in enterprise environments configured for zero retention. We're explicit about where AI is used and where it isn't.
 
 ### Outcome over hours.
-We price productized engagements on outcome and scope, not on timesheets. You know what you're getting before the engagement begins.
+We scope and price every engagement after the discovery call — outcome and scope, not timesheets. You know what you're getting in writing before the work begins.
 
 **Footer link:**
 Read our [AI Principles](/ai-principles) →

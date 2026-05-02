@@ -31,7 +31,7 @@ You built it with AI. Now scale it without breaking it.
 PluggedIn partners with founders who built fast using Cursor, Bolt, Lovable, Claude Code, or Replit Agent. We don't replace your AI tooling. We add the senior judgment that lets what you've built stand up to enterprise reviews, security audits, capital conversations, and the operational reality of growth.
 
 **Primary CTA:** Start a Conversation → `/contact`
-**Secondary CTA:** See our productized engagements →  `#engagements`
+**Secondary CTA:** See engagement models →  `#engagements`
 
 **Background:** Deep navy with `<HeroPattern />` at 15% opacity.
 
@@ -91,12 +91,11 @@ Your product vision is yours. We're advisors, not founders. We bring senior judg
 Four ways to work with us.
 
 **Body intro:**
-We've productized our engagements around the four walls. Pricing, scope, and timeline are public — you know what you're getting before the call.
+Each engagement maps to one of the four walls. Scope, timeline, and price are set per engagement after the discovery call — every situation is different and the conversation is the work.
 
 **Four large engagement cards:**
 
 ### Foundation Audit
-**Price:** $7,500 fixed
 **Timeline:** 2 weeks
 **For:** Founders at 100–1,000 users who need a baseline assessment before scaling.
 
@@ -115,7 +114,6 @@ We've productized our engagements around the four walls. Pricing, scope, and tim
 ---
 
 ### Scale Sprint
-**Price:** $25,000 fixed
 **Timeline:** 6 weeks
 **For:** Founders past initial validation, hitting one of the walls, with capacity to execute.
 
@@ -135,9 +133,8 @@ We've productized our engagements around the four walls. Pricing, scope, and tim
 ---
 
 ### Investor-Ready 60
-**Price:** $40,000 fixed
 **Timeline:** 60 days
-**For:** Founders raising in 90 days who need to be diligence-ready.
+**For:** Founders raising in the next quarter who need to be diligence-ready.
 
 **What you get:**
 - Foundation Audit (included)
@@ -155,8 +152,7 @@ We've productized our engagements around the four walls. Pricing, scope, and tim
 
 ---
 
-### Plugged-In Partner
-**Price:** $5,000–$15,000/month, custom-scoped
+### Fractional Leadership
 **Timeline:** Quarterly minimum, scales with the business
 **For:** Founders who want senior judgment as an ongoing fixture, not a one-time project.
 
@@ -165,11 +161,11 @@ We've productized our engagements around the four walls. Pricing, scope, and tim
 - Weekly or biweekly working sessions
 - Real-time advisory on capital decisions, hiring, vendor selection, and product trade-offs
 - Direct line to our network for specialist questions (security, regulatory, industry-specific)
-- Pricing scales with engagement scope — typically $5K/mo at the start, growing as the business does
+- Cadence and scope sized to your stage
 
 **Best for:** Founders past the immediate fire-fighting stage who want senior expertise to compound over time. Often follows a Scale Sprint or Investor-Ready 60.
 
-[Discuss a Partnership →](/contact)
+[Talk to us about Fractional Leadership →](/contact)
 
 ---
 
@@ -185,8 +181,8 @@ What sets us apart for AI-built businesses.
 ### We use the same tools you do
 Our practitioners use Cursor, Claude Code, and the AI dev stack daily. We're not auditing your tooling from the outside — we're working in it. That's why we can pair effectively with your existing workflow instead of replacing it.
 
-### Senior practitioners, productized pricing
-Most senior advisory firms don't engage at your stage because the engagement size doesn't fit their economics. Most firms that do engage at your stage staff with junior consultants under senior brand names. Our productized engagements let senior practitioners deliver at price points that work for AI-built businesses.
+### Senior practitioners, sized to your stage
+Most senior advisory firms don't engage at your stage because the engagement size doesn't fit their economics. Most firms that do engage at your stage staff with junior consultants under senior brand names. Our model lets senior practitioners deliver at engagement shapes that work for AI-built businesses — scoped after the discovery call, not pulled from a price list.
 
 ### Capital network, not just delivery
 We work across the capital ecosystem — early-stage VCs, seed funds, angel networks, growth equity, and impact capital partners. When you're ready for the next round, we know who's actively investing in AI-native businesses and what they're looking for. The advisory engagement often becomes a capital bridge.
@@ -212,7 +208,7 @@ What founders ask us most.
 No. Engagements are confidential. The work product is yours. The deliverables go to your data room as your work. Most investors respond positively when they learn a founder hired senior advisors at the right moment — but how you communicate the engagement is your choice.
 
 ### What if I just need one specific thing — not a whole sprint?
-The Foundation Audit is the smallest scoped engagement. For something narrower, the Plugged-In Partner model can be sized down — sometimes founders engage us at $5K for a single month to get through a specific situation. We'll tell you on the discovery call which model fits.
+The Foundation Audit is the smallest scoped engagement. For something narrower, our Fractional Leadership model can be sized down to a single situation or month. We'll tell you on the discovery call which model fits.
 
 ### My code was generated by Claude Code / Cursor / etc. Can you actually work on it?
 Yes. Our practitioners use the same AI tooling. We can read AI-generated codebases fluently, identify the architectural patterns AI tools tend to produce, and pair effectively with your existing AI workflow. We don't insist on rewriting AI-generated code — most of the time we don't need to.
@@ -221,13 +217,13 @@ Yes. Our practitioners use the same AI tooling. We can read AI-generated codebas
 No. We work with both technical and non-technical founders. For non-technical founders, our role often includes serving as the senior technical voice in conversations with investors, enterprise customers, and your engineering team or contractors.
 
 ### Can you help me hire a CTO or CIO when I'm ready?
-Yes, indirectly. We don't run executive searches, but we work alongside the search firms that do. Many of our Plugged-In Partner engagements end with a graceful handoff to a permanent CTO or CIO hire — at which point we either step out or move to a smaller advisory cadence.
+Yes, indirectly. We don't run executive searches, but we work alongside the search firms that do. Many of our Fractional Leadership engagements end with a graceful handoff to a permanent CTO or CIO hire — at which point we either step out or move to a smaller advisory cadence.
 
 ### What about IP ownership of AI-generated code?
 This is a real and active question. We have a clear position on it (the short version: ownership is generally clean if you have proper terms with your AI tooling vendors and proper assignment language with your contractors), and our Investor-Ready 60 engagement includes a review of this specifically. We don't provide legal counsel — we coordinate with your attorney on the documentation.
 
 ### Can I switch engagements mid-stream?
-Yes. Founders sometimes start with a Foundation Audit, decide the situation calls for a Scale Sprint, and we credit the audit cost into the sprint. Founders sometimes finish an Investor-Ready 60 and continue as a Plugged-In Partner. The engagements are designed to compound.
+Yes. Founders sometimes start with a Foundation Audit, decide the situation calls for a Scale Sprint, and we credit the audit cost into the sprint. Founders sometimes finish an Investor-Ready 60 and continue as Fractional Leadership clients. The engagements are designed to compound.
 
 ### What's your AI delivery posture?
 We use AI in our own delivery — and we're explicit about how. AI accelerates document review, analysis drafting, and code review; senior practitioners hold every meaningful judgment. Your data stays in enterprise environments configured for zero retention. If you'd rather we work AI-free on your engagement, that option exists too. See [AI Principles](/ai-principles).

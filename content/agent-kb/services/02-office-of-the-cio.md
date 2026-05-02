@@ -78,7 +78,7 @@ Five sub-areas. One Office.
 **When to engage us in this sub-area:**
 The current stack is duct tape. The ERP decision has been deferred for years. Multiple disconnected systems are creating data integrity problems. A merger has created a stack that needs rationalization. The business has outgrown the original technology choices.
 
-**Pricing pattern:** ERP selection projects $40K–$120K fixed-scope. Implementation oversight $20K–$80K/month for the duration. Cloud foundation build $50K–$300K depending on scale. Financial systems implementation $50K–$200K.
+**Pricing pattern:** Pricing is set per engagement after the discovery call. We don't publish ranges.
 
 ---
 
@@ -101,7 +101,7 @@ The current stack is duct tape. The ERP decision has been deferred for years. Mu
 **When to engage us in this sub-area:**
 A customer or partner is asking for SOC 2. Your insurance renewal is requiring more security controls. A breach happened and you need help responding. A regulator is asking questions you can't answer. The board is asking about security posture and you need a credible answer.
 
-**Pricing pattern:** Security baselines $20K–$60K fixed. SOC 2 readiness $40K–$100K depending on scope. ISO 27001 $80K–$200K. Fractional CISO $5K–$15K/month.
+**Pricing pattern:** Pricing is set per engagement after the discovery call. We don't publish ranges.
 
 ---
 
@@ -121,7 +121,7 @@ A customer or partner is asking for SOC 2. Your insurance renewal is requiring m
 **When to engage us in this sub-area:**
 The IT function is reactive instead of proactive. Help desk tickets are stacking up. Identity and access management is informal. The internal IT lead is overloaded. A managed services provider isn't performing to expectation.
 
-**Pricing pattern:** Managed services pricing scales with user count, typically $80–$250 per user per month for full-stack management. Operations leadership $8K–$25K/month. Improvement programs $30K–$120K project-based.
+**Pricing pattern:** Pricing is set per engagement after the discovery call. We don't publish ranges.
 
 ---
 
@@ -142,7 +142,7 @@ The IT function is reactive instead of proactive. Help desk tickets are stacking
 **When to engage us in this sub-area:**
 The engineering team is shipping but the practice is informal. AI integration is becoming a real product question. Performance is degrading at scale. A CTO transition is coming. A technical diligence is on the horizon. The product roadmap requires senior engineering judgment the team doesn't yet have internally.
 
-**Pricing pattern:** Fractional engineering leadership $8K–$30K/month. Project work $25K–$200K depending on scope. Architecture and diligence reviews $15K–$50K fixed.
+**Pricing pattern:** Pricing is set per engagement after the discovery call. We don't publish ranges.
 
 ---
 
@@ -164,7 +164,7 @@ The engineering team is shipping but the practice is informal. AI integration is
 **When to engage us in this sub-area:**
 The board is asking for AI strategy. Multiple uncoordinated AI pilots are happening across the business. Your CIO needs governance, your CFO needs ROI, your legal team needs control. You've deployed AI tools and adoption is uneven. You're trying to figure out which AI vendors are real and which are not.
 
-**Pricing pattern:** AI strategy engagements $40K–$150K fixed-scope. AI governance build $50K–$200K. Specific AI deployment projects vary widely with scope. Embedded AI advisory $8K–$25K/month.
+**Pricing pattern:** Pricing is set per engagement after the discovery call. We don't publish ranges.
 
 ---
 
@@ -212,10 +212,10 @@ Three engagement shapes for technology work.
 ### Project Engagement
 Defined scope, defined timeline, defined outcome. Common for ERP selections, security build-outs, AI deployments, and other bounded technology initiatives.
 
-### Fractional Partnership
+### Fractional Leadership
 Senior practitioner embedded into your technology leadership cadence on an ongoing basis. Common configurations include fractional CIO, fractional CTO, fractional CISO, or combined fractional CIO+CISO.
 
-### Managed Delivery
+### Full Engagement
 Operational ownership of a technology function or initiative. Outsourced IT operations. Managed AI governance program. Full transformation program ownership.
 
 ---

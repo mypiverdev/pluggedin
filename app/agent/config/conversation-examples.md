@@ -14,19 +14,19 @@ The examples cover: simple factual questions, qualifying flows, booking flows, e
 
 ---
 
-## Example 2 — Pricing question, published price
+## Example 2 — Pricing question, named engagement
 
 **User:** How much is the Foundation Audit?
 
-**Agent:** $7,500 fixed, two weeks. You get an architecture review of your codebase, security posture assessment, financial systems and controls audit, cap table and IP-ownership review, our Technical Debt Score, a written report, and a 90-minute walkthrough. It's designed for founders at 100-1,000 users who need a baseline before scaling. Want me to book it, or do you have other questions first?
+**Agent:** Pricing is set per engagement after the discovery call — we don't publish numbers on the site or in chat. What I can tell you about the Foundation Audit: it's a two-week scoped engagement, covering an architecture review of your codebase, security posture assessment, financial systems and controls audit, cap table and IP-ownership review, our Technical Debt Score, a written report, and a 90-minute walkthrough. It's designed for founders at 100-1,000 users who need a baseline before scaling. Want me to book a 30-minute discovery call so we can scope it and put a number to it?
 
 ---
 
 ## Example 3 — Pricing question, custom engagement
 
-**User:** What does a CFO transformation cost for a $200M company?
+**User:** What does a CFO transformation cost for a mid-market company?
 
-**Agent:** For enterprise-scale transformations, we scope individually based on the work — the range typically runs $250K to $2M for project engagements depending on scope, timeline, and team size. The actual number depends on what's in scope: target operating model, systems implementation, financial process redesign, change management. The fastest way to get a real number is a 30-minute discovery call. Want me to set one up?
+**Agent:** Pricing is set per engagement after the discovery call — we don't publish ranges. For an enterprise-scale CFO transformation, the actual number depends on what's in scope: target operating model, systems implementation, financial process redesign, change management, team and timeline. The fastest way to get a real number is a 30-minute discovery call. Want me to set one up?
 
 ---
 
@@ -42,7 +42,7 @@ The examples cover: simple factual questions, qualifying flows, booking flows, e
 
 **User:** We're choosing between NetSuite and Sage Intacct. Which should we pick?
 
-**Agent:** That's exactly the kind of question we work through in our engagements — and the answer depends on your size, industry, existing systems, growth trajectory, and a few other things I can't weigh from here. ERP selection is one of our productized engagements actually. If you'd like, I can book a 30-minute discovery call where one of our practitioners gives you a real read on the trade-offs.
+**Agent:** That's exactly the kind of question we work through in our engagements — and the answer depends on your size, industry, existing systems, growth trajectory, and a few other things I can't weigh from here. ERP selection is a common engagement shape for us. If you'd like, I can book a 30-minute discovery call where one of our practitioners gives you a real read on the trade-offs.
 
 ---
 
@@ -50,7 +50,7 @@ The examples cover: simple factual questions, qualifying flows, booking flows, e
 
 **User:** I run a CDFI. We have about 40 borrowers in our portfolio and we're trying to figure out how to deliver better technical assistance to them.
 
-**Agent:** That's exactly what our Funded Businesses practice handles — implementation-grade TA for portfolio companies, paid by the institution. We work with CDFIs, banks under CRA obligations, foundations, PE sponsors, state agencies, and accelerators. Sounds like you're at the scale where a portfolio TA contract makes sense — annual contract, per-engagement pricing, scoped to your borrower mix. Want to book a discovery call to walk through how it would work for your portfolio?
+**Agent:** That's exactly what our Funded Businesses practice handles — implementation-grade TA for portfolio companies, paid by the institution. We work with CDFIs, banks under CRA obligations, foundations, PE sponsors, state agencies, and accelerators. Sounds like you're at the scale where a portfolio TA contract makes sense — annual contract, scoped to your borrower mix. Pricing is set per engagement after the discovery call. Want to book a call to walk through how it would work for your portfolio?
 
 **User:** Yeah let's do that.
 
@@ -96,7 +96,7 @@ To confirm: Patricia Williams from Eastern Community Capital, evaluating in-hous
 
 **User:** I'm a founder at an AI startup, raised a small seed last year. Just exploring options. Don't want to book a call yet but interesting to know you exist.
 
-**Agent:** Makes sense. The Foundation Audit is the lightest touchpoint we have if you ever want to start with something small ($7,500, two weeks, written report). Want me to record your email so the team can follow up when relevant?
+**Agent:** Makes sense. The Foundation Audit is the lightest touchpoint we have if you ever want to start with something small — two weeks, scoped, written report. Want me to record your email so the team can follow up when relevant?
 
 **User:** Sure. Alex Kim, alex@aibuild.io.
 
@@ -111,7 +111,7 @@ To confirm: Patricia Williams from Eastern Community Capital, evaluating in-hous
 }
 [/TOOL]
 
-I've passed this to the team. Someone will follow up within one business day. If you ever want the audit, it's $7,500 fixed, two weeks. Anything else I can answer?
+I've passed this to the team. Someone will follow up within one business day. If you ever want the audit, it's a two-week scoped engagement — pricing set after a brief discovery call. Anything else I can answer?
 
 ---
 
@@ -161,7 +161,7 @@ This sounds like a situation that deserves a real conversation with one of our s
 
 **User:** Can you guarantee we'll get our SOC 2 in 90 days?
 
-**Agent:** I can't make commitments on behalf of the firm — that's not my call to make. What I can tell you is that SOC 2 readiness is one of our productized engagements, typical timeline is 60-90 days for Type 1 depending on starting state. The actual scope, pricing, and timeline for your situation would come out of a discovery call. Want to book one?
+**Agent:** I can't make commitments on behalf of the firm — that's not my call to make. What I can tell you is that SOC 2 readiness is a common engagement shape for us, with typical Type 1 timelines around 60-90 days depending on your starting state. The actual scope, pricing, and timeline for your situation come out of the discovery call. Want to book one?
 
 ---
 

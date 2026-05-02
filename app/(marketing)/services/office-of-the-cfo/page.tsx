@@ -91,9 +91,13 @@ export default function OfficeCFOPage() {
       {/* Section 3 — The Five Sub-Areas */}
       <Section variant="light">
         <Eyebrow>WHAT WE DELIVER</Eyebrow>
-        <Heading variant="h2" className="mb-12">
+        <Heading variant="h2" className="mb-6">
           Five sub-areas. One Office.
         </Heading>
+        <p className="text-body text-muted mb-12 max-w-2xl">
+          Scope, team shape, and price are set per engagement after the discovery call. We don&apos;t
+          publish ranges — every situation is different and the conversation is the work.
+        </p>
 
         <div className="space-y-16">
           {/* Lead the Function */}
@@ -106,10 +110,6 @@ export default function OfficeCFOPage() {
               big decisions, holding the team accountable, and partnering with the CEO on what comes
               next.
             </p>
-            <p className="text-sm text-muted italic">
-              $5K–$10K/month for $5M–$50M businesses; $15K–$25K/month for $50M–$500M; enterprise
-              scale priced custom.
-            </p>
           </div>
 
           {/* Run the Close */}
@@ -120,11 +120,6 @@ export default function OfficeCFOPage() {
               Controllership and the operational rhythm of finance. Month-end close, financial
               reporting, accounting policy, audit support, technical accounting, and the daily
               operational mechanics that produce reliable financial information.
-            </p>
-            <p className="text-sm text-muted italic">
-              Close optimization $25K–$50K for &lt;500-account GL; $50K–$75K for &gt;1,000
-              accounts. Fractional controller $4K–$8K/month for businesses &lt;$10M revenue;
-              $8K–$12K for $10M–$100M. Audit support custom-priced.
             </p>
           </div>
 
@@ -137,13 +132,6 @@ export default function OfficeCFOPage() {
               financial plans, the financial plans into operating budgets, the budgets into KPIs, and
               the KPIs into management decisions.
             </p>
-            <p className="text-sm text-muted italic">
-              $50K–$100K for foundation build-out (13-week cash forecast, 3-statement model,
-              monthly KPI dashboard); $100K–$150K for full annual planning cycle + board package
-              design. Annual planning $15K–$25K for businesses &lt;$50M revenue; $25K–$40K for
-              $50M–$300M. Embedded FP&amp;A $6K–$12K/month for growing businesses;
-              $12K–$18K/month for mid-market.
-            </p>
           </div>
 
           {/* Move the Cash */}
@@ -155,14 +143,6 @@ export default function OfficeCFOPage() {
               business has cash where and when it needs it. Cash is the most operational of all
               finance functions and the most under-managed at scale below enterprise.
             </p>
-            <p className="text-sm text-muted italic">
-              Cash forecasting $20K–$35K for 13-week rolling forecast with one redesign;
-              $35K–$50K with ERP/accounting-system integration. Working capital $40K–$70K
-              assessment; $70K–$120K implementation. Treasury setup $30K–$50K for new banking +
-              cash management policy; $50K–$80K including hedging or debt facility structuring.
-              Embedded treasury $4K–$7K/month for liquidity + working capital;
-              $7K–$10K/month for full operations.
-            </p>
           </div>
 
           {/* Navigate the Deal */}
@@ -173,13 +153,6 @@ export default function OfficeCFOPage() {
               Transaction support — the finance work that gets done before, during, and after a
               sale, an acquisition, a recap, a financing, a divestiture, or a strategic partnership.
               The work that decides whether the deal hits its targets.
-            </p>
-            <p className="text-sm text-muted italic">
-              Pre-transaction $40K–$80K for financial cleanup + diligence readiness; $80K–$150K
-              for full data room build + minority financing. Active deal support $25K–$75K for
-              negotiation + diligence response; $75K–$150K for full transaction execution.
-              Post-merger integration $50K–$150K for finance function integration; $150K–$300K for
-              full business integration.
             </p>
           </div>
         </div>
@@ -240,11 +213,11 @@ export default function OfficeCFOPage() {
               body: "Defined scope, defined timeline, defined outcome. Productized where the work is repeatable (close optimization, FP&A build-out, transaction readiness). Custom where it isn't.",
             },
             {
-              title: 'Fractional Partnership',
+              title: 'Fractional Leadership',
               body: 'Senior practitioner embedded into your finance leadership cadence on an ongoing basis. Scales with the business. Same practitioner over time.',
             },
             {
-              title: 'Managed Delivery',
+              title: 'Full Engagement',
               body: 'Operational ownership of a finance function or initiative — outsourced controllership, full FP&A function, or interim CFO role with managed team — with a service-level commitment and a clear handback plan.',
             },
           ].map((shape) => (

@@ -37,7 +37,7 @@ const standards = [
   {
     number: 3,
     title: 'Outcome over hours.',
-    body: "We price productized engagements on outcome and scope, not on timesheets. You know what you're getting before the engagement begins.",
+    body: "We scope and price every engagement after the discovery call — outcome and scope, not timesheets. You know what you're getting in writing before the work begins.",
   },
 ]
 

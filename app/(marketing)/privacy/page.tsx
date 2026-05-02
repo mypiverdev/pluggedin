@@ -362,11 +362,15 @@ export default function PrivacyPage() {
                 .
               </p>
               <p className="mt-2">
-                Mailing address available on request during contracting or via{' '}
-                <a href="mailto:hello@plugedin.ai" className="text-teal hover:underline">
-                  hello@plugedin.ai
-                </a>
-                .
+                Mailing address:
+                <br />
+                PluggedIn Advisory
+                <br />
+                30 N Gould St, Suite #58023
+                <br />
+                Sheridan, WY 82801
+                <br />
+                United States
               </p>
             </section>
           </div>

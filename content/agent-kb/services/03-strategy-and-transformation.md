@@ -80,7 +80,7 @@ Four sub-areas. One Office.
 **When to engage us in this sub-area:**
 The strategy hasn't been refreshed in too long. A new investor has changed the expectations. A market shift requires a strategic response. A new competitor has disrupted the assumptions. The board is asking for strategic clarity that the leadership team hasn't yet articulated.
 
-**Pricing pattern:** Strategic planning support typically $40K–$150K project-based. Market entry analyses $30K–$120K. Capital strategy work $25K–$80K. Embedded strategic advisory $5K–$20K/month.
+**Pricing pattern:** Pricing is set per engagement after the discovery call. We don't publish ranges.
 
 ---
 
@@ -99,7 +99,7 @@ The strategy hasn't been refreshed in too long. A new investor has changed the e
 **When to engage us in this sub-area:**
 A deal is being considered and the leadership team needs strategic guidance before committing. A deal has closed and the integration is more complicated than the deal team modeled. A divestiture is required and the operational separation is ahead of the strategic clarity. A strategic partnership is being discussed and the structure needs careful design.
 
-**Pricing pattern:** M&A advisory typically $50K–$300K depending on transaction scale. Post-merger integration $100K–$1M+ depending on complexity. Strategic alternatives analyses $40K–$120K. Carve-out support $80K–$400K.
+**Pricing pattern:** Pricing is set per engagement after the discovery call. We don't publish ranges.
 
 ---
 
@@ -121,7 +121,7 @@ A deal is being considered and the leadership team needs strategic guidance befo
 **When to engage us in this sub-area:**
 The business is preparing for IPO and the controls aren't there yet. A regulator has issued findings that need remediation. The board needs a credible risk reporting framework. AI deployment is creating governance questions no one has answered. A new compliance regime is taking effect and the business isn't ready.
 
-**Pricing pattern:** SOX readiness $80K–$400K depending on scope. Internal audit co-sourcing $10K–$30K/month. Compliance programs $50K–$300K. AI governance build $50K–$200K. Pre-IPO controls build $200K–$1M+ depending on scale.
+**Pricing pattern:** Pricing is set per engagement after the discovery call. We don't publish ranges.
 
 ---
 
@@ -142,7 +142,7 @@ The business is preparing for IPO and the controls aren't there yet. A regulator
 **When to engage us in this sub-area:**
 The current operating model is straining under growth. A merger has created an operating model that doesn't work. A strategic shift requires a new operating posture. Cost pressure is requiring more than expense management. The business needs to be reorganized, but the leadership team doesn't have the bandwidth to design and execute the change.
 
-**Pricing pattern:** Operating model redesigns typically $150K–$1M+ depending on scope. Digital transformation programs vary widely. Process redesigns $100K–$500K. Organizational design $40K–$200K. Cost transformation 5–15% of identified savings, capped.
+**Pricing pattern:** Pricing is set per engagement after the discovery call. We don't publish ranges.
 
 ---
 
@@ -175,10 +175,10 @@ Three engagement shapes for strategic work.
 ### Project Engagement
 Defined scope, defined timeline, defined outcome. Common for strategic plans, transaction support, transformation programs, and bounded operating model work.
 
-### Fractional Partnership
+### Fractional Leadership
 Senior strategic practitioner embedded alongside the leadership team on an ongoing basis. Common configurations include fractional Chief Strategy Officer, fractional Chief Risk Officer, or embedded strategic partner working alongside the CEO or COO.
 
-### Managed Delivery
+### Full Engagement
 Operational ownership of a transformation program or strategic initiative. Full lifecycle program management, with senior practitioner ownership of strategy, execution, and outcome reporting.
 
 ---
