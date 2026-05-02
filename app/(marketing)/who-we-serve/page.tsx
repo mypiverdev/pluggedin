@@ -52,12 +52,11 @@ export default function WhoWeServePage() {
           </Heading>
           <div className="space-y-5 text-body text-muted">
             <p>
-              Most firms claim to serve &ldquo;businesses of all sizes.&rdquo; That phrasing is
-              usually a sign that the firm hasn&apos;t thought hard about who it actually serves.
-              The leadership team of a $300M industrial company, the founder of an AI-built SaaS
-              product, the executive director of a CDFI delivering capital to small businesses, and
-              the CFO of a public-company subsidiary running a transformation are not interchangeable
-              buyers. They sit in different chairs, face different questions, buy in different ways.
+              Different buyers need different engagement shapes. The leadership team of a $300M
+              industrial company, the founder of an AI-built SaaS product, the executive director of
+              a CDFI delivering capital to small businesses, and the CFO of a public-company
+              subsidiary running a transformation are not interchangeable buyers. They sit in
+              different chairs, face different questions, buy in different ways.
             </p>
             <p>
               We chose to be explicit about who we work for. Four audiences, named directly. Each
@@ -100,7 +99,7 @@ export default function WhoWeServePage() {
           {[
             {
               title: 'Senior practitioners do the work',
-              body: 'Across every audience, the people you meet are the people who deliver. No bait and switch. No layered teams. The senior judgment you need most is the senior judgment you actually get.',
+              body: 'Across every audience, the delivery lead is named before kickoff and remains accountable for the work. The senior judgment you need most is the senior judgment you actually get.',
             },
             {
               title: 'Three offices, integrated',
@@ -108,7 +107,7 @@ export default function WhoWeServePage() {
             },
             {
               title: 'AI in our toolkit, judgment in our chair',
-              body: 'Every engagement uses our AI-amplified delivery model by default — or our AI-free delivery on request. The choice is yours. The same data protection, the same senior practitioners, applies in either mode.',
+              body: 'Engagements are scoped as AI-amplified or AI-free. When AI is used, we apply approved enterprise data controls, retention disabled where the tool allows, and no client data used for model training where contractually covered. Same senior practitioners either way.',
             },
           ].map((block) => (
             <div key={block.title}>

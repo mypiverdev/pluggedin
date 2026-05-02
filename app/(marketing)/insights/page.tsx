@@ -37,10 +37,9 @@ export default function InsightsPage() {
                 What we&apos;re thinking about.
               </Heading>
               <Lede color="light" className="max-w-2xl">
-                PluggedIn Advisory publishes practitioner thinking from our work across finance,
-                technology, and strategy. No content marketing. No SEO bait. Just what we&apos;re
-                learning, what we&apos;re testing, and what we think clients should know — written
-                by the people doing the work.
+                We publish practical notes from finance, technology, strategy, and AI delivery
+                work: what we are seeing, testing, and changing. Written by the people doing the
+                work.
               </Lede>
             </div>
             <HeroMotion variant="insights" />

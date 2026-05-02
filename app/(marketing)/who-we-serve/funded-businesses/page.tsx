@@ -29,7 +29,7 @@ const institutionalPartners = [
   },
   {
     title: 'Banks Under CRA Obligations',
-    body: 'We deliver small-business technical assistance on behalf of banks meeting Community Reinvestment Act commitments. Implementation-grade TA — financial systems, technology infrastructure, compliance readiness — counts toward your service test and produces documentable community impact.',
+    body: 'We deliver small-business technical assistance on behalf of banks meeting Community Reinvestment Act commitments. Implementation-grade TA — financial systems, technology infrastructure, compliance readiness — can support CRA documentation when eligible under your bank’s program standards; final treatment remains with your compliance team.',
   },
   {
     title: 'Foundations and Philanthropic Funders',
@@ -37,7 +37,7 @@ const institutionalPartners = [
   },
   {
     title: 'Private Equity Sponsors',
-    body: 'We support PE portfolio companies — particularly mid-market and lower-middle-market holdings — with the operational, financial, and technology work that drives EBITDA and prepares for exit. Engagements scoped to your value creation plan.',
+    body: 'We support PE portfolio companies — particularly mid-market and lower-middle-market holdings — with operational, financial, and technology work tied to EBITDA improvement plans, operating discipline, reporting quality, and exit readiness. Engagements scoped to your value creation plan.',
   },
   {
     title: 'State and Federal Agencies',
@@ -52,7 +52,7 @@ const institutionalPartners = [
 const differentiators = [
   {
     title: 'Implementation, not coaching',
-    body: 'Most TA providers tell borrowers what to do. We do it with them. When a borrower needs a financial system, we implement it. When they need cybersecurity baseline, we build it. When they need a clean cap table for the next funding round, we clean it. The deliverable is the work, not the advice about the work.',
+    body: 'Our TA engagements are scoped around implementation deliverables: systems configured, controls documented, reporting built, or readiness gaps closed. When a borrower needs a financial system, we implement it. When they need a cybersecurity baseline, we build it. When they need a clean cap table for the next funding round, we clean it. The deliverable is the work itself, not advice about the work.',
   },
   {
     title: 'Senior practitioners, scoped for the engagement',
@@ -60,11 +60,11 @@ const differentiators = [
   },
   {
     title: 'AI-amplified delivery, controlled cost',
-    body: 'Our AI-amplified delivery model lets us serve smaller engagements at price points that work for TA budgets — without compromising on the senior expertise involved. Borrowers and grantees get the productivity of our full toolkit applied to their specific situations.',
+    body: 'Our delivery model lets us serve smaller engagements at price points that work for TA budgets — without compromising on the senior expertise involved. When AI is permitted by the contract, we use approved enterprise data controls, retention disabled where the tool allows, and no client data used for model training where contractually covered. AI-free delivery is available when required by funder or program rules.',
   },
   {
     title: 'Outcome data your funders want to see',
-    body: 'Every TA engagement produces structured outcome documentation — what was implemented, what changed, what\'s measurable. Designed to feed directly into your impact reporting, CRA documentation, foundation reports, or program-level outcome dashboards.',
+    body: 'Each engagement can produce a structured outcome packet: baseline, committed deliverables, completed work, and measurable changes where available. Aggregation fields are mapped to your reporting framework — impact reporting, CRA documentation, foundation reports, or program-level outcome dashboards — during scoping.',
   },
   {
     title: 'Capital ecosystem, not just delivery',

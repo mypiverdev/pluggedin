@@ -134,7 +134,7 @@ export default function ContactPage() {
               },
               {
                 title: 'Engagements that require us to misrepresent capability',
-                body: 'We use AI in delivery and we say so. We work with a network and we say so. We can\'t take engagements that require us to claim otherwise.',
+                body: 'We disclose delivery posture during scoping, including AI use, named practitioners, and any approved specialist support. Contract terms govern confidentiality, data handling, and client approval requirements. We can\'t take engagements that require us to claim otherwise.',
               },
               {
                 title: 'Work outside our practice areas',

@@ -52,11 +52,11 @@ const triggers = [
 const differentiators = [
   {
     title: 'Finance and technology under one roof',
-    body: 'Most fractional firms specialize in one or the other. We do both, because the most consequential growing-business decisions sit at the intersection — ERP selections that reshape the finance function, AI adoptions that change the operating model, security investments that gate enterprise contracts. Having the same firm hold both sides of the conversation is faster, cleaner, and produces better decisions.',
+    body: 'We pair finance and technology leadership in the same engagement when the work requires both: ERP selections that reshape the finance function, AI adoptions that change the operating model, and security investments that gate enterprise contracts. Holding both disciplines under one engagement reduces coordination overhead and clarifies accountability.',
   },
   {
     title: 'Senior practitioners, not junior teams with senior sales',
-    body: 'The senior person you meet in the first conversation is the senior person who delivers. Growing businesses get burned often by firms that sell senior and staff junior. We\'re built the opposite way — direct access to senior judgment is structural, not optional.',
+    body: 'The senior practitioner involved in scoping remains accountable through delivery, with the delivery team named before kickoff. Direct access to senior judgment is structural, not optional.',
   },
   {
     title: 'Productized engagements with clear pricing',
@@ -64,7 +64,7 @@ const differentiators = [
   },
   {
     title: 'AI-amplified, human-led',
-    body: 'Our delivery model lets us serve growing businesses with senior practitioner work at price points that fit your scale. AI handles document review, scenario modeling, and first-draft analysis. Senior practitioners hold every meaningful decision. Your data stays in enterprise environments configured for zero retention.',
+    body: 'Our delivery model lets us serve growing businesses with senior practitioner work at price points that fit your scale. AI handles document review, scenario modeling, and first-draft analysis. Senior practitioners hold every meaningful decision. AI work uses approved enterprise data controls, retention disabled where the tool allows, and no client data used for model training where contractually covered.',
   },
 ]
 
@@ -104,7 +104,7 @@ const faqs: FAQItem[] = [
   {
     question: 'What does fractional CFO actually cost?',
     answer:
-      'It depends on the size of your business, the scope of the role, and the cadence of involvement. Most growing-business fractional CFO engagements run between $5,000 and $25,000 per month. We scope individually and price for the actual work, not for an arbitrary time block.',
+      'For $5M–$100M businesses, monthly CFO retainers are usually driven by revenue band, close/reporting maturity, board or lender requirements, transaction support, team oversight, and weekly cadence. Typical range is $5,000–$25,000 per month; scoped ranges are provided after discovery. We price for the actual work, not for an arbitrary time block.',
   },
   {
     question: 'Can we start small and expand?',
