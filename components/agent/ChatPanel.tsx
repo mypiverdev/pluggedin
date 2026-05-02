@@ -64,9 +64,11 @@ function saveToSession(key: string, value: unknown): void {
 interface ChatPanelProps {
   onClose: () => void
   inputRef: React.RefObject<HTMLTextAreaElement>
+  /** Optional CSS class for the slide-up entrance animation. */
+  animationClass?: string
 }
 
-export function ChatPanel({ onClose, inputRef }: ChatPanelProps) {
+export function ChatPanel({ onClose, inputRef, animationClass = '' }: ChatPanelProps) {
   const headerId = useId()
 
   // -------------------------------------------------------------------------
@@ -295,7 +297,10 @@ export function ChatPanel({ onClose, inputRef }: ChatPanelProps) {
         'sm:inset-auto sm:bottom-24 sm:right-6 sm:w-[400px] sm:h-[600px]',
         'sm:rounded-lg sm:shadow-2xl sm:border sm:border-slate-brand/15',
         'overflow-hidden',
-      ].join(' ')}
+        animationClass,
+      ]
+        .filter(Boolean)
+        .join(' ')}
     >
       {/* ------------------------------------------------------------------ */}
       {/* Header */}

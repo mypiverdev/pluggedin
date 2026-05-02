@@ -142,17 +142,16 @@ export function ChatWidget() {
   return (
     <>
       {/* ------------------------------------------------------------------ */}
-      {/* Slide-up panel */}
+      {/* Slide-up panel — animation applied directly to ChatPanel so the    */}
+      {/* fixed positioning anchors to the viewport, not to a transformed    */}
+      {/* parent (which would re-anchor and scroll with the page).           */}
       {/* ------------------------------------------------------------------ */}
       {isOpen && (
-        <div
-          className={[
-            'transition-transform duration-300 ease-out',
-            prefersReducedMotion ? '' : 'animate-chat-slide-up',
-          ].join(' ')}
-        >
-          <ChatPanel onClose={closePanel} inputRef={inputRef} />
-        </div>
+        <ChatPanel
+          onClose={closePanel}
+          inputRef={inputRef}
+          animationClass={prefersReducedMotion ? '' : 'animate-chat-slide-up'}
+        />
       )}
 
       {/* ------------------------------------------------------------------ */}
