@@ -46,9 +46,9 @@ export const audiences: Audience[] = [
   {
     slug: 'ai-empowered-builders',
     label: 'For AI-Empowered Builders',
-    headline: 'You built it with AI. Now scale it without breaking it.',
+    headline: 'You built it with AI. Now prepare it for what comes next.',
     blurb:
-      "Founders who built fast with Cursor, Bolt, Lovable, Claude Code, or Replit Agent — and now need to scale users, harden security, pass enterprise reviews, raise capital, and keep shipping. We don't replace your AI tooling. We add the senior judgment that lets what you've built stand up to what's coming.",
+      "You built fast with Cursor, Bolt, Lovable, Claude Code, or Replit Agent. Now prepare for users, security review, capital diligence, and enterprise expectations. We don't replace your AI tooling. We add the senior judgment that lets what you've built handle production scale.",
     ctaHref: '/who-we-serve/ai-empowered-builders',
     ctaLabel: 'For AI-Empowered Builders',
   },

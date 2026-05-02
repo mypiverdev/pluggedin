@@ -16,9 +16,8 @@ export function WhatWeDoSection() {
         Three offices. One firm. The full picture.
       </Heading>
       <p className="text-body text-muted max-w-2xl mb-12">
-        Most professional services questions sit at the intersection of finance and technology, with
-        strategy as the connective tissue. We&apos;re built so a single engagement can move across
-        all three offices when the work demands it.
+        Finance decisions create system requirements; system limits shape operating choices.
+        We handle those dependencies in one engagement when the work requires it.
       </p>
 
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

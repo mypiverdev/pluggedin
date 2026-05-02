@@ -16,10 +16,9 @@ export function WhoWeServeSection() {
         Built for leaders with consequential work on the table.
       </Heading>
       <p className="text-body text-muted max-w-2xl mb-12">
-        Every business has its own gravity. The leadership team of a mid-market manufacturer, the
-        founder of an AI-built SaaS product, the executive director of a CDFI, and the CFO of an
-        enterprise running a transformation — they need different things from a partner. We&apos;re
-        built to serve each one.
+        A mid-market manufacturer, an AI-built SaaS founder, a CDFI delivering capital to small
+        businesses, and an enterprise CFO running a transformation do not need the same
+        advisory model. Same delivery standard. Different shape of engagement.
       </p>
 
       <div className="grid gap-6 sm:grid-cols-2">

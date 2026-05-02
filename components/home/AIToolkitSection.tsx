@@ -13,7 +13,7 @@ const principles = [
   {
     number: 2,
     title: 'Your data stays yours.',
-    body: 'We use enterprise tools with zero data retention. Your information is never used to train external models, never shared across our engagements, and never retained beyond your project.',
+    body: 'Approved tools, retention rules, and client-data restrictions are defined in writing before work begins. AI tools used in delivery are configured to not train external models on your information.',
   },
   {
     number: 3,
@@ -66,9 +66,9 @@ export function AIToolkitSection() {
                 <span className="text-xs font-normal text-teal ml-1">— Default</span>
               </h3>
               <p className="text-body text-off/70">
-                Senior practitioners use AI tools internally to deliver faster and deeper. Strict
-                data governance. Human accountability on every decision. This is how most
-                engagements run.
+                Senior practitioners use AI tools internally for document review, drafting, analysis
+                support, and workflow acceleration. Strict data governance. Human accountability on
+                every decision. This is how most engagements run.
               </p>
             </div>
             <div className="border-t border-slate-brand/30 pt-6">

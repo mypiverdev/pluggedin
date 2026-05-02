@@ -6,15 +6,15 @@ import { SectionDivider } from '@/components/ui/SectionDivider'
 const pillars = [
   {
     title: 'Senior Practitioners, Accessible',
-    body: 'The senior people you meet in the first conversation are the senior people who deliver the work. Direct access to senior judgment by structural design — because that\'s how good work happens.',
+    body: 'The senior people you meet in the first conversation are the senior people who deliver the work. Direct access to senior judgment is built into the engagement model.',
   },
   {
     title: 'Productized Engagements',
-    body: 'We publish scope and price ranges for the engagements that can be productized — sprints, audits, foundation work, investor-ready packages. You know what you\'re getting before the call. The custom work stays custom; the rest moves at the speed of decision.',
+    body: 'We publish scope and price ranges for the engagements that can be productized — sprints, audits, foundation work, investor-ready packages. Standard scopes can start faster because pricing, deliverables, and assumptions are already defined. Custom work stays custom.',
   },
   {
     title: 'A Network Behind Every Engagement',
-    body: 'Behind every PluggedIn engagement is a global network of senior practitioners, industry specialists, and technology experts we mobilize when the work calls for them. Industry depth, regulatory fluency, technical specialization — accessed quickly, integrated cleanly, and never bolted on at the end. Embedded delivery without the overhead.',
+    body: 'We bring in vetted specialists when a scope requires industry, technical, or regulatory depth, and define their role in writing before they join the work. Network capacity without the overhead of carrying it.',
   },
 ]
 

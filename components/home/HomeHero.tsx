@@ -23,17 +23,14 @@ export function HomeHero() {
         <p className="text-lede text-off/75 max-w-2xl mb-6">
           PluggedIn Advisory partners with business leaders — CFOs, CIOs, founders, funders
           (lenders, private equity, grant providers), and teams across every function — to
-          do the work that moves the business forward. Finance, technology, and strategy under one roof.
+          stabilize finance, modernize systems, prepare for transactions, and execute
+          cross-functional work. Finance, technology, and strategy under one roof.
         </p>
 
         {/* Trust line */}
         <p className="text-sm text-muted mb-10">
-          Embedded advisory. Senior practitioners doing the work. Engagement scope and data handling
-          locked in writing —{' '}
-          <a href="/ai-principles" className="text-teal hover:underline">
-            see our AI Principles
-          </a>
-          .
+          Embedded advisory. Senior practitioners doing the work. Scope, pricing assumptions,
+          and data handling are documented before work begins.
         </p>
 
         <div className="flex flex-wrap gap-4">
