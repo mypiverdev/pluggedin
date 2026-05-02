@@ -22,9 +22,10 @@ export function HomeHero() {
 
         <p className="text-lede text-off/75 max-w-2xl mb-6">
           PluggedIn Advisory partners with business leaders — CFOs, CIOs, founders, funders
-          (lenders, private equity, grant providers), and teams across every function — to
-          stabilize finance, modernize systems, prepare for transactions, and execute
-          cross-functional work. Finance, technology, and strategy under one roof.
+          (lenders, private equity, grant providers), and the teams that support these
+          functions — to stabilize finance, modernize systems, prepare for transactions,
+          and execute cross-functional work. Finance, technology, and strategy under one
+          roof.
         </p>
 
         {/* Trust line */}
