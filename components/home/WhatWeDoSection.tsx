@@ -2,11 +2,13 @@ import { Section } from '@/components/ui/Section'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Heading } from '@/components/ui/Heading'
 import { ServiceCard } from '@/components/shared/ServiceCard'
+import { AnimatedGrid } from '@/components/ui/AnimatedGrid'
 import { offices } from '@/content/services'
 
 /**
  * WhatWeDoSection — three Office cards on the home page.
  * Pulls directly from content/services.ts so updates propagate.
+ * Cards use AnimatedGrid for scroll-triggered fade-in-up entrance.
  */
 export function WhatWeDoSection() {
   return (
@@ -20,11 +22,11 @@ export function WhatWeDoSection() {
         We handle those dependencies in one engagement when the work requires it.
       </p>
 
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <AnimatedGrid className="gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {offices.map((office) => (
           <ServiceCard key={office.slug} office={office} imageSrc={office.imageSrc} />
         ))}
-      </div>
+      </AnimatedGrid>
     </Section>
   )
 }

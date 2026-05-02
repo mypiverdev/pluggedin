@@ -3,6 +3,7 @@ import { Section } from '@/components/ui/Section'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Heading } from '@/components/ui/Heading'
 import { Card } from '@/components/ui/Card'
+import { AnimatedGrid } from '@/components/ui/AnimatedGrid'
 
 /**
  * InsightsTeaser — three featured article cards.
@@ -14,6 +15,7 @@ const featuredArticles = [
     eyebrow: 'AI Strategy',
     title: 'Two ways to work with an AI-amplified firm — and why the choice matters',
     href: '/insights/two-ways-to-work-with-an-ai-amplified-firm',
+    readTime: '7 min read',
   },
   {
     slug: 'cdfi-technical-assistance-implementation',
@@ -21,12 +23,14 @@ const featuredArticles = [
     title:
       'Why most CDFI technical assistance falls short — and what implementation-grade TA actually looks like',
     href: '/insights/cdfi-technical-assistance-implementation',
+    readTime: '8 min read',
   },
   {
     slug: 'four-walls-ai-built-businesses-hit',
     eyebrow: 'AI-Empowered Builders',
     title: 'The four walls AI-built businesses hit at scale',
     href: '/insights/four-walls-ai-built-businesses-hit',
+    readTime: '9 min read',
   },
 ]
 
@@ -46,13 +50,14 @@ export function InsightsTeaser() {
         </Link>
       </div>
 
-      <div className="grid gap-6 sm:grid-cols-3">
+      <AnimatedGrid className="gap-6 sm:grid-cols-3">
         {featuredArticles.map((article) => (
           <Card key={article.slug} variant="outline" interactive>
             <article>
-              <p className="text-xs font-semibold uppercase tracking-wider text-teal mb-4">
+              <p className="text-xs font-semibold uppercase tracking-wider text-teal mb-2">
                 {article.eyebrow}
               </p>
+              <p className="text-xs text-muted mb-4">{article.readTime}</p>
               <h3 className="text-heading-md font-semibold text-ink mb-5">{article.title}</h3>
               <Link
                 href={article.href}
@@ -64,7 +69,7 @@ export function InsightsTeaser() {
             </article>
           </Card>
         ))}
-      </div>
+      </AnimatedGrid>
     </Section>
   )
 }

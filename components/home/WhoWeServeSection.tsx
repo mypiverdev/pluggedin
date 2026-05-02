@@ -2,11 +2,13 @@ import { Section } from '@/components/ui/Section'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Heading } from '@/components/ui/Heading'
 import { AudienceCard } from '@/components/shared/AudienceCard'
+import { AnimatedGrid } from '@/components/ui/AnimatedGrid'
 import { audiences } from '@/content/audiences'
 
 /**
  * WhoWeServeSection — four audience cards in 2×2 grid on home page.
  * Pulls from content/audiences.ts.
+ * Cards use AnimatedGrid for scroll-triggered fade-in-up entrance.
  */
 export function WhoWeServeSection() {
   return (
@@ -21,11 +23,11 @@ export function WhoWeServeSection() {
         advisory model. Same delivery standard. Different shape of engagement.
       </p>
 
-      <div className="grid gap-6 sm:grid-cols-2">
+      <AnimatedGrid className="gap-6 sm:grid-cols-2">
         {audiences.map((audience) => (
           <AudienceCard key={audience.slug} audience={audience} />
         ))}
-      </div>
+      </AnimatedGrid>
     </Section>
   )
 }

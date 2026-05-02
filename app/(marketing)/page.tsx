@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
-import Image from 'next/image'
 import { HomeHero } from '@/components/home/HomeHero'
+import { Pillar3Band } from '@/components/home/Pillar3Band'
 import { SignalRail } from '@/components/home/SignalRail'
 import { TrustStrip } from '@/components/shared/TrustStrip'
 import { WhatWeDoSection } from '@/components/home/WhatWeDoSection'
@@ -62,24 +62,15 @@ export default function HomePage() {
       {/* 3. What We Do — three Office cards */}
       <WhatWeDoSection />
 
+      {/* Pillar 3 band — modern delivery infrastructure transitional statement */}
+      <Pillar3Band />
+
       <SectionDivider />
 
       {/* 4. Who We Serve — four audience cards */}
       <WhoWeServeSection />
 
-      {/* Photo break between Who We Serve and How We Work */}
-      <div className="relative w-full aspect-[16/7] overflow-hidden">
-        <Image
-          src="/photos/team-05-home-multiracial-charts.jpg"
-          alt=""
-          fill
-          sizes="100vw"
-          className="object-cover"
-          aria-hidden="true"
-        />
-      </div>
-
-      {/* 5. How We Work */}
+      {/* 5. How We Work — photo break removed (stock photo divider is a dated pattern) */}
       <HowWeWorkSection />
 
       {/* 6. AI Toolkit */}

@@ -2,6 +2,7 @@ import { Section } from '@/components/ui/Section'
 import { Eyebrow } from '@/components/ui/Eyebrow'
 import { Heading } from '@/components/ui/Heading'
 import { SectionDivider } from '@/components/ui/SectionDivider'
+import { AnimatedGrid } from '@/components/ui/AnimatedGrid'
 
 const pillars = [
   {
@@ -31,15 +32,18 @@ export function HowWeWorkSection() {
           Built for the way work actually gets done now.
         </Heading>
 
-        <div className="grid gap-8 sm:grid-cols-3">
-          {pillars.map((pillar) => (
+        <AnimatedGrid className="gap-8 sm:grid-cols-3">
+          {pillars.map((pillar, i) => (
             <div key={pillar.title}>
-              <div className="w-8 h-px bg-teal mb-4" aria-hidden="true" />
+              <p className="text-xs font-semibold tracking-widest uppercase text-teal mb-2">
+                {String(i + 1).padStart(2, '0')}
+              </p>
+              <div className="w-12 h-0.5 bg-teal mb-4" aria-hidden="true" />
               <h3 className="text-heading-md font-semibold text-ink mb-3">{pillar.title}</h3>
               <p className="text-body text-muted">{pillar.body}</p>
             </div>
           ))}
-        </div>
+        </AnimatedGrid>
       </Section>
     </>
   )

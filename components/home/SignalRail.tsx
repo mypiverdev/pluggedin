@@ -1,13 +1,20 @@
 /**
- * SignalRail — three-signal trust strip.
- * Uses .signal-rail CSS already defined in globals.css.
- * Replaces DifferentiationStrip on the home page.
+ * SignalRail — static three-pillar proof strip.
+ * Replaces the animated wire-and-node SVG with three defensible proof claims.
+ * No animation, no icons — pure editorial credibility.
  */
 
-const signals = [
-  'Finance discipline',
-  'Technology execution',
-  'Strategy that leaves the slide deck',
+const pillars = [
+  {
+    claim: 'Practitioners and operators across finance, technology, and strategy.',
+  },
+  {
+    claim:
+      'A team for every layer — leaders, practitioners, support — backed by a deep specialist network.',
+  },
+  {
+    claim: 'Modern delivery infrastructure — current tooling, automation, and a documented method.',
+  },
 ]
 
 export function SignalRail() {
@@ -18,19 +25,11 @@ export function SignalRail() {
           THE WORK, THREE WAYS
         </p>
 
-        {/* Signal labels above the rail */}
-        <div className="grid grid-cols-3 gap-4 mb-6 text-center">
-          {signals.map((label) => (
-            <p key={label} className="text-sm font-semibold text-ink leading-snug">
-              {label}
-            </p>
-          ))}
-        </div>
-
-        {/* Animated rail */}
-        <div className="signal-rail">
-          {signals.map((label) => (
-            <span key={label} className="signal-node" aria-hidden="true" />
+        <div className="grid gap-8 lg:grid-cols-3">
+          {pillars.map((pillar, i) => (
+            <div key={i} className="text-center lg:text-left">
+              <p className="text-sm font-semibold text-ink leading-snug">{pillar.claim}</p>
+            </div>
           ))}
         </div>
       </div>

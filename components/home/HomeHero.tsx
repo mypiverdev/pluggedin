@@ -21,9 +21,7 @@ export function HomeHero() {
         </h1>
 
         <p className="text-lede text-off/75 max-w-2xl mb-10">
-          Three practices — finance, technology, strategy. Three engagement shapes — project,
-          fractional leadership, full operational ownership. The team depth to take any of them
-          from scoping to operating.
+          Domain expertise and delivery depth — across finance, technology, and strategy.
         </p>
 
         <div className="flex flex-wrap gap-4">

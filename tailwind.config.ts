@@ -41,7 +41,7 @@ const config: Config = {
       },
       spacing: {
         // Consistent section padding
-        section: '5rem',
+        section: '6rem',
         'section-sm': '3rem',
       },
       maxWidth: {

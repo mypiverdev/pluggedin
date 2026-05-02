@@ -429,6 +429,42 @@
   }
 }
 
+/* ============================================================================
+   Scroll-triggered entrance animations
+   Applied to below-fold section grids: WhatWeDo, WhoWeServe, HowWeWork, Insights.
+   Hero is deliberately static — entrance motion is below-fold only.
+   ============================================================================ */
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-on-scroll {
+  opacity: 0;
+}
+
+.animate-on-scroll.in-view {
+  animation: fade-in-up 0.4s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-on-scroll {
+    opacity: 1;
+    animation: none;
+  }
+
+  .animate-on-scroll.in-view {
+    animation: none;
+  }
+}
+
 /* Skip link — renders off-screen, surfaces on focus for keyboard users */
 .skip-link {
   position: fixed;

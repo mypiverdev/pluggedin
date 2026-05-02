@@ -22,7 +22,7 @@ export function Card({ children, className, variant = 'outline', interactive = f
         variant === 'filled' && 'bg-off',
         variant === 'dark' && 'bg-slate-brand text-off',
         interactive &&
-          'cursor-pointer transition-shadow duration-200 hover:shadow-md hover:border-teal/40',
+          'cursor-pointer transition-all duration-200 hover:-translate-y-1 hover:shadow-lg hover:border-teal/40',
         className
       )}
     >
