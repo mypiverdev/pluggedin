@@ -188,7 +188,7 @@ export default function StrategyTransformationPage() {
             <p>
               This is the structural advantage of organizing around three offices under one roof.
               Strategy &amp; Transformation engagements that cross into finance or technology do
-              so seamlessly — and the accountability stays with PluggedIn throughout.
+              so with fewer handoffs, a named accountable lead, and explicit scope boundaries.
             </p>
           </div>
         </div>

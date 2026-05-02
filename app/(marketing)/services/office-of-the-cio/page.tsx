@@ -185,9 +185,9 @@ export default function OfficeCIOPage() {
             <p>
               PluggedIn has deep working fluency in the Microsoft stack — Azure, Microsoft 365,
               Dynamics 365, Power Platform, Sentinel, Defender, Entra, Purview, Intune, Copilot for
-              Microsoft 365, Azure OpenAI Service, and the surrounding ecosystem. For businesses
-              running on Microsoft, that fluency is a measurable advantage. We move faster, we make
-              better decisions, and we know where the bodies are buried in the platform.
+              Microsoft 365, Azure OpenAI Service, and the surrounding ecosystem. For
+              Microsoft-heavy environments, that fluency reduces discovery time and helps us
+              identify platform constraints earlier.
             </p>
             <p>
               We work in other clouds too — AWS, Google Cloud, hybrid environments — and our network

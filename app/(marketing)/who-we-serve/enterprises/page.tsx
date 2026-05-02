@@ -60,7 +60,7 @@ const differentiators = [
   },
   {
     title: 'AI-amplified delivery, transparent governance',
-    body: 'We use AI in our own delivery — and we\'re explicit about how. Our practitioners use enterprise-grade AI tools, configured for zero data retention and no model training on your information. We can deliver in AI-Free mode for engagements where regulatory caution or internal policy calls for it.',
+    body: 'Our practitioners use approved enterprise AI tools under documented data controls, with retention disabled where the tool allows and no client data used for model training where contractually covered. We can deliver in AI-Free mode for engagements where regulatory caution or internal policy calls for it.',
   },
   {
     title: 'Microsoft stack specialization',
@@ -87,7 +87,7 @@ const engagementShapes = [
   },
   {
     title: 'Managed Initiative Delivery',
-    meta: 'Operational ownership. SLA-backed. Defined handback plan. Custom-priced.',
+    meta: 'Operational ownership with service expectations, reporting cadence, and handback plan defined in the SOW. Custom-priced.',
     body: 'Full operational ownership of a function or initiative. Common scenarios: outsourced Office of the CFO during high-growth or transition, managed AI governance program, full lifecycle transformation program from strategy through execution, and stand-up of a new function such as an internal audit team or compliance program.',
     best: 'Enterprise needs that exceed project-based work and require sustained operational presence, but don\'t yet justify permanent build-out.',
   },
@@ -96,15 +96,15 @@ const engagementShapes = [
 const trustBlocks = [
   {
     title: 'Data governance',
-    body: 'We use enterprise AI tools configured for zero data retention. No client data is used to train external models. Data residency on request — we can deploy AI tooling in matching geographic environments for EU, UK, or US-state requirements.',
+    body: 'Approved enterprise AI tools with retention disabled where the tool allows and no client data used for model training where contractually covered. Data residency is scoped at engagement start and supported on a per-tool basis; constraints may affect tool selection, timing, and pricing.',
   },
   {
     title: 'Contracts and agreements',
-    body: 'NDAs are signed by default at first contact. BAAs, DPAs, MSAs, and industry-specific data-handling addenda signed before any sensitive data exchange. Our standard MSA accommodates Fortune 1000 procurement requirements.',
+    body: 'NDAs are signed by default at first contact. BAAs, DPAs, MSAs, and industry-specific data-handling addenda signed before any sensitive data exchange. We are prepared to review client paper and negotiate data, insurance, liability, and security terms during contracting.',
   },
   {
     title: 'Security posture',
-    body: 'Our internal security posture aligns with SOC 2 standards. We can produce documentation of our internal controls, AI tooling configurations, and access management practices on request.',
+    body: 'We can provide documentation of relevant internal controls, AI tooling configurations, and access management practices during diligence.',
   },
   {
     title: 'Insurance and liability',

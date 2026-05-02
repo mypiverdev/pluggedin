@@ -30,7 +30,7 @@ Founders hit this wall hard because security is a domain where AI tooling helps 
 
 The way through this wall isn't a rewrite. It's a deliberate, prioritized security build — usually six to twelve weeks for a small AI-built business. Multi-factor everywhere. Real secrets management. Endpoint protection. Identity and access management. Logging and monitoring. Backup and recovery with tested restoration. SOC 2 readiness if the business is going to need SOC 2 within twelve months.
 
-Most founders who hit this wall are afraid the work will take six months and cost $200K. With senior engineering pairing with the existing AI tooling, it's usually six to ten weeks and $25K–$60K depending on starting state. The work is doable. It just requires senior judgment.
+Most founders who hit this wall are afraid the work will take six months and cost $200K. With senior engineering pairing with the existing AI tooling, the work is typically six to ten weeks and $25K–$60K — assuming a single product, limited codebase size, no regulated-data migration, and founder/team availability for paired sessions. Larger codebases or compliance scope adjust both timeline and cost.
 
 ## Wall 2: The capital wall
 
@@ -50,11 +50,11 @@ The wall that's hardest to see coming. The product worked at 100 users. At 1,000
 
 This wall is hard to see because the product still works most of the time. The failures are intermittent. Customers complain in patterns that don't quite reproduce in development. The founder is running on adrenaline trying to keep up with feature requests, and the underlying reliability work keeps getting deferred for the next sprint that never quite arrives.
 
-The honest reality of this wall is that AI-generated code tends to optimize for happy paths. The code that handles the standard input case is usually fine. The code that handles edge cases — race conditions, partial failures, timeouts, retries, idempotency — is often missing or incomplete. Cursor and Claude Code don't routinely produce production-grade error handling unless they're explicitly prompted to, and most founders building fast aren't writing prompts that demand it.
+The honest reality of this wall is that AI-generated code tends to optimize for happy paths. The code that handles the standard input case is usually fine. The code that handles edge cases — race conditions, partial failures, timeouts, retries, idempotency — is often missing or incomplete. In AI-assisted codebases we review, reliability gaps often appear where prompts did not force edge-case handling, retries, idempotency, or observability — and most founders building fast aren't writing prompts that demand it.
 
 The way through this wall is senior engineering pairing — not rewriting, not replacing the AI tooling, but bringing senior judgment to the parts of the codebase where reliability matters most. Identifying the edge cases that are actually failing. Adding the error handling that should have been there from the start. Instrumenting the system so failures surface quickly. Building the monitoring that lets the team see issues before customers do.
 
-For AI-built businesses, this work is often six to ten weeks, $25K–$50K. It doesn't require a CTO hire. It does require a senior engineer who knows what AI-generated code looks like and where the reliability gaps tend to appear.
+For AI-built businesses, this work is typically six to ten weeks and $25K–$50K — assuming a single product surface, no regulated-data migration, and access to the codebase and existing AI tooling. Multi-product surfaces or production rewrites adjust the scope. It doesn't require a CTO hire. It does require a senior engineer who knows what AI-generated code looks like and where the reliability gaps tend to appear.
 
 ## Wall 4: The operating wall
 
