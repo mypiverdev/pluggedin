@@ -260,10 +260,6 @@
 .signal-rail {
   position: relative;
   height: 88px;
-  background:
-    linear-gradient(90deg, rgba(12, 26, 43, 0.06) 1px, transparent 1px),
-    linear-gradient(rgba(12, 26, 43, 0.06) 1px, transparent 1px);
-  background-size: 56px 38px;
 }
 
 .signal-rail::before {
