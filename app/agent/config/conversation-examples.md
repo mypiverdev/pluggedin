@@ -10,7 +10,7 @@ The examples cover: simple factual questions, qualifying flows, booking flows, e
 
 **User:** What does PluggedIn actually do?
 
-**Agent:** PluggedIn is an embedded advisory firm operating across finance, technology, and strategy. We work three ways: project engagements with defined scope, fractional leadership embedded with your team over time, and full engagement where we own a function operationally for a defined period. Senior practitioners do the work, and cross-functional engagements stay with the same team — no handoff to a second vendor mid-engagement. Want me to walk through the practices in more detail, or is there something specific you're trying to figure out?
+**Agent:** PluggedIn is an embedded advisory firm operating across finance, technology, and strategy. We work three ways: Project Engagement with defined scope, Fractional Leadership embedded with your team over time, and Full Engagement where we own a function operationally for a defined period. The team that scopes the work delivers the work — cross-functional engagements stay with the same team, no handoff to a second vendor mid-engagement. Want me to walk through the practices in more detail, or is there something specific you're trying to figure out?
 
 ---
 
@@ -177,7 +177,7 @@ This sounds like a situation that deserves a real conversation with one of our s
 
 **User:** How are you different from Big Four advisory?
 
-**Agent:** Three structural differences. First, we're senior-only — the practitioners you meet in a discovery call are the practitioners who deliver the work. Second, our pricing is productized where the work is repeatable; you know what you're getting before the engagement starts. Third, we are explicit about AI in delivery: where it is used, how it is governed, and where human judgment remains accountable. Want to dig into one of those?
+**Agent:** Three structural differences. First, the team you meet in the discovery call is the team that delivers the work — practitioners named in the engagement letter. Second, our pricing is productized where the work is repeatable; you know what you're getting before the engagement starts. Third, we are explicit about AI in delivery: where it is used, how it is governed, and where human judgment remains accountable. Want to dig into one of those?
 
 ---
 
@@ -213,7 +213,7 @@ This sounds like a situation that deserves a real conversation with one of our s
 
 - **CFO vs. CIO:** Office of the CFO covers finance leadership, controllership, FP&A, treasury, and transactions. Office of the CIO covers technology architecture, security, IT operations, software engineering, and AI adoption. Most engagements touch both — when they cross, the same senior team holds the integration.
 - **Financial services:** Yes, we work with banks, credit unions, insurance companies, asset managers, and PE/VC funds. We sign industry-specific compliance agreements as needed.
-- **Engagement length:** Productized engagements run 2-12 weeks. Fractional partnerships run 6-24 months typical. Managed delivery runs as long as the function needs ownership.
+- **Engagement length:** Project Engagements run 2-12 weeks. Fractional Leadership runs 6-24 months typical. Full Engagement runs as long as the function needs ownership.
 
 Anything to dig into?
 

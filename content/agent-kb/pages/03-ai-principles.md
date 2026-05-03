@@ -99,10 +99,10 @@ Every engagement is delivered in one of two modes. The client picks the mode at 
 - Final decisions, recommendations, and deliverables are signed off by the practitioner, not the model
 
 **What it includes:**
-- Faster turnaround (typically 25–40% faster than fully human delivery)
+- Faster turnaround through AI-assisted document review, scenario modeling, and structured analysis
 - Deeper analysis (more scenarios modeled, more documents reviewed, more iterations)
 - The same data protection as Mode 2
-- Same senior practitioners as Mode 2
+- Same practitioners as Mode 2
 
 **Pricing:** Standard productized engagement pricing.
 
@@ -121,7 +121,7 @@ Every engagement is delivered in one of two modes. The client picks the mode at 
 - Same data protection as Mode 1
 - Same senior practitioners as Mode 1
 
-**Pricing:** Premium pricing, typically 25–40% above Mode 1 depending on engagement type. The premium reflects the real cost of delivery without productivity tooling — not a punitive surcharge.
+**Pricing:** Premium pricing reflects the additional practitioner hours required when AI-assisted productivity tooling is disabled. Specific pricing is set per engagement during scoping — not a punitive surcharge, but a real cost of delivery without the productivity layer.
 
 **Mode-switching note (after the cards):**
 Either direction, at any point, with notice. Clients sometimes start in Mode 2 and move to Mode 1 once they see how the firm handles AI governance. Others start in Mode 1 and switch to Mode 2 for a specific phase — typically regulatory submissions, audit support, or sensitive transactions.

@@ -10,7 +10,7 @@
 ```ts
 export const metadata = {
   title: 'For Growing Businesses — PluggedIn Advisory',
-  description: 'Senior fractional finance, technology, and strategy expertise for $5M–$100M businesses past startup, into scale.',
+  description: 'Fractional and embedded finance, technology, and strategy expertise for $5M–$100M businesses past startup, into scale.',
   openGraph: {
     title: 'For Growing Businesses — PluggedIn Advisory',
     description: 'Past startup. Into scale.',
@@ -164,8 +164,8 @@ The senior person you meet in the first conversation is the senior person who de
 ### Productized engagements with clear pricing
 For the work that can be productized — close optimization, ERP selection, SOC 2 readiness, cap table cleanup — we publish scope and price ranges. You know what you're getting before the engagement begins. Custom work stays custom; the rest moves at the speed of decision.
 
-### AI-amplified, human-led
-Our delivery model lets us serve growing businesses with senior practitioner work at price points that fit your scale. AI handles document review, scenario modeling, and first-draft analysis. Senior practitioners hold every meaningful decision. Your data stays in enterprise environments configured for zero retention. If you'd rather we not use AI on your engagement, we offer that option too — see our [AI Principles](/ai-principles) for how that works.
+### Modern delivery infrastructure, built in
+Our modern delivery infrastructure lets us serve growing businesses at price points that fit your scale. AI-assisted tooling handles document review, scenario modeling, and first-draft analysis where contractually allowed. Practitioners hold every meaningful decision. Your data stays in enterprise environments configured for zero retention. If you'd rather we work AI-free on your engagement, we offer that option too — see our [AI Principles](/ai-principles) for how that works.
 
 ---
 

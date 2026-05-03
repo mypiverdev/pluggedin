@@ -61,7 +61,7 @@ Find your track.
 **Four large cards in a 2×2 grid (or stacked on mobile), each linking to its dedicated audience page:**
 
 ### For Enterprises
-**Headline:** Senior depth without the layered hierarchy.
+**Headline:** Practitioner depth without the layered hierarchy.
 **Blurb:** You're running a complex organization through a meaningful change. Our practitioners sit at the table with your executives and stay through delivery — without the bureaucracy of a global firm or the staffing-agency feel of a generalist consultancy.
 **CTA:** For Enterprises → `/who-we-serve/enterprises`
 
@@ -94,14 +94,14 @@ Different audiences. Different shapes of engagement. The same standard of work.
 
 **Three labeled blocks (use `<PrincipleBlock />` for visual consistency):**
 
-### Senior practitioners do the work
-Across every audience, the people you meet are the people who deliver. No bait and switch. No layered teams. The senior judgment you need most is the senior judgment you actually get.
+### Practitioners and operators across finance, technology, and strategy.
+Across every audience, the team you meet is the team that delivers — leaders, practitioners, and operators named in the engagement letter. No bait and switch. No layered teams.
 
-### Cross-functional work, single accountable team
+### A team for every layer — leaders, practitioners, support — backed by a deep specialist network.
 Every audience can pull finance, technology, and strategy expertise into a single engagement. Most engagements cross at least two disciplines. The integration happens inside the firm — not at your project-management overhead.
 
-### AI in our toolkit, judgment in our chair
-Every engagement uses our AI-amplified delivery model by default — or our AI-free delivery on request. The choice is yours. The same data protection, the same senior practitioners, applies in either mode. See our [AI Principles](/ai-principles) for how that works.
+### Modern delivery infrastructure — current tooling, automation, and a documented method.
+Every engagement uses our modern delivery infrastructure — including AI-assisted tooling where contractually allowed — or fully human delivery on request. The choice is yours. The same data protection and the same accountability applies in either mode. See our [AI Principles](/ai-principles) for how that works.
 
 ---
 

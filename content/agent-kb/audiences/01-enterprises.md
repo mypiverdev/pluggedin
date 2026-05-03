@@ -10,10 +10,10 @@
 ```ts
 export const metadata = {
   title: 'For Enterprises — PluggedIn Advisory',
-  description: 'Senior practitioners embedded in your transformations, transactions, and AI adoption work — without the layered hierarchy or post-PE drift of legacy firms.',
+  description: 'Practitioner teams embedded in your transformations, transactions, and AI adoption work — without the layered hierarchy of legacy firms.',
   openGraph: {
     title: 'For Enterprises — PluggedIn Advisory',
-    description: 'Senior depth without the layered hierarchy.',
+    description: 'Practitioner depth without the layered hierarchy.',
     images: ['/og/audiences/enterprises.png'],
     type: 'website',
   },
@@ -25,10 +25,10 @@ export const metadata = {
 ## Section 1 — Hero
 
 **Headline:**
-Senior depth without the layered hierarchy.
+Practitioner depth without the layered hierarchy.
 
 **Sub-headline:**
-PluggedIn partners with enterprise leaders running complex organizations through transformations, transactions, technology overhauls, and AI adoption. Senior practitioners sit at the table with your executives — and stay through delivery.
+PluggedIn partners with enterprise leaders running complex organizations through transformations, transactions, technology overhauls, and AI adoption. Practitioner teams sit at the table with your executives — and stay through delivery.
 
 **Primary CTA:** Start a Conversation → `/contact`
 **Secondary CTA:** See how we work → `/about`
@@ -78,20 +78,20 @@ What enterprise leaders tell us made the difference.
 
 **Five differentiation blocks:**
 
-### Senior depth without the layered hierarchy
-The senior practitioner you meet in the first conversation is the senior practitioner who delivers. Engagements aren't staffed with a senior partner up front and junior consultants for the duration. Direct access to senior judgment is structural, not negotiable.
+### Practitioner depth without the layered hierarchy
+The team you meet in the first conversation is the team that delivers — practitioners named in the engagement letter. Engagements aren't staffed with a partner up front and junior consultants for the duration. Direct access to practitioner judgment is structural, not negotiable.
 
 ### Three offices, one engagement
 Most enterprise initiatives cross finance, technology, and strategy. A transformation needs financial impact modeling, system implementation, and operating model redesign together. We deliver the cross-functional work in a single engagement, with the same senior team holding the integration. No multi-vendor coordination overhead, no scope-of-work gaps where the disciplines meet.
 
-### AI-amplified delivery, transparent governance
-We use AI in our own delivery — and we're explicit about how. Our practitioners use enterprise-grade AI tools, configured for zero data retention and no model training on your information. We can deliver in AI-Free mode for engagements where regulatory caution or internal policy calls for it. The choice is yours, named in the engagement letter. See our [AI Principles](/ai-principles) for the full posture.
+### Modern delivery infrastructure, transparent governance
+We use modern delivery infrastructure in our work — and we're explicit about how. Our practitioners use enterprise-grade AI tools, configured for zero data retention and no model training on your information. We can deliver in AI-Free mode for engagements where regulatory caution or internal policy calls for it. The choice is yours, named in the engagement letter. See our [AI Principles](/ai-principles) for the full posture.
 
 ### Microsoft stack specialization
 For enterprises running on Microsoft — Azure, Microsoft 365, Dynamics 365, Power Platform, Sentinel, Defender, Intune, Purview — we bring deep working fluency. We're not vendor-agnostic for the sake of being agnostic. We're deliberate about the stack we know best, and we say so.
 
 ### Practitioner culture, not partner culture
-The biggest complaints we hear from enterprise leaders about their existing firms: layered teams, partner drift after PE acquisitions, junior staffing under senior pricing, junior decisions escalating up a chain the client can't see. We're built deliberately the other way. Senior practitioners do the work. Always.
+The biggest complaints we hear from enterprise leaders about their existing firms: layered teams, partner drift after PE acquisitions, junior staffing under senior pricing, junior decisions escalating up a chain the client can't see. We're built deliberately the other way. Practitioner teams do the work — at every level the engagement requires.
 
 ---
 
@@ -104,8 +104,8 @@ Three shapes for enterprise work.
 
 **Three engagement model cards:**
 
-### Strategic Project Engagements
-*Defined scope. Defined timeline. Senior team. Pricing set per engagement after the discovery call.*
+### Project Engagement
+*Defined scope. Defined timeline. Named practitioner team. Pricing set per engagement after the discovery call.*
 
 Specific work bounded in scope and time. Common engagements include:
 
@@ -190,7 +190,7 @@ We use enterprise AI tools configured for zero data retention. No client data is
 NDAs are signed by default at first contact. BAAs, DPAs, MSAs, and industry-specific data-handling addenda signed before any sensitive data exchange. Our standard MSA accommodates Fortune 1000 procurement requirements; we work with your legal and procurement teams during contracting.
 
 ### Security posture
-Our internal security posture aligns with SOC 2 standards. We can produce documentation of our internal controls, AI tooling configurations, and access management practices on request. Our enterprise tooling stack is documented in our [AI Principles](/ai-principles).
+Internal security practices follow SOC 2 control families. Formal SOC 2 attestation is in progress. We can produce documentation of our internal controls, AI tooling configurations, and access management practices on request. Our enterprise tooling stack is documented in our [AI Principles](/ai-principles).
 
 ### Insurance and liability
 We carry professional liability and cyber liability insurance at appropriate enterprise levels. Certificates of insurance available on request during contracting.

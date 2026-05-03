@@ -10,7 +10,7 @@
 ```ts
 export const metadata = {
   title: 'About — PluggedIn Advisory',
-  description: 'PluggedIn Advisory is an embedded advisory firm. Senior human expertise, amplified by intelligent technology, delivered without the overhead of legacy firms.',
+  description: 'PluggedIn Advisory is an embedded advisory firm. Practitioner teams across finance, technology, and strategy — backed by a deep specialist network and modern delivery infrastructure.',
   openGraph: {
     title: 'About — PluggedIn Advisory',
     description: 'Embedded advisory across finance, technology, and strategy.',
@@ -25,10 +25,10 @@ export const metadata = {
 ## Section 1 — Hero
 
 **Headline:**
-Built for the way the world works now.
+Built to do the work.
 
 **Sub-headline:**
-PluggedIn Advisory is an embedded advisory firm built around a simple idea: senior human expertise, amplified by intelligent technology, delivered without the overhead of legacy firms.
+An embedded advisory firm built around three offices — finance, technology, and strategy — delivered by practitioner teams with the depth to advise, build, and run.
 
 **Background:** Deep navy with `<HeroPattern />` at 15% opacity.
 
@@ -39,15 +39,15 @@ PluggedIn Advisory is an embedded advisory firm built around a simple idea: seni
 **Eyebrow:** OUR PHILOSOPHY
 
 **Heading:**
-Advise. Build. Run. In that order.
+How we work.
 
 **Body (three paragraphs):**
 
-We believe the best professional services work happens at the intersection of two things that most firms still keep separate — deep human judgment and modern intelligent tooling. The firms above us in size are too institutional to move quickly with AI. The firms beside us in scale are mostly choosing one side or the other. We chose to do both, deliberately and from day one.
+We believe the best professional services work happens when domain expertise, the right team at every layer, and modern delivery infrastructure show up together. The firms above us in size are too institutional to move fast. The firms beside us in scale are mostly choosing one capability at a time. We chose to do all three, deliberately and from day one.
 
-What that looks like in practice: senior practitioners hold every decision. AI handles the parts of the work where speed, pattern-matching, and scale matter more than judgment — document review, scenario modeling, first-draft analysis, code analysis, research synthesis. The line between the two is drawn intentionally, communicated clearly, and never crossed without you knowing.
+What that looks like in practice: practitioner teams hold every decision. The work is supported by modern delivery infrastructure — tooling, methodology, and automation — applied where it earns its place. The line between practitioner judgment and supporting tooling is drawn intentionally, communicated clearly, and never crossed without you knowing.
 
-We don't think this is a temporary configuration. We think it's how good professional services work will be done from now on. We built the firm around it. That's what we mean when we say we plug into the system and make it work.
+We built the firm around integration, not specialization. Domain expertise, team depth at every level, and modern infrastructure as one operating system. That's what we mean when we say we plug into the system and make it work.
 
 ---
 
@@ -65,13 +65,13 @@ Every business has its own gravity. A mid-market manufacturer with a finance-sys
 
 **Three engagement types as labeled blocks:**
 
-### Project engagements
+### Project Engagement
 Defined scope, defined timeline, defined outcome. Productized where the work is repeatable, custom where it isn't.
 
-### Fractional partnerships
+### Fractional Leadership
 Embedded alongside your team for the long arc, scaling our involvement up and down as the business needs.
 
-### Managed delivery
+### Full Engagement
 Operational ownership of a function, with a service-level commitment and a clear handback plan when you're ready.
 
 **Connective beat (sits between the three types and the closing paragraph):**
@@ -160,13 +160,13 @@ Three things hold across every engagement, every audience, every office:
 
 **Three blocks (use `<PrincipleBlock />` for visual consistency with home page):**
 
-### Senior practitioners do the work.
-The people you meet in the first conversation are the people who deliver. No bait and switch. No layered teams. Direct access to senior judgment is structural.
+### Practitioners and operators across finance, technology, and strategy.
+The team you meet is the team that delivers — leaders, practitioners, and operators all named in the engagement letter. No bait and switch. No layered hierarchy.
 
-### AI in our toolkit, judgment in our chair.
-AI accelerates the work. Humans decide. Your data stays in enterprise environments configured for zero retention. We're explicit about where AI is used and where it isn't.
+### A team for every layer — leaders, practitioners, support — backed by a deep specialist network.
+Right-sized depth for what every engagement actually requires. Senior judgment where it's needed most; delivery depth all the way through.
 
-### Outcome over hours.
+### Modern delivery infrastructure — current tooling, automation, and a documented method.
 We scope and price every engagement after the discovery call — outcome and scope, not timesheets. You know what you're getting in writing before the work begins.
 
 **Footer link:**
@@ -180,7 +180,7 @@ Read our [AI Principles](/ai-principles) →
 
 **Body (kept light at launch, structured for badge addition):**
 
-Microsoft Partner *(badge once approved)*. SOC 2 readiness program *(in progress)*. Active membership in industry associations supporting our work in financial services, energy, technical assistance, and AI delivery *(populated as confirmed)*.
+Accede — Technology Partner *(active)*. Microsoft Partner *(application submitted; verification pending)*. SOC 2 readiness program *(in progress)*. Active membership in industry associations supporting our work in financial services, energy, technical assistance, and AI delivery *(populated as confirmed)*.
 
 **Implementation note:** Build this section to render badges as a horizontal logo strip when added. For launch, render as a single muted-text paragraph with italicized status notes preserved.
 

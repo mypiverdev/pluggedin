@@ -101,8 +101,8 @@ Most TA providers tell borrowers what to do. We do it with them. When a borrower
 ### Senior practitioners, scoped for the engagement
 The same senior practitioners who serve our enterprise and mid-market clients deliver our TA work. Scoped to the size, complexity, and budget of your borrower portfolio — not diluted or junior-staffed. Borrowers get senior expertise they couldn't otherwise afford.
 
-### AI-amplified delivery, controlled cost
-Our AI-amplified delivery model lets us serve smaller engagements at price points that work for TA budgets — without compromising on the senior expertise involved. Borrowers and grantees get the productivity of our full toolkit applied to their specific situations.
+### Modern delivery infrastructure, controlled cost
+Our modern delivery infrastructure lets us serve smaller engagements at price points that work for TA budgets — without compromising on the team depth involved. Borrowers and grantees get the productivity of our full toolkit applied to their specific situations.
 
 ### Outcome data your funders want to see
 Every TA engagement produces structured outcome documentation — what was implemented, what changed, what's measurable. Designed to feed directly into your impact reporting, CRA documentation, foundation reports, or program-level outcome dashboards.

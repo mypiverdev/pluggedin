@@ -51,20 +51,16 @@ Four signals on off-white background. No icons. Navy bold label, slate sub-text.
 ```ts
 const signals = [
   {
-    label: 'Senior practitioners do the work',
+    label: 'Practitioners and operators across finance, technology, and strategy.',
     sub: 'The people you meet are the people who deliver',
   },
   {
-    label: 'AI accelerates, never decides',
-    sub: 'Judgment stays human, always',
+    label: 'A team for every layer — leaders, practitioners, support — backed by a deep specialist network.',
+    sub: 'Right-sized depth for what the engagement actually requires',
   },
   {
-    label: 'Your data stays yours',
-    sub: 'Enterprise tooling, zero data retention, no training on your information',
-  },
-  {
-    label: 'Productized engagements',
-    sub: 'Clear scope, clear price, clear outcomes',
+    label: 'Modern delivery infrastructure — current tooling, automation, and a documented method.',
+    sub: 'Built-in productivity without compromising accountability',
   },
 ]
 ```
@@ -120,8 +116,8 @@ Every business has its own gravity. The leadership team of a mid-market manufact
 **Four cards in 2×2 grid (pull from `content/audiences.ts`):**
 
 ### For Enterprises
-**Headline:** Senior depth without the layered hierarchy.
-**Blurb:** You're running a complex organization through a meaningful change — a transformation, a transaction, a technology overhaul, an AI adoption push. You need senior practitioners who can sit at the table with your executives and stay through delivery.
+**Headline:** Practitioner depth without the layered hierarchy.
+**Blurb:** You're running a complex organization through a meaningful change — a transformation, a transaction, a technology overhaul, an AI adoption push. You need practitioner teams who can sit at the table with your executives and stay through delivery.
 **CTA:** For Enterprises → `/who-we-serve/enterprises`
 
 ### For Growing Businesses
@@ -152,8 +148,8 @@ Built for the way work actually gets done now.
 
 **Three columns:**
 
-### Senior Practitioners, Accessible
-The senior people you meet in the first conversation are the senior people who deliver the work. No bait and switch. No layered teams pushing decisions up a chain you can't see. Direct access by structural design — because that's how good work happens.
+### Direct access to the team that delivers
+The team you meet in the first conversation is the team that delivers the work — engagement letter names every practitioner involved. No bait and switch. No layered teams pushing decisions up a chain you can't see. Direct access by structural design — because that's how good work happens.
 
 ### Productized Engagements
 We publish scope and price ranges for the engagements that can be productized — sprints, audits, foundation work, investor-ready packages. You know what you're getting before the call. The custom work stays custom; the rest moves at the speed of decision.
@@ -217,9 +213,9 @@ What we're thinking about.
 ```ts
 const featuredArticles = [
   {
-    title: 'Two ways to work with an AI-amplified firm — and why the choice matters',
+    title: 'Two ways to work with us — and why the choice matters',
     eyebrow: 'AI Strategy',
-    href: '/insights/two-ways-to-work-with-an-ai-amplified-firm',
+    href: '/insights/two-ways-to-work-with-us',
   },
   {
     title: 'Why most CDFI technical assistance falls short — and what implementation-grade TA actually looks like',

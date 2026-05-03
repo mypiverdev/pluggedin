@@ -111,7 +111,7 @@ The close is late. The numbers don't tie. The auditor has questions you don't ha
 - Investor reporting build-out for funded businesses
 - KPI architecture — defining the metrics that actually drive the business
 - Strategic finance support — pricing analysis, unit economics, capital allocation modeling
-- AI-assisted scenario modeling — using our AI-amplified delivery to run dramatically more scenarios than is feasible by hand
+- AI-assisted scenario modeling — running dramatically more scenarios than is feasible by hand
 
 **When to engage us in this sub-area:**
 Planning is reactive instead of strategic. Your forecast is consistently wrong. Your board is asking for a level of FP&A you don't yet produce. You need unit economics analysis to defend a pricing change or a capital decision. You're entering a transaction and the diligence team is asking for forward-looking models you don't have.

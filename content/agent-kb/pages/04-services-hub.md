@@ -25,10 +25,10 @@ export const metadata = {
 ## Section 1 — Hero
 
 **Headline:**
-Senior leadership across the work that crosses functions.
+Three offices. One firm.
 
 **Sub-headline:**
-Most consequential work doesn't stay neatly inside finance, technology, or strategy. PluggedIn delivers across the boundary, with the same senior team holding the integration. When an engagement crosses functions, the handoff happens inside the firm — not between vendors.
+PluggedIn covers finance, technology, and strategy as three connected practices. Whatever the question — a finance system that's hit its ceiling, a technology stack that needs to scale, a transition that has to land — practitioner teams move across the offices when the work crosses functions.
 
 **Background:** Deep navy with `<HeroPattern />` at 15% opacity.
 
@@ -125,13 +125,13 @@ Every engagement at PluggedIn fits into one of three shapes. The right shape dep
 
 **Three labeled blocks:**
 
-### Project engagements
+### Project Engagement
 Defined scope, defined timeline, defined outcome. Productized where the work is repeatable, custom where it isn't. Best when the work is bounded and the deliverable is clear.
 
-### Fractional partnerships
+### Fractional Leadership
 Embedded alongside your team for the long arc. Scaling our involvement up and down as the business needs. Best when senior expertise needs to be present on an ongoing cadence but not at full-time scale.
 
-### Managed delivery
+### Full Engagement
 Operational ownership of a function or initiative, with a service-level commitment and a clear handback plan. Best when the business needs full operational coverage of a function, often temporarily.
 
 **Closing line:**
