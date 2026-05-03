@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { Suspense } from 'react'
 import Image from 'next/image'
 import { HeroMotion } from '@/components/brand/HeroMotion'
 import { Section } from '@/components/ui/Section'
@@ -8,6 +9,40 @@ import { Lede } from '@/components/ui/Lede'
 import { CTABlock } from '@/components/shared/CTABlock'
 import { InsightsTagFilter } from '@/components/shared/InsightsTagFilter'
 import { getAllInsights, getAllTags } from '@/lib/insights'
+
+/**
+ * Skeleton shown while InsightsTagFilter (which reads useSearchParams) hydrates.
+ * Keeps the section height stable so the page doesn't jump on load.
+ */
+function ArticleListingSkeleton() {
+  return (
+    <div aria-hidden="true">
+      {/* Chip row skeleton */}
+      <div className="flex gap-2 mb-10 overflow-x-auto pb-2 sm:pb-0 sm:flex-wrap">
+        {Array.from({ length: 7 }).map((_, i) => (
+          <div
+            key={i}
+            className="flex-shrink-0 h-9 rounded-full bg-navy/10 animate-pulse"
+            style={{ width: `${60 + (i % 3) * 20}px` }}
+          />
+        ))}
+      </div>
+      {/* Card grid skeleton */}
+      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {Array.from({ length: 4 }).map((_, i) => (
+          <div key={i} className="rounded-lg border border-slate-brand/20 bg-off p-6 space-y-3">
+            <div className="h-3 w-24 rounded bg-navy/10 animate-pulse" />
+            <div className="h-5 w-full rounded bg-navy/10 animate-pulse" />
+            <div className="h-5 w-3/4 rounded bg-navy/10 animate-pulse" />
+            <div className="h-3 w-16 rounded bg-navy/10 animate-pulse" />
+            <div className="h-4 w-full rounded bg-navy/10 animate-pulse" />
+            <div className="h-4 w-5/6 rounded bg-navy/10 animate-pulse" />
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
 
 export const metadata: Metadata = {
   title: 'Insights — PluggedIn Advisory',
@@ -59,9 +94,12 @@ export default function InsightsPage() {
         />
       </div>
 
-      {/* Section 2 — Article listing with tag filter */}
+      {/* Section 2 — Article listing with tag filter
+          Suspense boundary required by useSearchParams() inside InsightsTagFilter */}
       <Section variant="light">
-        <InsightsTagFilter articles={articles} allTags={allTags} />
+        <Suspense fallback={<ArticleListingSkeleton />}>
+          <InsightsTagFilter articles={articles} allTags={allTags} />
+        </Suspense>
       </Section>
 
       {/* Section 3 — Subscribe placeholder */}
