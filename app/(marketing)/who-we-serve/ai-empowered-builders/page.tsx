@@ -59,8 +59,8 @@ const differentiators = [
     body: 'Your investors, your enterprise customers, your auditors are all going to ask about your AI governance. We help you build the answer — and we lead with the same posture in our own delivery.',
   },
   {
-    title: 'Direct access to senior judgment',
-    body: 'The senior practitioner you meet in your Foundation Audit is the senior practitioner who delivers your Scale Sprint. No bait and switch. No layered teams. Founders don\'t have time for handoffs.',
+    title: 'Direct access to the team that delivers.',
+    body: 'The practitioner you meet in your Foundation Audit is the practitioner who delivers your Scale Sprint. No bait and switch. No layered teams pushing decisions up a chain you can\'t see. Founders don\'t have time for handoffs.',
   },
 ]
 

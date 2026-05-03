@@ -12,10 +12,10 @@ import { audiences } from '@/content/audiences'
 export const metadata: Metadata = {
   title: 'Who We Serve — PluggedIn Advisory',
   description:
-    'Built for leaders running real work — across distinct audiences. PluggedIn serves enterprises, growing businesses, funded businesses, and AI-empowered builders.',
+    'Four audiences. Different work. Same standard. PluggedIn serves enterprises, growing businesses, funded businesses, and AI-empowered builders.',
   openGraph: {
     title: 'Who We Serve — PluggedIn Advisory',
-    description: 'Built for leaders running real work — across distinct audiences.',
+    description: 'Four audiences. Different work. Same standard.',
     images: [{ url: '/brand/pluggedin-og-card.png', width: 1200, height: 630 }],
     type: 'website',
   },
@@ -98,16 +98,16 @@ export default function WhoWeServePage() {
         <div className="grid gap-8 sm:grid-cols-3">
           {[
             {
-              title: 'Senior practitioners do the work',
-              body: 'Across every audience, the delivery lead is named before kickoff and remains accountable for the work. The senior judgment you need most is the senior judgment you actually get.',
+              title: 'Practitioners and operators across finance, technology, and strategy.',
+              body: 'Three discrete practice offices — each with the depth for serious work in its domain. Finance, technology, and strategy as connected practices, not siloed vendors.',
             },
             {
-              title: 'Cross-functional work, single accountable team',
-              body: 'Every audience can pull finance, technology, and strategy expertise into a single engagement. Most engagements cross at least two disciplines. The integration happens inside the firm — not at your project-management overhead.',
+              title: 'A team for every layer — leaders, practitioners, support — backed by a deep specialist network.',
+              body: 'Engagements are staffed at every level the work requires. Named practitioners before kickoff. Network specialists mobilized when scope demands depth beyond the core team.',
             },
             {
-              title: 'AI in our toolkit, judgment in our chair',
-              body: 'Engagements are scoped as AI-amplified or AI-free. When AI is used, we apply approved enterprise data controls, retention disabled where the tool allows, and no client data used for model training where contractually covered. Same senior practitioners either way.',
+              title: 'Modern delivery infrastructure — current tooling, automation, and a documented method.',
+              body: 'We maintain an active R&D cadence on delivery tooling and methods. What we use is documented and governed. See our AI Principles for how that applies to AI in delivery.',
             },
           ].map((block) => (
             <div key={block.title}>

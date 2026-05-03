@@ -19,9 +19,9 @@ export const audiences: Audience[] = [
   {
     slug: 'enterprises',
     label: 'For Enterprises',
-    headline: 'Senior depth without the layered hierarchy.',
+    headline: 'Practitioner depth without the layered hierarchy.',
     blurb:
-      "You're running a complex organization through a meaningful change — a transformation, a transaction, a technology overhaul, an AI adoption push. You need senior practitioners who can sit at the table with your executives and stay through delivery.",
+      "You're running a complex organization through a meaningful change — a transformation, a transaction, a technology overhaul, an AI adoption push. You need practitioner teams who can sit at the table with your executives and stay through delivery.",
     ctaHref: '/who-we-serve/enterprises',
     ctaLabel: 'For Enterprises',
   },
@@ -48,7 +48,7 @@ export const audiences: Audience[] = [
     label: 'For AI-Empowered Builders',
     headline: 'You built it with AI. Now prepare it for what comes next.',
     blurb:
-      "You built fast with Cursor, Bolt, Lovable, Claude Code, or Replit Agent. Now prepare for users, security review, capital diligence, and enterprise expectations. We don't replace your AI tooling. We add the senior judgment that lets what you've built handle production scale.",
+      "You built fast with Cursor, Bolt, Lovable, Claude Code, or Replit Agent. Now prepare for users, security review, capital diligence, and enterprise expectations. We don't replace your AI tooling. We add the practitioner judgment that lets what you've built handle production scale.",
     ctaHref: '/who-we-serve/ai-empowered-builders',
     ctaLabel: 'For AI-Empowered Builders',
   },

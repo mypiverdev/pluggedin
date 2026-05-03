@@ -43,7 +43,7 @@ export function Footer() {
 
         {/* Sub-tagline — 60% opacity, smaller */}
         <p className="text-center text-xs text-off/60 mb-10">
-          Three practices across finance, technology, and strategy.
+          Embedded advisory across finance, technology, and strategy.
         </p>
 
         {/* Microsoft Partner badge slot — placeholder until badge SVG/PNG is approved */}

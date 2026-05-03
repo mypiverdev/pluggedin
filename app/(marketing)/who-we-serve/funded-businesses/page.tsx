@@ -59,8 +59,8 @@ const differentiators = [
     body: 'The same senior practitioners who serve our enterprise and mid-market clients deliver our TA work. Scoped to the size, complexity, and budget of your borrower portfolio — not diluted or junior-staffed. Borrowers get senior expertise they couldn\'t otherwise afford.',
   },
   {
-    title: 'AI-amplified delivery, controlled cost',
-    body: 'Our delivery model lets us serve smaller engagements at price points that work for TA budgets — without compromising on the senior expertise involved. When AI is permitted by the contract, we use approved enterprise data controls, retention disabled where the tool allows, and no client data used for model training where contractually covered. AI-free delivery is available when required by funder or program rules.',
+    title: 'Modern delivery infrastructure, controlled cost.',
+    body: 'Our modern delivery infrastructure lets us serve smaller engagements at price points that work for TA budgets — without compromising on the team depth involved. Borrowers and grantees get the productivity of our full toolkit applied to their specific situations. AI-free delivery is available when required by funder or program rules.',
   },
   {
     title: 'Outcome data your funders want to see',

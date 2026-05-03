@@ -11,10 +11,10 @@ import { AnimatedGrid } from '@/components/ui/AnimatedGrid'
  */
 const featuredArticles = [
   {
-    slug: 'two-ways-to-work-with-an-ai-amplified-firm',
+    slug: 'two-ways-to-work-with-us',
     eyebrow: 'AI Strategy',
-    title: 'Two ways to work with an AI-amplified firm — and why the choice matters',
-    href: '/insights/two-ways-to-work-with-an-ai-amplified-firm',
+    title: 'AI-Amplified or AI-Free: two delivery modes, one standard',
+    href: '/insights/two-ways-to-work-with-us',
     readTime: '7 min read',
   },
   {

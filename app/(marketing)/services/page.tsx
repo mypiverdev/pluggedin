@@ -23,15 +23,15 @@ export const metadata: Metadata = {
 
 const engagementShapes = [
   {
-    title: 'Project engagements',
+    title: 'Project Engagement',
     body: "Defined scope, defined timeline, defined outcome. Productized where the work is repeatable, custom where it isn't. Best when the work is bounded and the deliverable is clear.",
   },
   {
-    title: 'Fractional partnerships',
+    title: 'Fractional Leadership',
     body: "Embedded alongside your team for the long arc. Scaling our involvement up and down as the business needs. Best when senior expertise needs to be present on an ongoing cadence but not at full-time scale.",
   },
   {
-    title: 'Managed delivery',
+    title: 'Full Engagement',
     body: 'Operational ownership of a function or initiative, with a service-level commitment and a clear handback plan. Best when the business needs full operational coverage of a function, often temporarily.',
   },
 ]
@@ -48,10 +48,10 @@ export default function ServicesPage() {
                 Three practices. Three engagement shapes.
               </Heading>
               <Lede color="light" className="max-w-2xl">
-                PluggedIn operates discrete practices — Office of the CFO, Office of the CIO, and
-                Office of Strategy &amp; Transformation — across project engagements, fractional
-                leadership, and full operational ownership. The right team for the work, at every
-                level the work demands.
+                PluggedIn covers finance, technology, and strategy as three connected practices.
+                Whatever the question — a finance system that&apos;s hit its ceiling, a technology
+                stack that needs to scale, a transition that has to land — practitioner teams move
+                across the offices when the work crosses functions.
               </Lede>
             </div>
             <HeroMotion variant="services" />
@@ -121,9 +121,9 @@ export default function ServicesPage() {
           ))}
         </div>
         <p className="text-body text-muted mt-10 max-w-2xl">
-          Most of our engagements settle into one shape, then evolve. A project sometimes becomes a
-          fractional partnership. A fractional partnership sometimes graduates into managed delivery.
-          We adjust as the work tells us to.
+          Most of our engagements settle into one shape, then evolve. A Project Engagement sometimes
+          becomes a Fractional Leadership arrangement. A Fractional Leadership arrangement sometimes
+          graduates into a Full Engagement. We adjust as the work tells us to.
         </p>
       </Section>
 

@@ -6,8 +6,8 @@ import { AnimatedGrid } from '@/components/ui/AnimatedGrid'
 
 const pillars = [
   {
-    title: 'Senior Practitioners, Accessible',
-    body: 'The senior people you meet in the first conversation are the senior people who deliver the work. Direct access to senior judgment is built into the engagement model.',
+    title: 'Direct access to the team that delivers.',
+    body: 'The team you meet in the first conversation is the team that delivers the work — engagement letter names every practitioner involved. No bait and switch. No layered teams pushing decisions up a chain you can\'t see.',
   },
   {
     title: 'Productized Engagements',

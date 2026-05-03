@@ -52,19 +52,19 @@ const triggers = [
 const differentiators = [
   {
     title: 'Cross-functional work, single accountable team',
-    body: 'When an engagement requires both finance and technology leadership — ERP selections that reshape the finance function, AI adoptions that change the operating model, security investments that gate enterprise contracts — the same senior team holds the integration. No second vendor to onboard mid-engagement, no coordination overhead between disciplines, one accountable lead.',
+    body: 'When an engagement requires both finance and technology leadership — ERP selections that reshape the finance function, AI adoptions that change the operating model, security investments that gate enterprise contracts — the same practitioner team holds the integration. No second vendor to onboard mid-engagement, no coordination overhead between disciplines, one accountable lead.',
   },
   {
-    title: 'Senior practitioners, not junior teams with senior sales',
-    body: 'The senior practitioner involved in scoping remains accountable through delivery, with the delivery team named before kickoff. Direct access to senior judgment is structural, not optional.',
+    title: 'Direct access to the team that delivers.',
+    body: 'The practitioner involved in scoping remains accountable through delivery, with the delivery team named before kickoff. No bait and switch. No junior team under a senior brand.',
   },
   {
     title: 'Defined scopes, transparent contracts',
     body: 'For the work that can be productized — close optimization, ERP selection, SOC 2 readiness, cap table cleanup — we set scope and price together at the start of the engagement, in writing. You know what you\'re getting before the work begins. Custom work stays custom; the rest moves at the speed of decision.',
   },
   {
-    title: 'AI-amplified, human-led',
-    body: 'Our delivery model lets us serve growing businesses with senior practitioner work at price points that fit your scale. AI handles document review, scenario modeling, and first-draft analysis. Senior practitioners hold every meaningful decision. AI work uses approved enterprise data controls, retention disabled where the tool allows, and no client data used for model training where contractually covered.',
+    title: 'Modern delivery, with judgment in the chair.',
+    body: 'Our delivery model lets us serve growing businesses with practitioner work at price points that fit your scale. AI handles document review, scenario modeling, and first-draft analysis — under documented data controls, with practitioners holding every meaningful decision. AI-free delivery is available on request.',
   },
 ]
 
@@ -282,7 +282,7 @@ export default function GrowingBusinessesPage() {
               <h3 className="text-heading-md font-semibold text-ink mb-2">{d.title}</h3>
               <p className="text-body text-muted">
                 {d.body}{' '}
-                {d.title === 'AI-amplified, human-led' && (
+                {d.title === 'Modern delivery, with judgment in the chair.' && (
                   <Link href="/ai-principles" className="text-teal hover:underline">
                     See our AI Principles.
                   </Link>

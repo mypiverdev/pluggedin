@@ -11,11 +11,11 @@ import { CTABlock } from '@/components/shared/CTABlock'
 export const metadata: Metadata = {
   title: 'Strategy, Transformation, and Risk Advisory — PluggedIn Advisory',
   description:
-    'Senior strategic advisory, transformation program leadership, enterprise risk management, and operating model redesign for mid-market businesses and enterprises. Embedded senior practitioners with delivery accountability.',
+    'Strategic advisory, transformation program leadership, enterprise risk management, and operating model redesign for mid-market businesses and enterprises. Embedded practitioner teams with delivery accountability.',
   openGraph: {
     title: 'Office of Strategy & Transformation — PluggedIn Advisory',
     description:
-      'Senior strategic advisory, transformation leadership, risk management, and operating model redesign — with delivery fluency.',
+      'Strategic advisory, transformation leadership, risk management, and operating model redesign — with delivery fluency.',
     images: [{ url: '/brand/pluggedin-og-card.png', width: 1200, height: 630 }],
     type: 'website',
   },
@@ -178,7 +178,7 @@ export default function StrategyTransformationPage() {
             <p>
               The structural difference: cross-functional engagements stay inside the firm. Strategy
               &amp; Transformation work that pulls in finance or technology does so with the same
-              senior team, fewer handoffs, a named accountable lead, and explicit scope boundaries
+              practitioner team, fewer handoffs, a named accountable lead, and explicit scope boundaries
               — not by adding a second vendor mid-engagement.
             </p>
           </div>
@@ -211,7 +211,7 @@ export default function StrategyTransformationPage() {
             },
             {
               title: 'Fractional Leadership',
-              body: 'Senior practitioner embedded into your leadership cadence on an ongoing basis. Common for strategic advisory, ongoing risk oversight, and long-arc transformation guidance.',
+              body: 'Practitioner embedded into your leadership cadence on an ongoing basis. Common for strategic advisory, ongoing risk oversight, and long-arc transformation guidance.',
             },
             {
               title: 'Full Engagement',

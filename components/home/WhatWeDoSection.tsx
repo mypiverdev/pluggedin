@@ -18,8 +18,7 @@ export function WhatWeDoSection() {
         Three offices. One firm. The full picture.
       </Heading>
       <p className="text-body text-muted max-w-2xl mb-12">
-        Finance decisions create system requirements; system limits shape operating choices.
-        We handle those dependencies in one engagement when the work requires it.
+        Most firms make you choose between strategic advisors and the people who execute. We don&apos;t. PluggedIn covers finance, technology, and strategy as three discrete practices — connected by shared talent, methodology, and a documented delivery method when the work crosses functions.
       </p>
 
       <AnimatedGrid className="gap-6 sm:grid-cols-2 lg:grid-cols-3">

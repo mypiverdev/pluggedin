@@ -13,10 +13,10 @@ import type { FAQItem } from '@/components/shared/FAQAccordion'
 export const metadata: Metadata = {
   title: 'For Enterprises — PluggedIn Advisory',
   description:
-    'Senior practitioners embedded in your transformations, transactions, and AI adoption work — without the layered hierarchy or post-PE drift of legacy firms.',
+    'Practitioner teams embedded in your transformations, transactions, and AI adoption work — without the layered hierarchy of legacy firms.',
   openGraph: {
     title: 'For Enterprises — PluggedIn Advisory',
-    description: 'Senior depth without the layered hierarchy.',
+    description: 'Practitioner depth without the layered hierarchy.',
     images: [{ url: '/brand/pluggedin-og-card.png', width: 1200, height: 630 }],
     type: 'website',
   },
@@ -51,15 +51,15 @@ const triggers = [
 
 const differentiators = [
   {
-    title: 'Senior depth without the layered hierarchy',
-    body: 'The senior practitioner you meet in the first conversation is the senior practitioner who delivers. Engagements aren\'t staffed with a senior partner up front and junior consultants for the duration. Direct access to senior judgment is structural, not negotiable.',
+    title: 'Practitioner depth without the layered hierarchy',
+    body: 'The team you meet in the first conversation is the team that delivers. Engagements aren\'t staffed with a partner up front and junior consultants for the duration. Direct access to practitioner judgment is structural, not negotiable.',
   },
   {
     title: 'Cross-functional work, single accountable team',
-    body: 'Most enterprise initiatives cross finance, technology, and strategy. A transformation needs financial impact modeling, system implementation, and operating model redesign together. We deliver the cross-functional work in a single engagement, with the same senior team holding the integration. No multi-vendor coordination overhead, no scope-of-work gaps where the disciplines meet.',
+    body: 'Most enterprise initiatives cross finance, technology, and strategy. A transformation needs financial impact modeling, system implementation, and operating model redesign together. We deliver the cross-functional work in a single engagement, with the same team holding the integration. No multi-vendor coordination overhead, no scope-of-work gaps where the disciplines meet.',
   },
   {
-    title: 'AI-amplified delivery, transparent governance',
+    title: 'Modern delivery infrastructure, transparent governance',
     body: 'Our practitioners use approved enterprise AI tools under documented data controls, with retention disabled where the tool allows and no client data used for model training where contractually covered. We can deliver in AI-Free mode for engagements where regulatory caution or internal policy calls for it.',
   },
   {
@@ -68,21 +68,21 @@ const differentiators = [
   },
   {
     title: 'Practitioner culture, not partner culture',
-    body: 'The biggest complaints we hear from enterprise leaders about their existing firms: layered teams, partner drift after PE acquisitions, junior staffing under senior pricing, junior decisions escalating up a chain the client can\'t see. We\'re built deliberately the other way. Senior practitioners do the work. Always.',
+    body: 'The biggest complaints we hear from enterprise leaders about their existing firms: layered teams, partner drift after PE acquisitions, junior staffing under senior pricing, decisions escalating up a chain the client can\'t see. We\'re built deliberately the other way. Practitioner teams do the work — at every level the engagement requires.',
   },
 ]
 
 const engagementShapes = [
   {
-    title: 'Strategic Project Engagements',
-    meta: 'Defined scope. Defined timeline. Senior team.',
+    title: 'Project Engagement',
+    meta: 'Defined scope. Defined timeline. Named team.',
     body: 'Specific work bounded in scope and time. Common engagements include transformation execution recovery, transaction support (pre-deal, deal, integration), ERP or financial systems implementation oversight, AI adoption strategy and governance build, regulatory readiness programs, pre-IPO finance and operations build, cybersecurity posture and SOC 2 / ISO programs, and operating model redesign.',
     best: 'Discrete strategic initiatives where the deliverable and timeline are clear.',
   },
   {
     title: 'Fractional Leadership',
     meta: 'Multi-quarter to multi-year fractional engagement, scaled to the role.',
-    body: 'A senior practitioner embedded into your leadership cadence in a defined capacity. Common configurations: embedded Office of the CFO partner, embedded Office of the CIO partner for strategic technology guidance and vendor oversight, embedded Office of Strategy partner for planning cycles and M&A pipeline, combined finance + technology partnership, and interim leadership during a transition or search.',
+    body: 'A practitioner embedded into your leadership cadence in a defined capacity. Common configurations: embedded Office of the CFO partner, embedded Office of the CIO partner for strategic technology guidance and vendor oversight, embedded Office of Strategy partner for planning cycles and M&A pipeline, combined finance + technology partnership, and interim leadership during a transition or search.',
     best: 'Enterprise functions that need ongoing senior depth without a permanent hire — or transitional periods requiring senior interim leadership.',
   },
   {
@@ -104,7 +104,7 @@ const trustBlocks = [
   },
   {
     title: 'Security posture',
-    body: 'We can provide documentation of relevant internal controls, AI tooling configurations, and access management practices during diligence.',
+    body: 'Internal security practices follow SOC 2 control families. Formal SOC 2 attestation is in progress. We can provide documentation of relevant internal controls, AI tooling configurations, and access management practices during diligence.',
   },
   {
     title: 'Insurance and liability',
@@ -169,12 +169,12 @@ export default function EnterprisesPage() {
             <div>
               <Eyebrow color="light">FOR ENTERPRISES</Eyebrow>
               <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-                Senior depth without the layered hierarchy.
+                Practitioner depth without the layered hierarchy.
               </Heading>
               <Lede color="light" className="max-w-2xl">
                 PluggedIn partners with enterprise leaders running complex organizations through
-                transformations, transactions, technology overhauls, and AI adoption. Senior
-                practitioners sit at the table with your executives — and stay through delivery.
+                transformations, transactions, technology overhauls, and AI adoption. Practitioner
+                teams sit at the table with your executives — and stay through delivery.
               </Lede>
               <div className="flex flex-wrap gap-4 mt-8">
                 <Link
@@ -231,7 +231,7 @@ export default function EnterprisesPage() {
               <h3 className="text-heading-md font-semibold text-ink mb-2">{d.title}</h3>
               <p className="text-body text-muted">
                 {d.body}{' '}
-                {d.title === 'AI-amplified delivery, transparent governance' && (
+                {d.title === 'Modern delivery infrastructure, transparent governance' && (
                   <Link href="/ai-principles" className="text-teal hover:underline">
                     See our AI Principles.
                   </Link>

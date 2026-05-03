@@ -11,7 +11,7 @@ import { CTABlock } from '@/components/shared/CTABlock'
 export const metadata: Metadata = {
   title: 'Fractional CIO, CISO, and Embedded Technology Leadership — PluggedIn Advisory',
   description:
-    'Fractional CIO, fractional CISO, ERP selection, security and SOC 2 readiness, IT operations, software engineering, and AI adoption — embedded senior technology leadership for growing businesses and enterprises.',
+    'Fractional CIO, fractional CISO, ERP selection, security and SOC 2 readiness, IT operations, software engineering, and AI adoption — embedded technology leadership for growing businesses and enterprises.',
   openGraph: {
     title: 'Office of the CIO — PluggedIn Advisory',
     description:
@@ -77,7 +77,7 @@ export default function OfficeCIOPage() {
             <p>
               We organize the Office of the CIO around delivery. Architecture, security, IT
               operations, product engineering, and AI adoption — all five disciplines staffed with
-              senior practitioners who can advise and build. The strategy and the build come from the
+              practitioners who can advise and build. The strategy and the build come from the
               same team. The accountability stays with one firm.
             </p>
             <p>
@@ -175,7 +175,7 @@ export default function OfficeCIOPage() {
             </p>
             <p>
               We work in other clouds too — AWS, Google Cloud, hybrid environments — and our network
-              includes senior practitioners with deep depth in those ecosystems. But we don&apos;t
+              includes practitioners with deep depth in those ecosystems. But we don&apos;t
               pretend to be vendor-agnostic for the sake of being agnostic. If your business runs on
               Microsoft, that&apos;s where we&apos;ll deliver our deepest work. If it doesn&apos;t,
               we&apos;ll be honest about which parts of our stack fluency apply and which
@@ -196,12 +196,12 @@ export default function OfficeCIOPage() {
             <p>
               Most Office of the CIO engagements run alongside existing technology functions —
               internal IT teams, external systems integrators, software vendors, managed services
-              providers, and other advisory firms. We add senior depth where it&apos;s missing; we
+              providers, and other advisory firms. We add practitioner depth where it&apos;s missing; we
               don&apos;t try to displace working relationships.
             </p>
             <p>
               Common configurations include working alongside an internal IT director who needs
-              senior strategic partnership, partnering with a systems integrator on an implementation
+              practitioner partnership on a specific initiative, partnering with a systems integrator on an implementation
               while we hold the business-side accountability, taking over from a managed services
               provider that isn&apos;t performing, or co-leading an AI initiative with internal
               product or engineering teams.
@@ -241,7 +241,7 @@ export default function OfficeCIOPage() {
             },
             {
               title: 'Fractional Leadership',
-              body: 'Senior practitioner embedded into your technology leadership cadence. Common configurations include fractional CIO, fractional CTO, fractional CISO, or combined fractional CIO+CISO.',
+              body: 'Practitioner embedded into your technology leadership cadence. Common configurations include fractional CIO, fractional CTO, fractional CISO, or combined fractional CIO+CISO.',
             },
             {
               title: 'Full Engagement',

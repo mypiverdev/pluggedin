@@ -14,7 +14,7 @@ import { Button } from '@/components/ui/Button'
 export const metadata: Metadata = {
   title: 'About — PluggedIn Advisory',
   description:
-    'PluggedIn Advisory is an embedded advisory firm. Senior human expertise, amplified by intelligent technology, delivered without the overhead of legacy firms.',
+    'PluggedIn Advisory is an embedded advisory firm. Practitioner teams across finance, technology, and strategy — backed by a deep specialist network and modern delivery infrastructure.',
   openGraph: {
     title: 'About — PluggedIn Advisory',
     description: 'Embedded advisory across finance, technology, and strategy.',
@@ -26,18 +26,18 @@ export const metadata: Metadata = {
 const standards = [
   {
     number: 1,
-    title: 'The right team does the work. At every level.',
-    body: 'From senior leadership through operational delivery, the people in your engagement are the people who own it. No bait and switch. No layered teams shielded from the work. The team you meet at scoping is the team that closes the engagement.',
+    title: 'Practitioners and operators across finance, technology, and strategy.',
+    body: 'Three discrete practice offices, connected by shared talent, methodology, and delivery accountability. The work starts where you need it and moves across offices when the engagement demands.',
   },
   {
     number: 2,
-    title: 'AI in our toolkit, judgment in our chair.',
-    body: "AI accelerates the work. Humans decide. Your data stays in enterprise environments configured for zero retention. We're explicit about where AI is used and where it isn't.",
+    title: 'A team for every layer — leaders, practitioners, support — backed by a deep specialist network.',
+    body: 'Engagements are staffed at every level the work requires, with named practitioners before kickoff and network specialists mobilized when scope demands depth beyond the core team.',
   },
   {
     number: 3,
-    title: 'Outcome over hours.',
-    body: "We scope and price every engagement after the discovery call — outcome and scope, not timesheets. You know what you're getting in writing before the work begins.",
+    title: 'Modern delivery infrastructure — current tooling, automation, and a documented method.',
+    body: 'We maintain an internal R&D cadence on tooling, delivery methods, and platform changes. What we use in delivery is documented, governed, and current — not legacy by default.',
   },
 ]
 
@@ -49,12 +49,11 @@ export default function AboutPage() {
         <HeroVideo src="/video/hero-blue-particles.mp4" overlayOpacity={0.74} />
         <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
           <Heading variant="h1" color="light" className="mb-6 max-w-2xl">
-            We advise. We build. We run.
+            Built to do the work.
           </Heading>
           <Lede color="light" className="max-w-2xl">
-            PluggedIn Advisory operates three practices — finance, technology, strategy — in three
-            engagement shapes from project to fractional to full operational ownership. The right
-            team at every level. Modern delivery infrastructure built in.
+            An embedded advisory firm built around three offices — finance, technology, and strategy
+            — delivered by practitioner teams with the depth to advise, build, and run.
           </Lede>
         </div>
       </section>
@@ -64,26 +63,25 @@ export default function AboutPage() {
         <div className="max-w-prose mx-auto">
           <Eyebrow>OUR PHILOSOPHY</Eyebrow>
           <Heading variant="h2" className="mb-8">
-            Advise. Build. Run. In that order.
+            How we work.
           </Heading>
           <div className="space-y-5 text-body text-muted">
             <p>
-              We believe the best professional services work happens at the intersection of two
-              things that most firms still keep separate — deep human judgment and modern intelligent
-              tooling. The firms above us in size are too institutional to move quickly with AI. The
-              firms beside us in scale are mostly choosing one side or the other. We chose to do
-              both, deliberately and from day one.
+              We believe the best professional services work happens when domain expertise, the
+              right team at every layer, and modern delivery infrastructure show up together. The
+              firms above us in size are too institutional to move fast. The firms beside us in
+              scale are mostly choosing one capability at a time. We chose to do all three,
+              deliberately and from day one.
             </p>
             <p>
-              What that looks like in practice: senior practitioners hold every decision. AI handles
-              the parts of the work where speed, pattern-matching, and scale matter more than
-              judgment — document review, scenario modeling, first-draft analysis, code analysis,
-              research synthesis. The line between the two is drawn intentionally, communicated
-              clearly, and never crossed without you knowing.
+              What that looks like in practice: practitioner teams hold every decision. Modern
+              delivery infrastructure — including AI tooling under documented governance —
+              accelerates the parts of the work where speed, pattern-matching, and scale matter
+              more than judgment. The line between what the tools do and what the practitioners
+              decide is drawn intentionally, communicated clearly, and never crossed without you
+              knowing.
             </p>
             <p>
-              We don&apos;t think this is a temporary configuration. We think it&apos;s how good
-              professional services work will be done from now on. We built the firm around it.
               That&apos;s what we mean when we say we plug into the system and make it work.
             </p>
           </div>
@@ -108,7 +106,7 @@ export default function AboutPage() {
           <div className="space-y-6">
             <div>
               <div className="w-8 h-px bg-teal mb-3" aria-hidden="true" />
-              <h3 className="text-heading-md font-semibold text-ink mb-2">Project engagements</h3>
+              <h3 className="text-heading-md font-semibold text-ink mb-2">Project Engagement</h3>
               <p className="text-body text-muted">
                 Defined scope, defined timeline, defined outcome. Productized where the work is
                 repeatable, custom where it isn&apos;t.
@@ -117,7 +115,7 @@ export default function AboutPage() {
             <div>
               <div className="w-8 h-px bg-teal mb-3" aria-hidden="true" />
               <h3 className="text-heading-md font-semibold text-ink mb-2">
-                Fractional partnerships
+                Fractional Leadership
               </h3>
               <p className="text-body text-muted">
                 Embedded alongside your team for the long arc, scaling our involvement up and down
@@ -126,7 +124,7 @@ export default function AboutPage() {
             </div>
             <div>
               <div className="w-8 h-px bg-teal mb-3" aria-hidden="true" />
-              <h3 className="text-heading-md font-semibold text-ink mb-2">Managed delivery</h3>
+              <h3 className="text-heading-md font-semibold text-ink mb-2">Full Engagement</h3>
               <p className="text-body text-muted">
                 Operational ownership of a function, with a service-level commitment and a clear
                 handback plan when you&apos;re ready.
@@ -164,7 +162,7 @@ export default function AboutPage() {
             <div>
               <div className="w-8 h-px bg-teal mb-3" aria-hidden="true" />
               <h3 className="text-heading-md font-semibold text-ink mb-2">
-                What&apos;s actually working in AI delivery.
+                What&apos;s actually working in modern delivery.
               </h3>
               <p className="text-body text-muted">
                 The space is moving fast. The tooling that produces real practitioner uplift in a
@@ -322,12 +320,14 @@ export default function AboutPage() {
           <Eyebrow>MEMBERSHIPS AND RECOGNITION</Eyebrow>
           {/* Implementation note: build this section to render badges as a horizontal
               logo strip when added. For launch, render as muted-text paragraph.
-              Internal status: Microsoft Partner badge pending approval; SOC 2 readiness
-              program active; industry associations to be listed as confirmed. */}
+              accede.dev is the first active partner badge (verified).
+              Microsoft Partner badge pending approval; SOC 2 readiness program active;
+              industry associations listed as confirmed. */}
           <p className="text-body text-muted">
-            Microsoft Partner status pending approval. SOC 2 readiness program in progress.
-            Industry associations across financial services, technical assistance, and AI delivery
-            listed as confirmed during contracting.
+            Accede — Technology Partner <em>(active)</em>. Microsoft Partner{' '}
+            <em>(badge once approved)</em>. SOC 2 readiness program <em>(in progress)</em>.
+            Active membership in industry associations supporting our work in financial services,
+            energy, technical assistance, and AI delivery <em>(populated as confirmed)</em>.
           </p>
         </div>
       </Section>

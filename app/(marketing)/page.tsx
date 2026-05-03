@@ -14,11 +14,11 @@ import { SectionDivider } from '@/components/ui/SectionDivider'
 export const metadata: Metadata = {
   title: 'PluggedIn Advisory — Advise. Build. Run.',
   description:
-    'Office of the CFO, Office of the CIO, Office of Strategy & Transformation. Three engagement shapes — project, fractional leadership, full operational ownership. The right team at every level, modern delivery infrastructure built in.',
+    'Embedded advisory across finance, technology, and strategy. Practitioner teams that do the work, with modern delivery infrastructure under the hood.',
   openGraph: {
     title: 'PluggedIn Advisory — Advise. Build. Run.',
     description:
-      'Three practices across finance, technology, and strategy in three engagement shapes — project, fractional, full operational ownership.',
+      'Embedded advisory across finance, technology, and strategy. Practitioner teams that do the work, with modern delivery infrastructure under the hood.',
     images: [{ url: '/brand/pluggedin-og-card.png', width: 1200, height: 630 }],
     type: 'website',
   },

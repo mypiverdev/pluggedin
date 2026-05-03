@@ -11,7 +11,7 @@ import { CTABlock } from '@/components/shared/CTABlock'
 export const metadata: Metadata = {
   title: 'Fractional CFO and Embedded Finance Leadership — PluggedIn Advisory',
   description:
-    'Fractional CFO, controllership, FP&A, treasury, and transaction support for growing businesses and enterprises. Embedded senior finance practitioners — not junior teams under senior brand names.',
+    'Fractional CFO, controllership, FP&A, treasury, and transaction support for growing businesses and enterprises. Practitioner teams embedded in your finance function — named on the engagement letter before kickoff.',
   openGraph: {
     title: 'Office of the CFO — PluggedIn Advisory',
     description:
@@ -170,13 +170,13 @@ export default function OfficeCFOPage() {
             <p>
               Almost every Office of the CFO engagement runs alongside an existing finance team —
               even if that team is just a CEO, a bookkeeper, and an outside accountant. We add
-              senior depth where it&apos;s missing; we don&apos;t displace people who are doing good
+              practitioner depth where it&apos;s missing; we don&apos;t displace people who are doing good
               work.
             </p>
             <p>
               Most engagements include some combination of: working with an existing CFO who needs
-              senior partnership on a specific initiative, mentoring a controller who&apos;s grown
-              into the role and needs senior reinforcement, partnering with an outside accountant who
+              practitioner partnership on a specific initiative, mentoring a controller who&apos;s grown
+              into the role and needs practitioner reinforcement, partnering with an outside accountant who
               handles taxes but isn&apos;t running strategic finance, and supporting an internal team
               that&apos;s competent but understaffed.
             </p>
@@ -215,7 +215,7 @@ export default function OfficeCFOPage() {
             },
             {
               title: 'Fractional Leadership',
-              body: 'Senior practitioner embedded into your finance leadership cadence on an ongoing basis. Scales with the business. Same practitioner over time.',
+              body: 'Practitioner embedded into your finance leadership cadence on an ongoing basis. Scales with the business. Same practitioner over time.',
             },
             {
               title: 'Full Engagement',
