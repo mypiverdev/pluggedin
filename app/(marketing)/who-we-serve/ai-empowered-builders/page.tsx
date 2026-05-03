@@ -29,30 +29,30 @@ const walls = [
   },
   {
     title: 'The capital wall',
-    body: 'You\'re raising. The investors who liked the demo are now asking about cap table cleanliness, financial controls, IP ownership of AI-generated code, and unit economics. The questions you can\'t answer are the questions that decide the round.',
+    body: "You're raising. The investors who liked the demo are now asking about cap table cleanliness, financial controls, IP ownership of AI-generated code, and unit economics. The questions you can't answer are the questions that decide the round.",
   },
   {
     title: 'The scale wall',
-    body: 'The product works at 100 users. At 1,000, the seams are showing. Edge cases your AI agent didn\'t anticipate are surfacing. Performance is uneven. Reliability is becoming a brand risk. You need senior engineering judgment without giving up the velocity AI gave you.',
+    body: "The product works at 100 users. At 1,000, the seams are showing. Edge cases your AI agent didn't anticipate are surfacing. Performance is uneven. Reliability is becoming a brand risk. You need senior engineering judgment without giving up the velocity AI gave you.",
   },
   {
     title: 'The operating wall',
-    body: 'You\'re running the business out of your head. Finance is a spreadsheet. Customer support is your inbox. Your one engineer is overloaded. The next hires are urgent but you don\'t know which roles to fill or in what order.',
+    body: "You're running the business out of your head. Finance is a spreadsheet. Customer support is your inbox. Your one engineer is overloaded. The next hires are urgent but you don't know which roles to fill or in what order.",
   },
 ]
 
 const differentiators = [
   {
     title: 'We use the same tools you do',
-    body: 'Our practitioners use Cursor, Claude Code, and the AI dev stack daily. We\'re not auditing your tooling from the outside — we\'re working in it. That\'s why we can pair effectively with your existing workflow instead of replacing it.',
+    body: "Our practitioners use Cursor, Claude Code, and the AI dev stack daily. We're not auditing your tooling from the outside — we're working in it. That's why we can pair effectively with your existing workflow instead of replacing it.",
   },
   {
-    title: 'Senior practitioners, sized to your stage',
-    body: 'Most senior advisory firms don\'t engage at your stage because the engagement size doesn\'t fit their economics. Most firms that do engage at your stage staff with junior consultants under senior brand names. Our model lets senior practitioners deliver at engagement shapes that work for AI-built businesses — scoped after the discovery call, not pulled from a price list.',
+    title: 'Practitioner depth, sized to your stage',
+    body: "Most advisory firms don't engage at your stage because the engagement size doesn't fit their economics. Most firms that do engage at your stage staff with junior people under senior brand names. Our model lets experienced practitioners deliver at engagement shapes that work for AI-built businesses — scoped after the discovery call, not pulled from a price list.",
   },
   {
     title: 'Capital network, not just delivery',
-    body: 'We work across the capital ecosystem — early-stage VCs, seed funds, angel networks, growth equity, and impact capital partners. When you\'re ready for the next round, we know who\'s actively investing in AI-native businesses and what they\'re looking for.',
+    body: "We work across the capital ecosystem — early-stage VCs, seed funds, angel networks, growth equity, and impact capital partners. When you're ready for the next round, we know who's actively investing in AI-native businesses and what they're looking for.",
   },
   {
     title: 'AI governance built in',
@@ -60,50 +60,50 @@ const differentiators = [
   },
   {
     title: 'Direct access to the team that delivers.',
-    body: 'The practitioner you meet in your Foundation Audit is the practitioner who delivers your Scale Sprint. No bait and switch. No layered teams pushing decisions up a chain you can\'t see. Founders don\'t have time for handoffs.',
+    body: "The practitioner you meet in your Foundation Audit is the practitioner who delivers your Scale Sprint. No bait and switch. No layered teams pushing decisions up a chain you can't see. You don't have time for handoffs.",
   },
 ]
 
 const faqs: FAQItem[] = [
   {
-    question: 'Will you tell my investors I had to hire help?',
+    question: "Will you tell my investors I had to hire help?",
     answer:
-      'No. Engagements are confidential. The work product is yours to share. We can support how it is described in diligence, but we do not help misrepresent who prepared it. Most investors respond positively when they learn a founder hired senior advisors at the right moment.',
+      "No. Engagements are confidential. The work product is yours to share. We can support how it is described in diligence, but we do not help misrepresent who prepared it. Most investors respond positively when they learn a founder brought in senior advisors at the right moment.",
   },
   {
     question: 'What if I just need one specific thing — not a whole sprint?',
     answer:
-      'The Foundation Audit is the smallest scoped engagement. For something narrower, our Fractional Leadership model can be sized down to a single situation or month. We\'ll tell you on the discovery call which model fits.',
+      "The Foundation Audit is the smallest scoped engagement. For something narrower, our Fractional Leadership model can be sized down to a single situation or month. We'll tell you on the discovery call which model fits.",
   },
   {
     question: 'My code was generated by Claude Code / Cursor / etc. Can you actually work on it?',
     answer:
-      'Yes. Our practitioners use the same AI tooling. We can read AI-generated codebases fluently, identify the architectural patterns AI tools tend to produce, and pair effectively with your existing AI workflow. We don\'t insist on rewriting AI-generated code — most of the time we don\'t need to.',
+      "Yes. Our practitioners use the same AI tooling. We can read AI-generated codebases fluently, identify the architectural patterns AI tools tend to produce, and pair effectively with your existing AI workflow. We don't insist on rewriting AI-generated code — most of the time we don't need to.",
   },
   {
     question: 'Do I need to be a technical founder to engage you?',
     answer:
-      'No. We work with both technical and non-technical founders. For non-technical founders, our role often includes serving as the senior technical voice in conversations with investors, enterprise customers, and your engineering team or contractors.',
+      "No. We work with both technical and non-technical founders. For non-technical founders, our role often includes serving as the senior technical voice in conversations with investors, enterprise customers, and your engineering team or contractors.",
   },
   {
-    question: 'Can you help me hire a CTO or CIO when I\'m ready?',
+    question: "Can you help me hire a CTO or CIO when I'm ready?",
     answer:
-      'Yes, indirectly. We don\'t run executive searches, but we work alongside the search firms that do. Many of our Fractional Leadership engagements end with a graceful handoff to a permanent CTO or CIO hire — at which point we either step out or move to a smaller advisory cadence.',
+      "Yes, indirectly. We don't run executive searches, but we work alongside the search firms that do. Many of our Fractional Leadership engagements end with a graceful handoff to a permanent CTO or CIO hire — at which point we either step out or move to a smaller advisory cadence.",
   },
   {
     question: 'What about IP ownership of AI-generated code?',
     answer:
-      'This is a real and active question. The short version: ownership turns on vendor terms and contractor assignment language. Our Investor-Ready 60 engagement includes a review of this specifically. This is not legal counsel — we review the business and diligence implications of contract terms and coordinate with your attorney on legal interpretation.',
+      "This is a real and active question. The short version: ownership turns on vendor terms and contractor assignment language. Our Investor-Ready 60 engagement includes a review of this specifically. This is not legal counsel — we review the business and diligence implications of contract terms and coordinate with your attorney on legal interpretation.",
   },
   {
     question: 'Can I switch engagements mid-stream?',
     answer:
-      'Yes. Founders sometimes start with a Foundation Audit, decide the situation calls for a Scale Sprint, and we credit the audit cost into the sprint. Founders sometimes finish an Investor-Ready 60 and continue as Fractional Leadership clients. The engagements are designed to compound.',
+      "Yes. Founders sometimes start with a Foundation Audit, decide the situation calls for a Scale Sprint, and we credit the audit cost into the sprint. Founders sometimes finish an Investor-Ready 60 and continue as Fractional Leadership clients. The engagements are designed to compound.",
   },
   {
-    question: 'What\'s your AI delivery posture?',
+    question: "What's your AI delivery posture?",
     answer:
-      'We use AI in our own delivery — and we\'re explicit about how. AI accelerates document review, analysis drafting, and code review; senior practitioners hold every meaningful judgment. AI work uses approved enterprise data controls, retention disabled where the tool allows, and no client data used for model training where contractually covered. If you\'d rather we work AI-free on your engagement, that option exists too. See AI Principles.',
+      "We use AI in our own delivery — and we're explicit about how. AI accelerates document review, analysis drafting, and code review; senior practitioners hold every meaningful judgment. AI work uses approved enterprise data controls, retention disabled where the tool allows, and no client data used for model training where contractually covered. If you'd rather we work AI-free on your engagement, that option exists too. See AI Principles.",
   },
 ]
 
@@ -120,10 +120,10 @@ export default function AIEmpoweredBuildersPage() {
                 You built it with AI. Now scale it without breaking it.
               </Heading>
               <Lede color="light" className="max-w-2xl">
-                PluggedIn partners with founders who built fast using Cursor, Bolt, Lovable, Claude
-                Code, or Replit Agent. We don&apos;t replace your AI tooling. We add the senior
-                judgment that lets what you&apos;ve built stand up to enterprise reviews, security
-                audits, capital conversations, and the operational reality of growth.
+                You shipped fast — Cursor, Bolt, Lovable, Claude Code, Replit Agent. The product
+                works. Paying customers. Now the walls are showing up. We don&apos;t replace your AI
+                tooling. We add the practitioner judgment that lets what you&apos;ve built stand up
+                to enterprise reviews, capital conversations, and the operational reality of growth.
               </Lede>
               <div className="flex flex-wrap gap-4 mt-8">
                 <Link
@@ -169,23 +169,23 @@ export default function AIEmpoweredBuildersPage() {
       {/* Section 3 — What We Don't Do */}
       <Section variant="light">
         <div className="max-w-prose mx-auto">
-          <Eyebrow>FIRST, A FEW THINGS WE WON&apos;T DO</Eyebrow>
+          <Eyebrow>A FEW THINGS WE WON&apos;T DO</Eyebrow>
           <Heading variant="h2" className="mb-8">
             We&apos;re not here to slow you down or take over.
           </Heading>
           <div className="space-y-6">
             {[
               {
-                title: 'We won\'t replace your AI tooling.',
-                body: 'Cursor, Claude Code, Bolt, Lovable, Replit Agent — keep using them. They\'re how you ship. We work alongside the tools that make you fast.',
+                title: "We won't replace your AI tooling.",
+                body: "Cursor, Claude Code, Bolt, Lovable, Replit Agent — keep using them. They're how you ship. We work alongside the tools that make you fast.",
               },
               {
-                title: 'We won\'t insist on rewrites.',
-                body: 'The code that got you here is the code that got you here. Rewrites are sometimes necessary, but most of the time the right answer is to harden, instrument, and grow what\'s working. We\'ll tell you honestly when a rewrite is warranted and when it isn\'t.',
+                title: "We won't insist on rewrites.",
+                body: "The code that got you here is the code that got you here. Rewrites are sometimes necessary — we'll tell you honestly when that's true. Most of the time the right answer is to harden, instrument, and grow what's working. We'll also tell you that.",
               },
               {
-                title: 'We won\'t take over the product.',
-                body: 'Your product vision is yours. We\'re advisors, not founders. We bring senior judgment to the questions you\'re working through; we don\'t make those decisions for you.',
+                title: "We won't take over the product.",
+                body: "Your product vision is yours. We bring practitioner judgment to the questions you're working through; we don't make those decisions for you. You stay at the wheel.",
               },
             ].map((block) => (
               <div key={block.title}>
@@ -200,61 +200,62 @@ export default function AIEmpoweredBuildersPage() {
 
       {/* Section 4 — Engagement Models */}
       <Section variant="light" id="engagements">
-        <Eyebrow>ENGAGEMENT MODELS</Eyebrow>
+        <Eyebrow>PRODUCTIZED ENGAGEMENTS</Eyebrow>
         <Heading variant="h2" className="mb-6">
           Four ways to work with us.
         </Heading>
         <p className="text-body text-muted mb-4 max-w-2xl">
-          Each model maps to one of the four walls. Most founders enter at one and progress through
-          the others as the business matures: <strong className="text-ink">Diagnose</strong> with a
-          Foundation Audit, <strong className="text-ink">Remediate</strong> with a Scale Sprint,{' '}
+          Each maps to one of the four walls. Most founders enter at one and progress through the
+          others as the business matures:{' '}
+          <strong className="text-ink">Diagnose</strong> with a Foundation Audit,{' '}
+          <strong className="text-ink">Remediate</strong> with a Scale Sprint,{' '}
           <strong className="text-ink">Prepare</strong> for a raise with Investor-Ready 60, and{' '}
-          <strong className="text-ink">Sustain</strong> with Fractional Leadership when senior
-          judgment needs to compound over time.
+          <strong className="text-ink">Sustain</strong> with an Embedded Partner engagement when
+          senior judgment needs to compound over time.
         </p>
         <p className="text-body text-muted mb-10 max-w-2xl">
-          Scope, timeline, and price are set per engagement after the discovery call — every
-          situation is different and the conversation is the work. See{' '}
+          All four are productized engagements with fixed scope and price — specifics in the
+          discovery call, in writing, before you sign anything. No surprise pricing. See{' '}
           <a href="/methodology" className="text-teal hover:underline">
             The PluggedIn Method
           </a>{' '}
-          for the broader delivery posture.
+          for the delivery posture behind all of them.
         </p>
         <div className="grid gap-6 sm:grid-cols-2">
           {[
             {
               title: 'Foundation Audit',
-              timeline: 'Scope: review of core application services and infrastructure, financial records, and cap-table structure. Larger scope or multi-product surfaces are reviewed on the discovery call.',
-              forText: 'Founders at 100–1,000 users who need a baseline assessment before scaling.',
+              posture: 'Fixed-price · Project Engagement',
+              forText: 'You need a baseline before you scale. First enterprise prospect, incoming raise, or just a nagging feeling the architecture needs a real look.',
               bullets: [
                 'Architecture review of your AI-built codebase',
                 'Security posture assessment with prioritized findings',
                 'Financial systems and controls audit',
-                'Cap table and IP-ownership review (with reference to your legal counsel)',
-                'Technical Debt Score — a structured measurement of where the codebase stands',
-                'Written report and 90-minute walkthrough',
+                'Cap table and IP-ownership review (coordinated with your legal counsel)',
+                'Technical Debt Score — a structured read on where the codebase stands',
+                'Written report and 90-minute walkthrough with a practitioner',
               ],
               best: 'First-time scaling decisions. Pre-Seed-to-Seed transitions. Pre-enterprise-pilot reviews.',
             },
             {
               title: 'Scale Sprint',
-              timeline: 'A focused remediation push on the highest-priority wall.',
-              forText: 'Founders past initial validation, hitting one of the walls, with capacity to execute.',
+              posture: 'Fixed-price · Project Engagement',
+              forText: "You've validated the product. One wall is actively blocking the next stage. You have the capacity to execute if someone gives you the right senior pairing.",
               bullets: [
                 'Foundation Audit included',
-                'Targeted remediation work on the highest-priority wall',
-                'Senior engineering pairing with your dev or AI tooling',
-                'Security baseline build (MFA, secure access, secrets management, basic SOC 2 prep)',
+                'Targeted remediation on the highest-priority wall',
+                'Senior engineering pairing with your dev workflow or AI tooling',
+                'Security baseline build (MFA, secure access, secrets management, SOC 2 prep)',
                 'Financial systems setup or cleanup',
                 'One enterprise-readiness package (questionnaire response, trust materials)',
-                'Weekly working sessions with a senior practitioner',
+                'Weekly working sessions with a practitioner throughout',
               ],
-              best: 'Founders moving from "it works" to "it scales." Pre-enterprise-pilot prep. Seed to Series A bridge.',
+              best: 'Moving from "it works" to "it scales." Pre-enterprise-pilot prep. Seed to Series A bridge.',
             },
             {
               title: 'Investor-Ready 60',
-              timeline: 'A diligence-readiness package built around your raise timeline.',
-              forText: 'Founders raising in the next quarter who need to be diligence-ready.',
+              posture: 'Fixed-price · Project Engagement',
+              forText: "You're raising in the next quarter. Diligence will happen. You want to be ready for the questions — not scrambling when they come.",
               bullets: [
                 'Foundation Audit included',
                 'Cap table cleanup and 409A coordination',
@@ -262,22 +263,22 @@ export default function AIEmpoweredBuildersPage() {
                 'Unit economics analysis with defensible assumptions',
                 'Data room build — financials, contracts, IP documentation, security posture',
                 'Pitch-narrative consistency review against your underlying numbers',
-                'Q&A prep — the diligence questions investors will actually ask',
+                'Q&A prep for the diligence questions investors actually ask',
               ],
               best: 'Founders raising Seed, Series A, or strategic capital. Founders responding to a sudden inbound term sheet.',
             },
             {
-              title: 'Fractional Leadership',
-              timeline: 'Ongoing senior fractional engagement, quarterly minimum.',
-              forText: 'Founders who want senior judgment as an ongoing fixture, not a one-time project.',
+              title: 'Embedded Partner',
+              posture: 'Custom-scoped · Fractional Leadership',
+              forText: "You're past the immediate fire-fighting. You want a practitioner in your corner on an ongoing basis — real advisory cadence, not a quarterly check-in.",
               bullets: [
-                'Senior fractional advisor — CFO or CTO/CIO depending on the dominant need',
+                'Senior fractional advisor — CFO or CTO/CIO depending on your dominant need',
                 'Weekly or biweekly working sessions',
                 'Real-time advisory on capital decisions, hiring, vendor selection',
                 'Direct line to our network for specialist questions',
-                'Cadence and scope sized to your stage',
+                'Cadence and scope sized to your stage, not a one-size package',
               ],
-              best: 'Founders past the immediate fire-fighting stage who want senior expertise to compound over time.',
+              best: 'Founders past the immediate crisis who want senior expertise to compound over time.',
             },
           ].map((engagement) => (
             <div
@@ -286,7 +287,9 @@ export default function AIEmpoweredBuildersPage() {
             >
               <div className="w-8 h-px bg-teal mb-4" aria-hidden="true" />
               <h3 className="text-heading-md font-semibold text-ink mb-1">{engagement.title}</h3>
-              <p className="text-sm text-muted mb-3">{engagement.timeline}</p>
+              <p className="text-xs font-medium text-teal uppercase tracking-wide mb-3">
+                {engagement.posture}
+              </p>
               <p className="text-sm text-muted italic mb-4">{engagement.forText}</p>
               <ul className="space-y-1 mb-4 flex-1">
                 {engagement.bullets.map((b) => (
@@ -362,7 +365,7 @@ export default function AIEmpoweredBuildersPage() {
         <div className="relative z-10 mx-auto max-w-container px-4 sm:px-6 lg:px-8">
           <CTABlock
             headline="Tell us where you are. We'll tell you which wall."
-            subheadline="The fastest way to know which engagement fits is a 30-minute call. No pitch deck, no qualification gauntlet. We'll tell you which wall you're hitting — and which engagement does the work."
+            subheadline="The fastest way to know which engagement fits is a 30-minute call. No pitch deck, no qualification gauntlet. Tell us what's in front of you — we'll tell you which wall you're hitting and which engagement does the work."
             actions={[
               { label: 'Start a Conversation', href: '/contact', variant: 'primary' },
             ]}

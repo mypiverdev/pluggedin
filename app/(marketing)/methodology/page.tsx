@@ -227,7 +227,121 @@ export default function MethodologyPage() {
         </Container>
       </Section>
 
-      {/* Section 5 — Closing CTA */}
+      {/* Section 5 — Engagement Archetypes */}
+      <Section variant="light" className="py-20">
+        <Container>
+          <div className="max-w-prose mx-auto mb-12">
+            <Eyebrow>ENGAGEMENT ARCHETYPES</Eyebrow>
+            <Heading variant="h2" className="mb-6">
+              How the method shows up in the work.
+            </Heading>
+            <p className="text-body text-muted">
+              These are the engagement shapes the firm is built to deliver. Each archetype below
+              represents a category of situation we are equipped to handle — the practice mix, the
+              method, and the outcome shape. All are anonymized; we will publish specific case
+              studies as engagements close and clients approve. The operator will populate this
+              section with named examples over time.
+            </p>
+          </div>
+
+          <div className="grid gap-6 sm:grid-cols-2 max-w-6xl mx-auto">
+            {[
+              {
+                label: 'Mid-market industrial transformation',
+                trigger:
+                  'ERP migration that internal IT cannot staff alone. CEO needs finance, technology, and change management addressed as a single coordinated effort, not three separate workstreams.',
+                practices: 'Office of the CFO · Office of the CIO · Strategy & Transformation',
+                shape: 'Full Engagement',
+                approach:
+                  'Embedded practitioner team across finance, technology, and operations through the cutover. The PluggedIn Method (Diagnose → Remediate → Prepare → Sustain) applied in parallel across all three workstreams, with senior accountability and delivery depth at every layer.',
+                outcome:
+                  'Cutover delivered. Finance close shortened. Technology stack stable and documented. Internal team capable of running steady-state without the advisory layer.',
+              },
+              {
+                label: 'AI-built scale-up: Foundation Audit + Scale Sprint',
+                trigger:
+                  "Founder validated a product built with AI tooling. First enterprise prospect sent a 200-question security questionnaire. Capital round on the horizon. The founder doesn't know where the gaps are — or which gap to close first.",
+                practices: 'Office of the CIO (primary) · Office of the CFO (touch)',
+                shape: 'Project Engagement (productized)',
+                approach:
+                  "Foundation Audit covering architecture, security posture, and financial systems baseline — followed by a targeted Scale Sprint on the highest-priority wall. Practitioner pairing with the founder's existing AI tooling, not replacement of it.",
+                outcome:
+                  'Enterprise-readiness package in hand. Security posture documented and prioritized. Capital-conversation-ready financials and cap table. Founder knows exactly which remaining gaps are blocking what.',
+              },
+              {
+                label: 'CDFI program build-out',
+                trigger:
+                  'New CDFI Fund award triggered reporting and technical assistance delivery requirements that exceed internal capacity. The organization needs to stand up infrastructure and deliver to portfolio borrowers at the same time.',
+                practices:
+                  'Strategy & Transformation · Office of the CFO · Funded Businesses audience track',
+                shape: 'Full Engagement (multi-quarter)',
+                approach:
+                  'Stand up reporting infrastructure. Design and deliver technical assistance to portfolio borrowers. Build internal capacity so the organization can run the program at steady-state after the engagement closes. Compliance-fluent practitioners with a specialist network for industry-specific TA depth.',
+                outcome:
+                  'Award-cycle compliance achieved. Portfolio borrower outcomes documented for funder reporting. Internal TA capacity meaningfully grown.',
+              },
+              {
+                label: 'Pre-IPO finance and technology hardening',
+                trigger:
+                  'Late-stage company preparing for public-market readiness. Finance close has gaps. Security posture has gaps. Audit-readiness work has not been done. Multiple workstreams need to land in parallel within a tight timeline.',
+                practices: 'Office of the CFO · Office of the CIO · Strategy & Transformation',
+                shape: 'Fractional Leadership (multi-quarter)',
+                approach:
+                  "Embedded fractional leadership across finance and technology functions simultaneously. Documented controls and audit-ready close. Security posture aligned to public-market expectations. Senior practitioners supported by a specialist network for regulatory depth specific to the company's industry.",
+                outcome:
+                  'Audit-ready finance close. Control framework documented and signed off. Public-market readiness confirmed by external advisors.',
+              },
+            ].map((archetype) => (
+              <div
+                key={archetype.label}
+                className="border border-slate-brand/20 rounded-lg p-6 flex flex-col gap-4"
+              >
+                <div>
+                  <div className="w-8 h-px bg-teal mb-4" aria-hidden="true" />
+                  <h3 className="text-heading-md font-semibold text-ink mb-1">
+                    {archetype.label}
+                  </h3>
+                  <span className="inline-block text-xs font-semibold text-teal uppercase tracking-widest mt-1">
+                    {archetype.shape}
+                  </span>
+                </div>
+                <div>
+                  <p className="text-xs font-semibold text-ink uppercase tracking-wide mb-1">
+                    Trigger
+                  </p>
+                  <p className="text-sm text-muted">{archetype.trigger}</p>
+                </div>
+                <div>
+                  <p className="text-xs font-semibold text-ink uppercase tracking-wide mb-1">
+                    Practice mix
+                  </p>
+                  <p className="text-sm text-muted">{archetype.practices}</p>
+                </div>
+                <div>
+                  <p className="text-xs font-semibold text-ink uppercase tracking-wide mb-1">
+                    Approach
+                  </p>
+                  <p className="text-sm text-muted">{archetype.approach}</p>
+                </div>
+                <div>
+                  <p className="text-xs font-semibold text-ink uppercase tracking-wide mb-1">
+                    Outcome shape
+                  </p>
+                  <p className="text-sm text-muted">{archetype.outcome}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <p className="text-sm text-muted text-center mt-10 max-w-2xl mx-auto">
+            These archetypes are illustrative of the engagement shapes we are built to deliver.
+            Specific case studies will be published here as engagements close. All client
+            engagements are anonymized unless the client explicitly approves attribution.
+          </p>
+        </Container>
+      </Section>
+
+      {/* Section 6 — Closing CTA */}
       <Section variant="dark" className="py-20">
         <Container>
           <div className="max-w-prose mx-auto text-center">
