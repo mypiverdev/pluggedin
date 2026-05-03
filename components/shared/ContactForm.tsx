@@ -17,8 +17,8 @@ interface FormState {
   audience: string
   message: string
   urgency: string
-  // Honeypot — bots fill this, humans don't
-  website: string
+  /** Honeypot — submitted as 'honeypot' key; bots fill it, humans don't see it. */
+  honeypot: string
 }
 
 const initialState: FormState = {
@@ -29,7 +29,7 @@ const initialState: FormState = {
   audience: '',
   message: '',
   urgency: '',
-  website: '',
+  honeypot: '',
 }
 
 type SubmitStatus = 'idle' | 'submitting' | 'success' | 'error'
@@ -61,13 +61,19 @@ export function ContactForm() {
       if (res.ok) {
         setStatus('success')
         setForm(initialState)
+      } else if (res.status === 429) {
+        setErrorMessage('Too many requests. Please try again in a few minutes.')
+        setStatus('error')
       } else {
-        const data = (await res.json()) as { error?: string }
-        setErrorMessage(data.error ?? 'Something went wrong. Please try again.')
+        setErrorMessage(
+          'Something went wrong. Please try again, or email hello@plugedin.ai directly.'
+        )
         setStatus('error')
       }
     } catch {
-      setErrorMessage('Network error. Please check your connection and try again.')
+      setErrorMessage(
+        'Something went wrong. Please try again, or email hello@plugedin.ai directly.'
+      )
       setStatus('error')
     }
   }
@@ -78,8 +84,8 @@ export function ContactForm() {
         <div className="w-12 h-1 bg-teal mx-auto mb-6" aria-hidden="true" />
         <h2 className="text-heading-md font-semibold text-ink mb-4">Message received.</h2>
         <p className="text-body text-muted max-w-md mx-auto">
-          We&apos;ll respond within one business day — usually faster. A senior practitioner reads
-          every inquiry personally.
+          Thanks. We&apos;ll respond within one business day. A senior practitioner reads every
+          inquiry.
         </p>
       </div>
     )
@@ -89,14 +95,14 @@ export function ContactForm() {
 
   return (
     <form onSubmit={handleSubmit} noValidate>
-      {/* Honeypot — visually hidden, never filled by real users */}
+      {/* Honeypot — visually hidden, never filled by real users; bots that auto-fill are caught server-side */}
       <div className="hidden" aria-hidden="true">
-        <label htmlFor="website">Leave this field empty</label>
+        <label htmlFor="honeypot">Leave this field empty</label>
         <input
-          id="website"
-          name="website"
+          id="honeypot"
+          name="honeypot"
           type="text"
-          value={form.website}
+          value={form.honeypot}
           onChange={handleChange}
           tabIndex={-1}
           autoComplete="off"

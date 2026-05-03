@@ -1,25 +1,64 @@
 /**
  * POST /api/contact — Contact form submission handler.
  *
- * Validates payload, checks honeypot, applies in-memory rate limiting,
- * sends via Resend to the firm's intake address.
+ * Pipeline:
+ *   1. Parse JSON body
+ *   2. Honeypot check (bots fill hidden fields; silent 200 return)
+ *   3. Zod validation — structured 400 on invalid input
+ *   4. In-memory rate limit — 5 submissions per IP per 15-minute window
+ *   5. Delegate to lib/email.ts → sendContactEmail
+ *   6. Return { ok: true } 200 or { error: 'send_failed' } 500
  *
- * Env vars:
+ * Rate limit note: uses a module-scoped Map — process-local, resets on restart/deploy.
+ * Sufficient for v1 single-instance deployment. For multi-instance or serverless
+ * environments swap the Map for a real KV store (Redis, Upstash, Vercel KV, etc.).
+ *
+ * Env vars consumed (via lib/email.ts):
  *   RESEND_API_KEY       — required for actual sending; gracefully degrades if absent
- *   CONTACT_INTAKE_EMAIL — defaults to hello@plugedin.ai
  *   CONTACT_FROM_EMAIL   — defaults to noreply@plugedin.ai
+ *   CONTACT_TO_EMAIL     — defaults to hello@plugedin.ai
  */
 
-import { NextRequest, NextResponse } from 'next/server'
-import { Resend } from 'resend'
+import { NextResponse } from 'next/server'
+import { z } from 'zod'
+import { sendContactEmail } from '@/lib/email'
 
 // ---------------------------------------------------------------------------
-// In-memory rate limiter — max 5 submissions per IP per hour.
-// Resets on server restart / deploy. Acceptable for v1.
+// Validation schema
 // ---------------------------------------------------------------------------
+
+const contactSchema = z.object({
+  name: z.string().min(1, 'Name is required').max(100, 'Name must be 100 characters or fewer'),
+  email: z.string().email('A valid email address is required'),
+  company: z.string().max(100, 'Company must be 100 characters or fewer').optional(),
+  role: z.string().max(100, 'Role must be 100 characters or fewer').optional(),
+  audience: z.enum(['enterprise', 'growing', 'funded', 'builder', 'other'], {
+    error: 'Please select a valid audience.',
+  }),
+  message: z
+    .string()
+    .min(10, 'Message must be at least 10 characters')
+    .max(5000, 'Message must be 5,000 characters or fewer'),
+  urgency: z
+    .enum(['immediate', 'this-quarter', 'planning', 'curious'])
+    .optional(),
+  /** Honeypot field — present in form but hidden from humans; bots fill it. */
+  honeypot: z.string().optional(),
+})
+
+type ContactInput = z.infer<typeof contactSchema>
+
+// ---------------------------------------------------------------------------
+// In-memory rate limiter
+//
+// Keyed by IP address. 5 submissions per 15-minute window per IP.
+// PROCESS-LOCAL — acceptable for v1 single-instance deploy.
+// For multi-instance / serverless, replace with Redis or a KV store.
+// ---------------------------------------------------------------------------
+
 const rateLimitMap = new Map<string, { count: number; resetAt: number }>()
 const RATE_LIMIT_MAX = 5
-const RATE_LIMIT_WINDOW_MS = 60 * 60 * 1000 // 1 hour
+const RATE_LIMIT_WINDOW_MS = 15 * 60 * 1000 // 15 minutes
 
 function checkRateLimit(ip: string): boolean {
   const now = Date.now()
@@ -39,134 +78,67 @@ function checkRateLimit(ip: string): boolean {
 }
 
 // ---------------------------------------------------------------------------
-// Payload type
-// ---------------------------------------------------------------------------
-interface ContactPayload {
-  name: string
-  email: string
-  company?: string
-  role?: string
-  audience: string
-  message: string
-  urgency?: string
-  website?: string // honeypot
-}
-
-// ---------------------------------------------------------------------------
 // POST handler
 // ---------------------------------------------------------------------------
-export async function POST(req: NextRequest): Promise<NextResponse> {
-  // Parse body
-  let payload: ContactPayload
+
+/**
+ * Handle POST /api/contact.
+ * Validates, rate-limits, and delegates to sendContactEmail.
+ */
+export async function POST(request: Request): Promise<NextResponse> {
+  // 1. Parse JSON body
+  let raw: unknown
   try {
-    payload = (await req.json()) as ContactPayload
+    raw = await request.json()
   } catch {
     return NextResponse.json({ error: 'Invalid request body.' }, { status: 400 })
   }
 
-  // Honeypot check — bots fill the hidden `website` field
-  if (payload.website) {
-    // Return 200 to not tip off bots
+  // 2. Honeypot check — extract before full validation so bots get a fast 200
+  //    without triggering any downstream work. Cast is safe: we only read a string field.
+  const honeypotValue = (raw as Record<string, unknown>)['honeypot']
+  if (typeof honeypotValue === 'string' && honeypotValue.length > 0) {
+    // Bot detected — return 200 silently, do not send email.
     return NextResponse.json({ ok: true })
   }
 
-  // Basic validation
-  const missing: string[] = []
-  if (!payload.name?.trim()) missing.push('name')
-  if (!payload.email?.trim()) missing.push('email')
-  if (!payload.audience?.trim()) missing.push('audience')
-  if (!payload.message?.trim()) missing.push('message')
-
-  if (missing.length > 0) {
-    return NextResponse.json(
-      { error: `Missing required fields: ${missing.join(', ')}.` },
-      { status: 400 }
-    )
+  // 3. Zod validation
+  const parsed = contactSchema.safeParse(raw)
+  if (!parsed.success) {
+    // Return the first Zod issue message. Never expose internal schema details.
+    const firstError = parsed.error.issues[0]?.message ?? 'Invalid form data.'
+    return NextResponse.json({ error: firstError }, { status: 400 })
   }
 
-  // Email format check
-  const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
-  if (!emailRe.test(payload.email)) {
-    return NextResponse.json({ error: 'Invalid email address.' }, { status: 400 })
-  }
+  const data: ContactInput = parsed.data
 
-  // Rate limiting — use forwarded IP or fallback
+  // 4. Rate limiting — use forwarded IP or fallback to a fixed key
   const ip =
-    req.headers.get('x-forwarded-for')?.split(',')[0].trim() ??
-    req.headers.get('x-real-ip') ??
+    request.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ??
+    request.headers.get('x-real-ip') ??
     'unknown'
 
   if (!checkRateLimit(ip)) {
-    return NextResponse.json(
-      { error: 'Too many submissions. Please try again later.' },
-      { status: 429 }
-    )
+    return NextResponse.json({ error: 'rate_limited' }, { status: 429 })
   }
 
-  // Env config
-  const resendApiKey = process.env.RESEND_API_KEY
-  const intakeEmail = process.env.CONTACT_INTAKE_EMAIL ?? 'hello@plugedin.ai'
-  const fromEmail = process.env.CONTACT_FROM_EMAIL ?? 'noreply@plugedin.ai'
-
-  // Format email body
-  const emailHtml = `
-    <h2>New contact form submission</h2>
-    <table cellpadding="8" cellspacing="0" border="1" style="border-collapse:collapse">
-      <tr><td><strong>Name</strong></td><td>${htmlEscape(payload.name)}</td></tr>
-      <tr><td><strong>Email</strong></td><td>${htmlEscape(payload.email)}</td></tr>
-      ${payload.company ? `<tr><td><strong>Company</strong></td><td>${htmlEscape(payload.company)}</td></tr>` : ''}
-      ${payload.role ? `<tr><td><strong>Role</strong></td><td>${htmlEscape(payload.role)}</td></tr>` : ''}
-      <tr><td><strong>Audience</strong></td><td>${htmlEscape(payload.audience)}</td></tr>
-      ${payload.urgency ? `<tr><td><strong>Urgency</strong></td><td>${htmlEscape(payload.urgency)}</td></tr>` : ''}
-      <tr><td><strong>Message</strong></td><td style="white-space:pre-wrap">${htmlEscape(payload.message)}</td></tr>
-    </table>
-  `
-
-  if (!resendApiKey) {
-    // Graceful degradation — log to server console in non-production environments
-    if (process.env.NODE_ENV !== 'production') {
-      console.warn('[contact] RESEND_API_KEY not set — logging submission to console:')
-      console.info({
-        to: intakeEmail,
-        from: payload.email,
-        name: payload.name,
-        message: payload.message,
-      })
-    } else {
-      // Production without a key is a deployment misconfiguration
-      console.error('[contact] RESEND_API_KEY is not set in production. Form submission received but not sent.')
-    }
-
-    // Return 200 so the form flow doesn't break
-    return NextResponse.json({ ok: true })
-  }
-
+  // 5. Send email via lib/email.ts
   try {
-    const resend = new Resend(resendApiKey)
-
-    await resend.emails.send({
-      from: `PluggedIn Advisory <${fromEmail}>`,
-      to: intakeEmail,
-      replyTo: payload.email,
-      subject: `New inquiry from ${payload.name}${payload.company ? ` — ${payload.company}` : ''}`,
-      html: emailHtml,
+    await sendContactEmail({
+      name: data.name,
+      email: data.email,
+      company: data.company,
+      role: data.role,
+      audience: data.audience,
+      message: data.message,
+      urgency: data.urgency,
     })
-
-    return NextResponse.json({ ok: true })
   } catch (err) {
-    console.error('[contact] Resend error:', err)
-    return NextResponse.json(
-      { error: 'Failed to send message. Please try again or email us directly at hello@plugedin.ai.' },
-      { status: 500 }
-    )
+    // Log internally — never expose send details to the client.
+    console.error('[contact] sendContactEmail failed:', err)
+    return NextResponse.json({ error: 'send_failed' }, { status: 500 })
   }
-}
 
-function htmlEscape(str: string): string {
-  return str
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#039;')
+  // 6. Success
+  return NextResponse.json({ ok: true })
 }
