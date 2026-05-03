@@ -54,7 +54,7 @@ export function AIToolkitSection() {
         </div>
 
         {/* Right: two-mode model */}
-        <div className="border border-slate-brand/40 rounded-lg p-8">
+        <div className="bg-white/5 border border-slate-brand/40 rounded-lg p-8">
           <p className="text-sm font-semibold text-off mb-6">
             Two ways to work with us. The choice is yours.
           </p>
@@ -84,7 +84,6 @@ export function AIToolkitSection() {
             </div>
           </div>
 
-          <p className="text-sm text-teal mt-6">Either way, the choice is yours.</p>
         </div>
       </div>
 

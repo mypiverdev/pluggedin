@@ -1,4 +1,3 @@
-import Link from 'next/link'
 import { HeroPattern } from '@/components/brand/HeroPattern'
 import { Button } from '@/components/ui/Button'
 import { Heading } from '@/components/ui/Heading'
@@ -24,13 +23,6 @@ export function HomeClosing() {
           <Button href="/contact" variant="primary" size="lg">
             Start a Conversation
           </Button>
-          <p className="text-sm text-off/50">
-            Or read our{' '}
-            <Link href="/ai-principles" className="text-teal hover:underline">
-              AI Principles
-            </Link>{' '}
-            to see exactly how we work.
-          </p>
         </div>
       </div>
     </section>

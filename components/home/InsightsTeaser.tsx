@@ -70,6 +70,16 @@ export function InsightsTeaser() {
           </Card>
         ))}
       </AnimatedGrid>
+
+      {/* Mobile-only "See all" CTA — desktop equivalent lives in the section header */}
+      <div className="mt-8 sm:hidden flex justify-center">
+        <Link
+          href="/insights"
+          className="inline-flex items-center gap-1 text-sm font-medium text-teal hover:underline"
+        >
+          See all Insights <span aria-hidden="true">→</span>
+        </Link>
+      </div>
     </Section>
   )
 }
